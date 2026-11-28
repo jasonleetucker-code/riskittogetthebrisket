@@ -8,13 +8,13 @@
     "type": "Unauthenticated"
   },
   "lastMeasuredOn": null,
-  "lastObservedAt": "2026-11-27T12:57:38.101691+00:00",
-  "lastObservedOn": "2026-11-27",
+  "lastObservedAt": "2026-11-28T12:56:01.529019+00:00",
+  "lastObservedOn": "2026-11-28",
   "lastRun": {
     "attempts": 1,
     "deployConclusion": "success",
-    "deployHeadSha": "115ea056f6a37b9ba6a53cf9af67cd0ecb1c21fe",
-    "deployRunId": "45998796832",
+    "deployHeadSha": "a2a28a51f9dd89461677cde5967a380c63800955",
+    "deployRunId": "46144751662",
     "event": "workflow_run"
   },
   "measured": false,
