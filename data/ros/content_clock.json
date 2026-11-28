@@ -2,14 +2,14 @@
  "schema_version": 1,
  "sources": {
   "draftSharksRosIdp": {
-   "content_hash": "6866dc36a4b846193acaf8e0ddc7a1a266804d4383af875959144c4c7796e032",
+   "content_hash": "4fa63f8ed63ae062a2259d94640bd45517a1b981df99accd663f76decf833363",
    "first_observed_at": "2026-10-27T21:04:59.562675+00:00",
-   "last_content_change": "2026-11-27T19:44:31.832916+00:00"
+   "last_content_change": "2026-11-28T21:58:28.790565+00:00"
   },
   "draftSharksRosSf": {
-   "content_hash": "2939923365b5018d7d2005f7be2cf0002a2b287f4c9cf44d9e5788afd3c8ebc1",
+   "content_hash": "55cab9bdf77633eea0aeeec0251e9adc56aed140e82b055cbb8a93ff576235e2",
    "first_observed_at": "2026-10-26T21:17:54.002733+00:00",
-   "last_content_change": "2026-11-28T03:03:26.710326+00:00"
+   "last_content_change": "2026-11-28T21:58:28.606675+00:00"
   },
   "fantasyProsRosIdp": {
    "content_hash": "2f7f8afb9cfcca348b4a8ac202739b1798c1cc1e0c4f96e21c2f53c9f8cd1518",
@@ -17,19 +17,19 @@
    "last_content_change": "2026-11-16T07:23:24.100937+00:00"
   },
   "fantasyProsRosOverall": {
-   "content_hash": "933423bed262fc619b901f5dae40c237d1bde7b2a8cba73ed5fa7d6c3c79a580",
+   "content_hash": "2f08c95c045aed3283863f02e4123264cdb23bcd271ec6a3fa458622f2b985bc",
    "first_observed_at": "2026-10-26T21:17:54.415564+00:00",
-   "last_content_change": "2026-11-28T13:42:47.138747+00:00"
+   "last_content_change": "2026-11-28T21:58:29.674317+00:00"
   },
   "fantasyProsRosSf": {
-   "content_hash": "9b6e21ed472b65524177516b76008b4f40c8b28595569fb614d396ea66585739",
+   "content_hash": "bd911aea9661fb56edcda111c5231b2bf784ed44ca1113a7708ab8a684fc7d7d",
    "first_observed_at": "2026-10-26T21:17:53.892751+00:00",
-   "last_content_change": "2026-11-28T03:03:26.677605+00:00"
+   "last_content_change": "2026-11-28T21:58:28.591026+00:00"
   },
   "ffc2qbAdp": {
-   "content_hash": "90c473bb9350b77047c38cf7607cf66b861c89706f0b6ecd197e6cefebe5cf0b",
+   "content_hash": "9574f8e7fdbbb5b32f2978d8ff12a46463863e8078c0b58f0eae69f4e4bb6dd3",
    "first_observed_at": "2026-10-26T21:17:55.045271+00:00",
-   "last_content_change": "2026-11-25T22:04:24.828749+00:00"
+   "last_content_change": "2026-11-28T21:58:30.323770+00:00"
   }
  }
 }
