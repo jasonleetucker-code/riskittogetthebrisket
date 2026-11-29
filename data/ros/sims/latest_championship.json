@@ -1,11 +1,11 @@
 {
-  "computedAt": "2026-11-28T21:58:35.936421+00:00",
+  "computedAt": "2026-11-29T03:22:24.342373+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.9039,
-      "finalsOdds": 0.9999,
+      "championshipOdds": 0.9021,
+      "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
       "expectedFinish": 1.1,
@@ -14,19 +14,19 @@
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
-      "championshipOdds": 0.0961,
-      "finalsOdds": 0.9971,
+      "championshipOdds": 0.0979,
+      "finalsOdds": 0.9977,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.91,
+      "expectedFinish": 1.9,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "1012114412049731584",
       "displayName": "Joey",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0025,
-      "semifinalOdds": 0.7772,
+      "finalsOdds": 0.0021,
+      "semifinalOdds": 0.7784,
       "playoffOdds": 1.0,
       "expectedFinish": 3.82,
       "contenderTier": "Dangerous Playoff Team"
@@ -36,7 +36,7 @@
       "displayName": "Kich",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.1134,
+      "semifinalOdds": 0.1138,
       "playoffOdds": 1.0,
       "expectedFinish": 5.65,
       "contenderTier": "Dangerous Playoff Team"
@@ -45,8 +45,8 @@
       "ownerId": "609821340567941120",
       "displayName": "Eric",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0005,
-      "semifinalOdds": 0.5466,
+      "finalsOdds": 0.0001,
+      "semifinalOdds": 0.5446,
       "playoffOdds": 1.0,
       "expectedFinish": 4.72,
       "contenderTier": "Dangerous Playoff Team"
@@ -56,7 +56,7 @@
       "displayName": "MaKayla",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0007,
+      "semifinalOdds": 0.0016,
       "playoffOdds": 1.0,
       "expectedFinish": 5.11,
       "contenderTier": "Dangerous Playoff Team"
@@ -65,10 +65,10 @@
       "ownerId": "831633191830933504",
       "displayName": "Collin",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0,
-      "semifinalOdds": 0.5621,
+      "finalsOdds": 0.0001,
+      "semifinalOdds": 0.5616,
       "playoffOdds": 1.0,
-      "expectedFinish": 4.7,
+      "expectedFinish": 4.69,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
