@@ -1,180 +1,151 @@
 name,rank,value,position,team
-Will Anderson Jr,1.50,,DE (DL1),HOU
-Carson Schwesinger,4,,LB1,CLE
-Sonny Styles,4.50,,LB2,WAS
-Aidan Hutchinson,5,,DE (DL2),DET
-Jacob Rodriguez,5,,LB3,MIA
+Will Anderson Jr,1,,DE (DL1),HOU
+Arvell Reese,2,,LB1,NYG
+Sonny Styles,3,,LB2,WAS
+Carson Schwesinger,4,,LB3,CLE
+Jacob Rodriguez,5,,LB4,MIA
+David Bailey,6,,DE (DL2),NYJ
 Abdul Carter,7,,DE (DL3),NYG
-Arvell Reese,8.50,,LB4,NYG
-Micah Parsons,9,,DE (DL4),GB
-Dallas Turner,10.50,,DE (DL5),MIN
-Nik Bonitto,12.50,,DE (DL6),DEN
-Josiah Trotter,12.50,,LB5,TB
-Myles Garrett,16,,DE (DL7),LAR
-David Bailey,17,,DE (DL8),NYJ
-Ernest Jones,17.50,,LB6,SEA
-Nick Bolton,19.50,,LB7,KC
-Fred Warner,21,,LB8,SF
-Nick Bosa,21,,DE (DL9),SF
-Jamien Sherwood,21.50,,LB9,NYJ
-Roquan Smith,22,,LB10,BAL
-Maxx Crosby,22,,DE (DL10),LV
-Gregory Rousseau,22,,DE (DL11),BUF
-Edgerrin Cooper,22.50,,LB11,GB
-Brian Burns,25.50,,DE (DL12),NYG
-Nakobe Dean,25.50,,LB12,LV
-TJ Watt,27.50,,DE (DL13),PIT
-Jordyn Brooks,27.50,,LB13,MIA
-Jack Campbell,27.50,,LB14,DET
-Anthony Hill Jr,30,,LB15,TEN
-CJ Allen,30,,LB16,IND
-Jihaad Campbell,31.50,,LB17,PHI
-Tuli Tuipulotu,32.50,,DE (DL14),LAC
-Jeffery Simmons,33.50,,DT (DL15),CHI
-Kyle Hamilton,34.50,,S (DB1),BAL
-Payton Wilson,34.50,,LB18,PIT
-Nick Emmanwori,34.50,,S (DB2),SEA
-Zack Baun,36,,LB19,PHI
-Devin Lloyd,37.50,,LB20,CAR
-Quay Walker,38,,LB21,LV
-Caleb Downs,39,,S (DB3),DAL
-Cedric Gray,39.50,,LB22,TEN
-Byron Murphy II,40.50,,DT (DL16),SEA
-Jalen Carter,45,,DT (DL17),PHI
-Foye Oluokun,46.50,,LB23,JAC
-George Karlaftis,46.50,,DE (DL18),KC
-Quinnen Williams,48.50,,DT (DL19),DAL
-Jared Verse,48.50,,DE (DL20),CLE
-Danielle Hunter,49,,DE (DL21),HOU
-Laiatu Latu,50,,DE (DL22),IND
-Brian Branch,52,,S (DB4),DET
-Kaden Elliss,55,,LB24,NO
-Alex Highsmith,55,,DE (DL23),PIT
-Dexter Lawrence,55.50,,DT (DL24),CIN
-Josh Hines-Allen,56,,DE (DL25),JAC
-Dillon Thieneman,58,,S (DB5),CHI
-Blake Cashman,58.50,,LB25,MIN
-Nate Landman,59,,LB26,LAR
-Byron Young,59.50,,DE (DL26),LAR
-Terrel Bernard,61,,LB27,BUF
-Daiyan Henley,61,,LB28,LAC
-Azeez Al-Shaair,62,,LB29,HOU
-Chop Robinson,68.50,,DE (DL27),MIA
-Travis Hunter,70,,WR1,JAC
-Devin Bush,70.50,,LB30,CHI
-Kobie Turner,75,,DT (DL28),LAR
-Jaelan Phillips,78,,DE (DL29),CAR
-Alex Singleton,78,,LB31,DEN
-Travon Walker,78,,DE (DL30),JAC
-Zach Allen,79,,DT (DL31),DEN
-Nick Cross,79.50,,S (DB6),WAS
-Patrick Queen,81.50,,LB32,PIT
-Jake Golday,81.50,,LB33,MIN
-Zaire Franklin,82,,LB34,GB
-Quincy Williams,83.50,,LB35,CLE
-Barrett Carter,83.50,,LB36,CIN
-Andrew Van Ginkel,84,,DE (DL32),MIN
-Devon Witherspoon,85,,CB (DB7),SEA
-Nick Herbig,85,,DE (DL33),PIT
-Jalon Walker,85.50,,DE (DL34),ATL
-Mason Graham,87,,DT (DL35),CLE
-DeForest Buckner,88,,DT (DL36),SF
-Tremaine Edmunds,89.50,,LB37,NYG
-James Pearce Jr,91,,DE (DL37),ATL
-Demetrius Knight Jr,91.50,,LB38,CIN
-Cooper DeJean,92,,CB (DB8),PHI
-Rueben Bain Jr,92,,DE (DL38),TB
-Tykee Smith,92.50,,S (DB9),TB
-Kendal Daniels,93.50,,LB39,ATL
-Budda Baker,94,,S (DB10),ARI
-Chase Young,94,,DE (DL39),NO
-Boye Mafe,96,,DE (DL40),CIN
-Derwin James,99.50,,S (DB11),LAC
-Jaishawn Barham,100.50,,LB40,DAL
-TJ Edwards,101,,LB41,CHI
-Antoine Winfield,101,,S (DB12),TB
-Jonathan Greenard,101,,DE (DL41),PHI
-Dre Greenlaw,101.50,,LB42,SF
-Jeremiah Trotter Jr,102.50,,LB43,PHI
-Quentin Lake,103.50,,S (DB13),LAR
-Lukas Van Ness,104,,DE (DL42),GB
-Donovan Ezeiruaku,106.50,,DE (DL43),DAL
-Drake Thomas,107,,LB44,SEA
-Akheem Mesidor,107.50,,DE (DL44),LAC
-Kaleb Elarms-Orr,107.50,,LB45,BUF
-Robert Spillane,108,,LB46,NE
-Trey Hendrickson,109.50,,DE (DL45),BAL
-Ventrell Miller,110.50,,LB47,JAC
-AJ Haulcy,110.50,,S (DB14),IND
-Leonard Williams,113.50,,DT (DL46),SEA
-Xavier McKinney,113.50,,S (DB15),GB
-Jermaine Johnson,116,,DE (DL47),TEN
-Calijah Kancey,116,,DT (DL48),TB
-Frankie Luvu,116.50,,LB48,WAS
-Will McDonald IV,116.50,,DE (DL49),NYJ
-YaYa Diaby,116.50,,DE (DL50),TB
-Jalen Pitre,120,,S (DB16),HOU
-Tyler Nubin,120.50,,S (DB17),NYG
-Mike Green,120.50,,DE (DL51),BAL
-Jaden Dugger,120.50,,LB49,SF
-Nolan Smith,121,,DE (DL52),PHI
-Evan Williams,121.50,,S (DB18),GB
-Kayvon Thibodeaux,122,,DE (DL53),NYG
-Montez Sweat,122.50,,DE (DL54),CHI
-Walter Nolen,122.50,,DT (DL55),ARI
-Carl Granderson,123,,DE (DL56),NO
-Danny Stutsman,123.50,,LB50,NO
-Braden Fiske,124.50,,DT (DL57),LAR
-Derrick Brown,125,,DT (DL58),CAR
-Gabe Jacas,125,,DE (DL59),NE
-Talanoa Hufanga,126,,S (DB19),DEN
-Dee Winters,126.50,,LB51,DAL
-DeMarvion Overshown,127,,LB52,DAL
-Julian Love,127.50,,S (DB20),SEA
-Xavier Watts,127.50,,S (DB21),ATL
-Chris Jones,128,,DT (DL60),KC
-Jonathon Cooper,128,,DE (DL61),DEN
-Ty'Ron Hopper,128,,LB53,GB
-Jessie Bates,128.50,,S (DB22),JAC
-Jalen Thompson,129,,S (DB23),DAL
-Tre'von Moehrig,129.50,,S (DB24),CAR
-Teddye Buchanan,129.50,,LB54,BAL
-Mykel Williams,130,,DE (DL62),SF
-Derrick Moore,130,,DE (DL63),DET
-Rashan Gary,130.50,,DE (DL64),DAL
-Henry To'oTo'o,130.50,,LB55,HOU
-Justin Madubuike,131,,DT (DL65),BAL
-Jordan Battle,132,,S (DB25),CIN
-Kevin Winston Jr,132,,S (DB26),TEN
-Jer'Zhan Newton,132.50,,DT (DL66),WAS
-Emmanuel McNeil-Warren,132.50,,S (DB27),CLE
-Trenton Simpson,133,,LB56,BAL
-Jaquan Brisker,133.50,,S (DB28),PIT
-Jonas Sanker,133.50,,S (DB29),NO
-Zach Sieler,134,,DT (DL67),MIA
-Ed Oliver,134,,DT (DL68),BUF
-Jeremy Chinn,134.50,,S (DB30),LV
-Derrick Harmon,134.50,,DT (DL69),PIT
-Bobby Okereke,137,,LB57,CAR
-Bradley Chubb,137.50,,DE (DL70),BUF
-Jalyx Hunt,138,,DE (DL71),PHI
-Malaki Starks,138.50,,S (DB31),BAL
-Treydan Stukes,138.50,,S (DB32),LV
-Harold Perkins Jr,139,,LB58,ATL
-Alim McNeill,140,,DT (DL72),DET
-Trevin Wallace,140,,LB59,NYJ
-Leo Chenal,140.50,,LB60,WAS
-Gervon Dexter,140.50,,DL73,ATL
-Demario Davis,141,,LB61,NYJ
-Uchenna Nwosu,141.50,,DE (DL74),SEA
-Eric Wilson,141.50,,LB62,MIN
-Austin Booker,142.50,,DE (DL75),CHI
-Josh Sweat,143,,DE (DL76),ARI
-R Mason Thomas,143,,DE (DL77),KC
-Malachi Lawrence,143.50,,DE (DL78),DAL
-Mack Wilson,144,,LB63,ARI
-Divine Deablo,144.50,,LB64,ATL
-Kamren Curl,145.50,,S (DB33),LAR
-Deone Walker,147.50,,DT (DL79),BUF
-Andrew Mukuba,149.50,,S (DB34),PHI
-Dadrion Taylor-Demerson,150,,S (DB35),ARI
+Dallas Turner,8,,DE (DL4),MIN
+Aidan Hutchinson,9,,DE (DL5),DET
+Micah Parsons,10,,DE (DL6),GB
+Josiah Trotter,11,,LB5,TB
+CJ Allen,12,,LB6,IND
+Anthony Hill Jr,13,,LB7,TEN
+Ernest Jones,14,,LB8,SEA
+Gregory Rousseau,15,,DE (DL7),BUF
+Nik Bonitto,16,,DE (DL8),DEN
+Nick Bolton,17,,LB9,KC
+Jamien Sherwood,18,,LB10,NYJ
+Fred Warner,19,,LB11,SF
+Nakobe Dean,20,,LB12,LV
+Myles Garrett,21,,DE (DL9),LAR
+Jeffery Simmons,22,,DT (DL10),CHI
+Payton Wilson,23,,LB13,PIT
+Roquan Smith,24,,LB14,BAL
+Devin Lloyd,25,,LB15,CAR
+Edgerrin Cooper,26,,LB16,GB
+Maxx Crosby,27,,DE (DL11),LV
+Byron Murphy II,28,,DT (DL12),SEA
+George Karlaftis,29,,DE (DL13),KC
+Jihaad Campbell,30,,LB17,PHI
+Jordyn Brooks,31,,LB18,MIA
+Nick Bosa,32,,DE (DL14),SF
+Brian Burns,33,,DE (DL15),NYG
+Nick Emmanwori,34,,S (DB1),SEA
+Kyle Hamilton,35,,S (DB2),BAL
+Kendal Daniels,36,,LB19,ATL
+Quinnen Williams,37,,DT (DL16),DAL
+Cedric Gray,38,,LB20,TEN
+Tuli Tuipulotu,39,,DE (DL17),LAC
+Caleb Downs,40,,S (DB3),DAL
+Dillon Thieneman,41,,S (DB4),CHI
+Zack Baun,42,,LB21,PHI
+TJ Watt,43,,DE (DL18),PIT
+Quay Walker,44,,LB22,LV
+Barrett Carter,45,,LB23,CIN
+Byron Young,46,,DE (DL19),LAR
+Demetrius Knight Jr,47,,LB24,CIN
+Blake Cashman,48,,LB25,MIN
+Foye Oluokun,49,,LB26,JAC
+Jaishawn Barham,50,,LB27,DAL
+Jalen Carter,51,,DT (DL20),PHI
+Jack Campbell,52,,LB28,DET
+Dexter Lawrence,53,,DT (DL21),CIN
+Jeremiah Trotter Jr,54,,LB29,PHI
+Kaden Elliss,55,,LB30,NO
+Alex Singleton,56,,LB31,DEN
+Lukas Van Ness,57,,DE (DL22),GB
+Danielle Hunter,58,,DE (DL23),HOU
+Mason Graham,59,,DT (DL24),CLE
+Chase Young,60,,DE (DL25),NO
+Zach Allen,61,,DT (DL26),DEN
+Brian Branch,62,,S (DB5),DET
+Donovan Ezeiruaku,63,,DE (DL27),DAL
+Akheem Mesidor,64,,DE (DL28),LAC
+Devin Bush,65,,LB32,CHI
+Cooper DeJean,66,,CB (DB6),PHI
+Andrew Van Ginkel,67,,DE (DL29),MIN
+Terrel Bernard,68,,LB33,BUF
+Nate Landman,69,,LB34,LAR
+Ventrell Miller,70,,LB35,JAC
+Daiyan Henley,71,,LB36,LAC
+Azeez Al-Shaair,72,,LB37,HOU
+Laiatu Latu,73,,DE (DL30),IND
+Alex Highsmith,74,,DE (DL31),PIT
+Josh Hines-Allen,75,,DE (DL32),JAC
+Kobie Turner,76,,DT (DL33),LAR
+Drake Thomas,77,,LB38,SEA
+Chop Robinson,78,,DE (DL34),MIA
+James Pearce Jr,79,,DE (DL35),ATL
+Boye Mafe,80,,DE (DL36),CIN
+Jared Verse,81,,DE (DL37),CLE
+Kaleb Elarms-Orr,82,,LB39,BUF
+Jake Golday,83,,LB40,MIN
+Tremaine Edmunds,84,,LB41,NYG
+Jaelan Phillips,85,,DE (DL38),CAR
+Leonard Williams,86,,DT (DL39),SEA
+DeForest Buckner,87,,DT (DL40),SF
+Quentin Lake,88,,S (DB7),LAR
+Quincy Williams,89,,LB42,CLE
+Jaden Dugger,90,,LB43,SF
+Nick Herbig,91,,DE (DL41),PIT
+Evan Williams,92,,S (DB8),GB
+Nick Cross,93,,S (DB9),WAS
+Jalen Pitre,94,,S (DB10),HOU
+Travon Walker,95,,DE (DL42),JAC
+Danny Stutsman,96,,LB44,NO
+Travis Hunter,97,,WR1,JAC
+Tykee Smith,98,,S (DB11),TB
+Gabe Jacas,99,,DE (DL43),NE
+Patrick Queen,100,,LB45,PIT
+AJ Haulcy,101,,S (DB12),IND
+Budda Baker,102,,S (DB13),ARI
+Devon Witherspoon,103,,CB (DB14),SEA
+Xavier Watts,104,,S (DB15),ATL
+Ty'Ron Hopper,105,,LB46,GB
+Jalon Walker,106,,DE (DL44),ATL
+Dre Greenlaw,107,,LB47,SF
+Zaire Franklin,108,,LB48,GB
+Derrick Moore,109,,DE (DL45),DET
+Henry To'oTo'o,110,,LB49,HOU
+DeMarvion Overshown,111,,LB50,DAL
+Rueben Bain Jr,112,,DE (DL46),TB
+Kevin Winston Jr,113,,S (DB16),TEN
+Derwin James,114,,S (DB17),LAC
+Trenton Simpson,115,,LB51,BAL
+Jonas Sanker,116,,S (DB18),NO
+Jordan Battle,117,,S (DB19),CIN
+Talanoa Hufanga,118,,S (DB20),DEN
+Teddye Buchanan,119,,LB52,BAL
+Tre'von Moehrig,120,,S (DB21),CAR
+Emmanuel McNeil-Warren,121,,S (DB22),CLE
+Walter Nolen,122,,DT (DL47),ARI
+Bobby Okereke,123,,LB53,CAR
+Derrick Harmon,124,,DT (DL48),PIT
+Jonathan Greenard,125,,DE (DL49),PHI
+Treydan Stukes,126,,S (DB23),LV
+Harold Perkins Jr,127,,LB54,ATL
+Julian Love,128,,S (DB24),SEA
+Alim McNeill,129,,DT (DL50),DET
+Gervon Dexter,130,,DL51,ATL
+Demario Davis,131,,LB55,NYJ
+Eric Wilson,132,,LB56,MIN
+Mike Green,133,,DE (DL52),BAL
+Austin Booker,134,,DE (DL53),CHI
+R Mason Thomas,135,,DE (DL54),KC
+Malachi Lawrence,136,,DE (DL55),DAL
+Mack Wilson,137,,LB57,ARI
+Jeremy Chinn,138,,S (DB25),LV
+Xavier McKinney,139,,S (DB26),GB
+Antoine Winfield,140,,S (DB27),TB
+Frankie Luvu,141,,LB58,WAS
+Carl Granderson,142,,DE (DL56),NO
+Jonathon Cooper,143,,DE (DL57),DEN
+Deone Walker,144,,DT (DL58),BUF
+TJ Edwards,145,,LB59,CHI
+Robert Spillane,146,,LB60,NE
+Ed Oliver,147,,DT (DL59),BUF
+Jermaine Johnson,148,,DE (DL60),TEN
+Kamren Curl,149,,S (DB28),LAR
+Will McDonald IV,150,,DE (DL61),NYJ
