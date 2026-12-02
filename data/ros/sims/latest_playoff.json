@@ -1,26 +1,26 @@
 {
-  "computedAt": "2026-12-01T07:22:24.181362+00:00",
+  "computedAt": "2026-12-02T06:14:41.590345+00:00",
   "playoffOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
-      "championshipOdds": 0.988,
+      "championshipOdds": 0.9254,
       "championshipOddsCi": [
-        0.9849,
-        0.9905
+        0.9198,
+        0.9307
       ],
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.01,
+      "expectedFinish": 1.07,
       "byeOdds": 1.0,
       "topSeedOdds": 1.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 25.98,
+      "expectedWins": 25.92,
       "medianFinalSeed": 1,
       "mostLikelySeed": 1,
       "seedDistribution": [
@@ -48,59 +48,59 @@
         0.0,
         0.0,
         0.0,
-        0.015333333333333332,
-        0.9846666666666667
+        0.07988888888888888,
+        0.9201111111111111
       ],
       "finalWins": {
-        "mean": 11.98,
+        "mean": 11.92,
         "p10": 12.0,
         "p50": 12.0,
         "p90": 12.0
       },
       "finalPointsFor": {
-        "mean": 6445.64,
-        "p10": 6388.73,
-        "p50": 6445.02,
-        "p90": 6503.6
+        "mean": 6487.53,
+        "p10": 6419.19,
+        "p50": 6488.01,
+        "p90": 6555.21
       },
       "division": 2,
       "divisionName": "Sweet Pepper Bacon",
-      "divisionChampionOdds": 0.9847,
+      "divisionChampionOdds": 0.9201,
       "divisionChampionOddsCi": [
-        0.9812,
-        0.9875
+        0.9143,
+        0.9255
       ],
       "divisionTitleBasis": "outright_only",
-      "divisionTitleTieOdds": 0.0153
+      "divisionTitleTieOdds": 0.0799
     },
     {
       "ownerId": "1012114412049731584",
       "displayName": "Joey",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
-      "finalsOdds": 0.0437,
-      "semifinalOdds": 0.9338,
-      "expectedFinish": 3.16,
+      "finalsOdds": 0.0102,
+      "semifinalOdds": 0.7959,
+      "expectedFinish": 3.61,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 20.81,
+      "expectedWins": 20.91,
       "medianFinalSeed": 3,
       "mostLikelySeed": 3,
       "seedDistribution": [
         0.0,
         0.0,
-        0.834,
-        0.1635,
-        0.0025,
+        0.9527777777777777,
+        0.04033333333333333,
+        0.006888888888888889,
         0.0,
         0.0,
         0.0,
@@ -117,64 +117,64 @@
         0.0,
         0.0,
         0.0,
-        0.06,
-        0.12883333333333333,
-        0.8111666666666667,
+        0.04455555555555556,
+        0.025,
+        0.9304444444444444,
         0.0,
         0.0
       ],
       "finalWins": {
-        "mean": 9.82,
-        "p10": 9.0,
+        "mean": 9.93,
+        "p10": 10.0,
         "p50": 10.0,
         "p90": 10.0
       },
       "finalPointsFor": {
-        "mean": 5383.42,
-        "p10": 5325.79,
-        "p50": 5383.65,
-        "p90": 5441.14
+        "mean": 5381.73,
+        "p10": 5314.84,
+        "p50": 5381.66,
+        "p90": 5449.02
       },
       "division": 3,
       "divisionName": "Barbacoa",
-      "divisionChampionOdds": 0.0943,
+      "divisionChampionOdds": 0.3012,
       "divisionChampionOddsCi": [
-        0.0872,
-        0.102
+        0.2918,
+        0.3108
       ],
       "divisionTitleBasis": "outright_only",
-      "divisionTitleTieOdds": 0.7507
+      "divisionTitleTieOdds": 0.6533
     },
     {
       "ownerId": "1208452010173538304",
       "displayName": "Kich",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.1068,
-      "expectedFinish": 6.56,
+      "semifinalOdds": 0.394,
+      "expectedFinish": 5.41,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 18.39,
+      "expectedWins": 19.14,
       "medianFinalSeed": 5,
       "mostLikelySeed": 5,
       "seedDistribution": [
         0.0,
         0.0,
         0.0,
-        0.004666666666666667,
-        0.987,
-        0.007166666666666667,
-        0.0011666666666666668,
+        0.048666666666666664,
+        0.9327777777777778,
+        0.017,
+        0.0015555555555555555,
         0.0,
         0.0,
         0.0,
@@ -188,55 +188,55 @@
         0.0,
         0.0,
         0.0,
-        0.0036666666666666666,
-        0.9355,
-        0.06066666666666667,
-        0.00016666666666666666,
+        0.013777777777777778,
+        0.9113333333333333,
+        0.072,
+        0.0028888888888888888,
         0.0,
         0.0
       ],
       "finalWins": {
-        "mean": 9.35,
+        "mean": 9.65,
         "p10": 9.0,
-        "p50": 9.0,
+        "p50": 10.0,
         "p90": 10.0
       },
       "finalPointsFor": {
-        "mean": 4998.29,
-        "p10": 4948.86,
-        "p50": 4998.24,
-        "p90": 5046.92
+        "mean": 5018.04,
+        "p10": 4961.12,
+        "p50": 5017.86,
+        "p90": 5075.06
       },
       "division": 3,
       "divisionName": "Barbacoa",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
-      "divisionTitleTieOdds": 0.0058
+      "divisionTitleTieOdds": 0.0156
     },
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
-      "championshipOdds": 0.012,
+      "championshipOdds": 0.0746,
       "championshipOddsCi": [
-        0.0095,
-        0.0151
+        0.0693,
+        0.0802
       ],
-      "finalsOdds": 0.9545,
-      "semifinalOdds": 0.9987,
-      "expectedFinish": 2.04,
+      "finalsOdds": 0.9898,
+      "semifinalOdds": 0.9992,
+      "expectedFinish": 1.94,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 24.02,
+      "expectedWins": 24.08,
       "medianFinalSeed": 2,
       "mostLikelySeed": 2,
       "seedDistribution": [
@@ -264,60 +264,60 @@
         0.0,
         0.0,
         0.0,
-        0.9846666666666667,
-        0.015333333333333332
+        0.9201111111111111,
+        0.07988888888888888
       ],
       "finalWins": {
-        "mean": 12.02,
+        "mean": 12.08,
         "p10": 12.0,
         "p50": 12.0,
         "p90": 12.0
       },
       "finalPointsFor": {
-        "mean": 5725.14,
-        "p10": 5672.28,
-        "p50": 5724.82,
-        "p90": 5778.12
+        "mean": 5806.09,
+        "p10": 5743.43,
+        "p50": 5805.79,
+        "p90": 5867.82
       },
       "division": 2,
       "divisionName": "Sweet Pepper Bacon",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
-      "divisionTitleTieOdds": 0.0153
+      "divisionTitleTieOdds": 0.0799
     },
     {
       "ownerId": "609821340567941120",
       "displayName": "Eric",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
-      "finalsOdds": 0.0018,
-      "semifinalOdds": 0.867,
-      "expectedFinish": 3.5,
+      "finalsOdds": 0.0,
+      "semifinalOdds": 0.5823,
+      "expectedFinish": 4.64,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 20.87,
+      "expectedWins": 20.6,
       "medianFinalSeed": 4,
       "mostLikelySeed": 4,
       "seedDistribution": [
         0.0,
         0.0,
-        0.166,
-        0.8318333333333333,
-        0.002,
-        0.00016666666666666666,
+        0.04722222222222222,
+        0.9102222222222223,
+        0.03966666666666667,
+        0.0028888888888888888,
         0.0,
         0.0,
         0.0,
@@ -332,51 +332,51 @@
         0.0,
         0.0,
         0.0,
-        0.001,
-        0.0018333333333333333,
-        0.8093333333333333,
-        0.18783333333333332,
+        0.025666666666666667,
+        0.02022222222222222,
+        0.8886666666666667,
+        0.06544444444444444,
         0.0,
         0.0
       ],
       "finalWins": {
-        "mean": 10.0,
+        "mean": 9.95,
         "p10": 10.0,
         "p50": 10.0,
         "p90": 10.0
       },
       "finalPointsFor": {
-        "mean": 5243.77,
-        "p10": 5182.95,
-        "p50": 5242.8,
-        "p90": 5305.2
+        "mean": 5183.13,
+        "p10": 5123.51,
+        "p50": 5183.29,
+        "p90": 5242.38
       },
       "division": 3,
       "divisionName": "Barbacoa",
-      "divisionChampionOdds": 0.1548,
+      "divisionChampionOdds": 0.0443,
       "divisionChampionOddsCi": [
-        0.1459,
-        0.1642
+        0.0403,
+        0.0488
       ],
       "divisionTitleBasis": "outright_only",
-      "divisionTitleTieOdds": 0.7503
+      "divisionTitleTieOdds": 0.6508
     },
     {
       "ownerId": "714912789268865024",
       "displayName": "MaKayla",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0002,
-      "expectedFinish": 5.47,
+      "semifinalOdds": 0.0021,
+      "expectedFinish": 5.31,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -387,10 +387,10 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.004666666666666667,
-        0.45916666666666667,
-        0.5361666666666667,
+        0.0007777777777777777,
+        0.015,
+        0.288,
+        0.6962222222222222,
         0.0,
         0.0,
         0.0,
@@ -403,31 +403,31 @@
         0.0,
         0.0,
         0.0,
-        0.05516666666666667,
-        0.9401666666666667,
-        0.0026666666666666666,
-        0.0011666666666666668,
-        0.0008333333333333334,
+        0.17155555555555554,
+        0.7891111111111111,
+        0.023777777777777776,
+        0.014333333333333333,
+        0.0012222222222222222,
         0.0,
         0.0
       ],
       "finalWins": {
-        "mean": 8.93,
-        "p10": 9.0,
+        "mean": 8.84,
+        "p10": 8.0,
         "p50": 9.0,
         "p90": 9.0
       },
       "finalPointsFor": {
-        "mean": 4810.73,
-        "p10": 4768.39,
-        "p50": 4810.48,
-        "p90": 4853.34
+        "mean": 4836.88,
+        "p10": 4785.24,
+        "p50": 4836.75,
+        "p90": 4888.6
       },
       "division": 1,
       "divisionName": "The Pit",
       "divisionChampionOdds": 1.0,
       "divisionChampionOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "divisionTitleBasis": "outright_only",
@@ -438,21 +438,21 @@
       "displayName": "Collin",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9994,
+        0.9996,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0935,
-      "expectedFinish": 5.26,
+      "semifinalOdds": 0.2264,
+      "expectedFinish": 5.02,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 16.65,
+      "expectedWins": 16.91,
       "medianFinalSeed": 6,
       "mostLikelySeed": 6,
       "seedDistribution": [
@@ -460,9 +460,9 @@
         0.0,
         0.0,
         0.0,
-        0.003833333333333333,
-        0.5335,
-        0.46266666666666667,
+        0.005666666666666667,
+        0.6921111111111111,
+        0.3022222222222222,
         0.0,
         0.0,
         0.0,
@@ -475,9 +475,9 @@
         0.0,
         0.0,
         0.0,
-        0.9448333333333333,
-        0.05516666666666667,
-        0.0,
+        0.8284444444444444,
+        0.17144444444444445,
+        0.00011111111111111112,
         0.0,
         0.0,
         0.0,
@@ -490,17 +490,17 @@
         "p90": 8.0
       },
       "finalPointsFor": {
-        "mean": 4834.71,
-        "p10": 4768.44,
-        "p50": 4834.28,
-        "p90": 4902.01
+        "mean": 4882.8,
+        "p10": 4816.05,
+        "p50": 4882.31,
+        "p90": 4950.71
       },
       "division": 2,
       "divisionName": "Sweet Pepper Bacon",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -511,12 +511,12 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
@@ -524,7 +524,7 @@
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 1.0,
-      "expectedWins": 2.07,
+      "expectedWins": 2.21,
       "medianFinalSeed": 11,
       "mostLikelySeed": 11,
       "seedDistribution": [
@@ -556,23 +556,23 @@
         0.0
       ],
       "finalWins": {
-        "mean": 2.07,
+        "mean": 2.2,
         "p10": 2.0,
         "p50": 2.0,
-        "p90": 2.0
+        "p90": 3.0
       },
       "finalPointsFor": {
-        "mean": 3418.63,
-        "p10": 3372.81,
-        "p50": 3418.87,
-        "p90": 3464.76
+        "mean": 3478.28,
+        "p10": 3426.98,
+        "p50": 3478.18,
+        "p90": 3530.21
       },
       "division": 1,
       "divisionName": "The Pit",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -583,12 +583,12 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
@@ -634,17 +634,17 @@
         "p90": 0.0
       },
       "finalPointsFor": {
-        "mean": 3005.57,
-        "p10": 2973.14,
-        "p50": 3005.55,
-        "p90": 3037.75
+        "mean": 3033.49,
+        "p10": 2998.14,
+        "p50": 3033.45,
+        "p90": 3069.11
       },
       "division": 2,
       "divisionName": "Sweet Pepper Bacon",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -655,16 +655,16 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
-      "expectedFinish": 8.92,
+      "expectedFinish": 8.69,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 1.0,
@@ -679,8 +679,8 @@
         0.0,
         0.0,
         0.0,
-        0.081,
-        0.919,
+        0.31222222222222223,
+        0.6877777777777778,
         0.0,
         0.0,
         0.0
@@ -689,8 +689,8 @@
         0.0,
         0.0,
         0.0,
-        0.116,
-        0.884,
+        0.023,
+        0.977,
         0.0,
         0.0,
         0.0,
@@ -706,17 +706,17 @@
         "p90": 5.0
       },
       "finalPointsFor": {
-        "mean": 4019.09,
-        "p10": 3973.64,
-        "p50": 4018.61,
-        "p90": 4064.6
+        "mean": 4018.64,
+        "p10": 3974.27,
+        "p50": 4019.1,
+        "p90": 4062.87
       },
       "division": 1,
       "divisionName": "The Pit",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -727,20 +727,20 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
-      "expectedFinish": 8.08,
+      "expectedFinish": 8.31,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 1.0,
-      "expectedWins": 9.26,
+      "expectedWins": 8.28,
       "medianFinalSeed": 8,
       "mostLikelySeed": 8,
       "seedDistribution": [
@@ -751,8 +751,8 @@
         0.0,
         0.0,
         0.0,
-        0.919,
-        0.081,
+        0.6877777777777778,
+        0.31222222222222223,
         0.0,
         0.0,
         0.0
@@ -761,8 +761,8 @@
         0.0,
         0.0,
         0.0,
-        0.884,
-        0.116,
+        0.977,
+        0.023,
         0.0,
         0.0,
         0.0,
@@ -772,23 +772,23 @@
         0.0
       ],
       "finalWins": {
-        "mean": 3.83,
+        "mean": 3.41,
         "p10": 3.0,
-        "p50": 4.0,
-        "p90": 5.0
+        "p50": 3.0,
+        "p90": 4.0
       },
       "finalPointsFor": {
-        "mean": 4473.92,
-        "p10": 4379.06,
-        "p50": 4474.82,
-        "p90": 4566.59
+        "mean": 4400.31,
+        "p10": 4311.71,
+        "p50": 4400.63,
+        "p90": 4489.33
       },
       "division": 3,
       "divisionName": "Barbacoa",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -799,12 +799,12 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
@@ -850,17 +850,17 @@
         "p90": 3.0
       },
       "finalPointsFor": {
-        "mean": 3894.18,
-        "p10": 3856.01,
-        "p50": 3894.14,
-        "p90": 3932.13
+        "mean": 3880.41,
+        "p10": 3841.44,
+        "p50": 3880.43,
+        "p90": 3919.22
       },
       "division": 1,
       "divisionName": "The Pit",
       "divisionChampionOdds": 0.0,
       "divisionChampionOddsCi": [
         0.0,
-        0.0006
+        0.0004
       ],
       "divisionTitleBasis": "outright_only",
       "divisionTitleTieOdds": 0.0
@@ -883,7 +883,7 @@
       "affectsPlayoffs": false
     }
   },
-  "n_simulations": 6000,
+  "n_simulations": 9000,
   "converged": true,
   "worstPlayoffOddsSe": 0.0,
   "oddsSeTolerance": 0.005,
@@ -897,7 +897,7 @@
     "reason": "",
     "seedType": "reseed",
     "seedTypeReason": "",
-    "divisions": 3,
+    "divisions": 0,
     "divisionsReason": "",
     "divisionRule": "recorded_no_playoff_effect",
     "leagueRules": {

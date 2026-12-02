@@ -1,10 +1,10 @@
 {
-  "computedAt": "2026-12-01T07:22:24.181362+00:00",
-  "forecastSha256": "d44efd7d36d6b27213be260c2021d3025e75aed9b7095c4e8c16cfecaf1988c6",
+  "computedAt": "2026-12-02T06:14:41.590345+00:00",
+  "forecastSha256": "5a2d2f7fbe73d63762d3b8d19a8267cf2279cf36164f54fd7b82557cc3bd2004",
   "inputs": {
     "contractGeneration": null,
-    "inputsSha256": "bfcafbd81e8ebd62bcb61696453effc1d80c19c39d6827fdda4c001fec0cfb43",
-    "leagueSnapshotGeneratedAt": "2026-12-01T07:22:22+00:00",
+    "inputsSha256": "b386eb43c032759ab31e54297c7e94721670528d47e4a9a77901a9bd48caa6b8",
+    "leagueSnapshotGeneratedAt": "2026-12-02T06:14:40+00:00",
     "leagueSnapshotScope": [
       "season",
       "league_id",
@@ -14,21 +14,21 @@
       "winners_bracket",
       "losers_bracket"
     ],
-    "leagueSnapshotSha256": "af5a425b0350f61daac5f13ee6e2f8f26d164789b2b9ec4da43426052c80d493",
+    "leagueSnapshotSha256": "8c37a7d9fd4fb0b88b471641ce19292ce3e4ddf3317c5cbb360ff972c74999b5",
     "pointsModelFallbackSha256": "67ee9153fce3166a2b8568add3a0af51479077d117b210fd90fa1bd03dc98f96",
     "pointsModelFileSha256": null,
     "pointsModelSource": "fallback-constants",
-    "rosAggregateSha256": "bbf3798612c4109a01ddd022f5ab6c49a55cbead26d79cd0051ba9455881cad0",
-    "rosAggregatedAt": "2026-12-01T07:22:17.763407+00:00",
+    "rosAggregateSha256": "ef90d0f1366bd10ae5723c59eb5874d1015f054a95d0baff10c1f9e646d91ca8",
+    "rosAggregatedAt": "2026-12-02T06:14:35.857921+00:00",
     "teamStrengthFileFresh": true,
-    "teamStrengthFileSha256": "977a1ce1f9ba20f0c1c98c5b8e831b90cb8efe7c0944c89025c9e1c9091ac067"
+    "teamStrengthFileSha256": "158ad8c566234e1b5c93befe6717cab48644d0b9d0a0ad964196b966ff1e73c6"
   },
   "kind": "championship",
   "lastScoredWeek": 12,
   "leagueKey": "dynasty_main",
   "model": {
-    "codeSha": "70e6c79e486e581f34827a599467c828752a9dd4",
-    "codeShaCapturedAt": "2026-12-01T07:22:16.067089+00:00",
+    "codeSha": "ceefaf7d6615bc38c735b378e1dcf66bd91fed5c",
+    "codeShaCapturedAt": "2026-12-02T06:14:33.812723+00:00",
     "codeShaSource": "refs/heads/main",
     "simParams": {
       "bestBall": true,
@@ -114,7 +114,7 @@
     },
     "simParamsSha256": "bdf1fe829605ac0ac501958ac607090a49acba607aaeba2d4710980ad7d72822"
   },
-  "nSimulations": 6000,
+  "nSimulations": 9000,
   "nullReasons": {
     "inputs.contractGeneration": "not_an_input_of_the_playoff_or_title_simulators",
     "inputs.pointsModelFileSha256": "fallback_constants_in_use:file_absent"
