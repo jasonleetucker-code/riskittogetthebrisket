@@ -66,11 +66,11 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 65,,Maxx Crosby,DL,1.03,13,29.3,63,372,501,699,,7
 66,,Gregory Rousseau,DL,6.08,7,26.6,77,316,521,794,,7
 67,,Abdul Carter,DL,3.03,8,23.2,48,300,498,936,,7
-68,,Jalen Carter,DL,6.04,10,25.6,48,319,513,858,,7
+68,,Jalen Carter,DL,6.04,10,25.7,48,319,513,858,,7
 69,,Riley Moss,DB,18.09,10,26.8,68,317,502,831,,7
 70,,Antoine Winfield Jr.,DB,7.09,10,28.3,59,315,496,866,,7
 71,,Nate Wiggins,DB,77.03,13,23.3,50,314,505,893,,7
-72,,Jared Verse,DL,1.12,11,26,53,316,521,795,,6
+72,,Jared Verse,DL,1.12,11,26.1,53,316,521,795,,6
 73,,Drue Tranquill,LB,10.06,5,31.3,69,273,399,569,,6
 74,,Eric Wilson,LB,11.03,6,32.2,66,279,398,554,,6
 75,,Cole Bishop,DB,8.03,7,24.1,54,307,497,872,,6
@@ -120,7 +120,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 119,,Yaya Diaby,DL,8.01,10,27.5,48,250,388,555,,3
 120,,Gervon Dexter,DL,82.10,11,25.1,38,237,381,637,,3
 121,,Jalyx Hunt,DL,10.08,10,25.7,37,238,393,599,,3
-122,,Will McDonald,DL,16.06,13,27.4,34,254,395,565,,3
+122,,Will McDonald,DL,16.06,13,27.5,34,254,395,565,,3
 123,,Jonathan Greenard,DL,12.06,10,29.5,44,268,361,504,,3
 124,,Kobie Turner,DL,14.02,11,27.6,40,245,379,576,,3
 125,,Keisean Nixon,DB,20.03,11,29.4,68,280,425,641,,3
@@ -146,7 +146,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 145,,Gabe Jacas,DL,64.11,11,22.5,27,190,315,617,,2
 146,,Teddye Buchanan,LB,16.07,13,24.2,11,211,340,618,,2
 147,,Trent McDuffie,DB,9.09,11,26.2,58,258,395,674,,2
-148,,Montez Sweat,DL,8.05,10,30.2,55,228,296,428,,2
+148,,Montez Sweat,DL,8.05,10,30.3,55,228,296,428,,2
 149,,Kamren Kinchens,DB,75.04,11,24.2,40,249,404,745,,2
 150,,Mike Sainristil,DB,18.11,7,26.2,5,277,423,722,,2
 151,,Mack Wilson,LB,13.11,14,28.8,54,212,323,490,,2
@@ -274,7 +274,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 273,,Jalen Thompson,DB,15.02,14,28.3,49,214,324,509,,-2
 274,,Brandon Stephens,DB,23.04,13,28.9,49,215,326,492,,-2
 275,,Derrick Moore,DL,18.03,6,23.9,38,95,158,295,,-2
-276,,Ja'Quan McMillian,DB,30.09,10,26.4,37,209,319,545,,-2
+276,,Ja'Quan McMillian,DB,30.09,10,26.5,37,209,319,545,,-2
 277,,Vita Vea,DL,54.08,10,31.8,34,117,151,225,,-2
 278,,Montaric Brown,DB,36.01,7,27.3,12,218,340,568,,-2
 279,,Harrison Phillips,DL,53.10,13,30.8,29,120,158,222,,-2
@@ -304,7 +304,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 303,,Ashton Gillotte,DL,68.04,5,24.1,32,79,130,244,,-3
 304,,Grover Stewart,DL,55.12,13,33.1,31,102,127,191,,-3
 305,,Renardo Green,DB,76.04,8,26,55,194,296,505,,-3
-306,,Kenny Clark,DL,25.07,14,31.1,27,101,134,188,,-3
+306,,Kenny Clark,DL,25.07,14,31.2,27,101,134,188,,-3
 307,,Coby Bryant,DB,36.08,10,27.7,0,215,331,537,,-3
 308,,Denzel Ward,DB,54.09,11,29.6,50,200,303,457,,-3
 309,,Craig Woodson,DB,67.03,11,25.8,40,196,304,503,,-3
@@ -330,7 +330,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 329,,Tariq Woolen,DB,34.03,10,27.6,15,191,299,498,,-4
 330,,Budda Baker,DB,4.08,14,30.8,57,193,280,396,,-4
 331,,DeMarcus Lawrence,DL,62.04,11,34.6,37,59,78,139,,-4
-332,,Adetomiwa Adebawore,DL,80.12,13,25.7,35,50,82,143,,-4
+332,,Adetomiwa Adebawore,DL,80.12,13,25.8,35,50,82,143,,-4
 333,,Jaylon Johnson,DB,46.01,10,27.6,41,179,283,465,,-4
 334,,Davon Godchaux,DL,21.06,7,32,4,66,85,126,,-4
 335,,A.J. Terrell,DB,46.02,11,28.2,52,174,275,437,,-5
@@ -398,9 +398,9 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 397,,Jahdae Barron,DB,70.07,10,24.9,11,117,183,316,,-10
 398,,Donte Jackson,DB,23.10,7,31,32,122,175,242,,-10
 399,,Dante Trader Jr.,DB,66.06,6,23.8,43,98,159,296,,-10
-400,,Anthony Nelson,DL,49.01,10,29.7,21,98,128,185,,-10
+400,,Anthony Nelson,DL,49.01,10,29.8,21,98,128,185,,-10
 401,,Justin Jefferson,LB,63.03,11,23.7,11,87,140,255,,-10
-402,,Ty Okada,DB,78.05,11,27.4,49,93,148,262,,-10
+402,,Ty Okada,DB,78.05,11,27.5,49,93,148,262,,-10
 403,,Alohi Gilman,DB,19.04,5,29.2,49,98,148,224,,-10
 404,,Eric Murray,DB,59.10,7,32.8,0,121,162,222,,-11
 405,,Denzel Perryman,LB,61.06,7,33.9,29,84,105,151,,-11
@@ -424,13 +424,13 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 423,,Zakee Wheatley,DB,63.04,5,24.8,17,0,0,0,,-18
 424,,Tony Adams,DB,30.02,9,27.8,16,0,0,0,,-18
 425,,Carrington Valentine,DB,22.08,11,25.2,13,0,0,0,,-18
-426,,Jeremiah Owusu-Koramoah,LB,42.06,11,27,0,0,0,0,,-18
+426,,Jeremiah Owusu-Koramoah,LB,42.06,11,27.1,0,0,0,0,,-18
 427,,JD Bertrand,LB,73.08,11,26.5,0,0,0,0,,-18
 428,,Jimmy Rolder,LB,63.08,6,22.8,0,0,0,0,,-18
 429,,Mike Hughes,DB,54.05,11,29.8,10,0,0,0,,-18
 430,,Darien Porter,DB,24.08,13,25.8,0,0,0,0,,-18
 431,,Colton Hood,DB,19.11,8,21.8,0,0,0,0,,-18
-432,,Reddy Steward,DB,71.06,14,25.5,0,0,0,0,,-18
+432,,Reddy Steward,DB,71.06,14,25.6,0,0,0,0,,-18
 433,,Kristian Fulton,DB,46.05,5,28.3,0,0,0,0,,-18
 434,,Darrell Baker Jr.,DB,31.04,6,28.7,0,0,0,0,,-18
 435,,Ennis Rakestraw Jr.,DB,27.06,6,24.4,0,0,0,0,,-18
