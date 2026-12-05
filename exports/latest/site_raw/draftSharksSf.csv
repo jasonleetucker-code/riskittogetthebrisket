@@ -1,6 +1,6 @@
 Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr. Proj,DS Analysis,3D Value +
 1,,Josh Allen,QB,91.11,7,30.5,163,1412,2299,4358,"Allen turns 31 this offseason, but he's playing some of the most efficient football of his career and still piling up rushing scores. He's beaten his expected fantasy output every season we have data for, which keeps him the safest dynasty QB1 on the board.",100
-2,,Joe Burrow,QB,100.06,6,29.9,165,1354,2189,4107,"Burrow is healthy and posting the best TD rate of his career this year, a reminder that few passers can match his efficiency. The injury history is the only knock, and it's why he sits a notch below the top two.",88
+2,,Joe Burrow,QB,100.06,6,29.9,164,1354,2189,4107,"Burrow is healthy and posting the best TD rate of his career this year, a reminder that few passers can match his efficiency. The injury history is the only knock, and it's why he sits a notch below the top two.",88
 3,,Caleb Williams,QB,127.05,10,25,160,1246,2059,3981,"Williams went from 31.7 points below expectation as a rookie to above it in Year 2, and his efficiency has taken another step this season. At 25 with real rushing ability, he's a locked-in dynasty QB1 for the next decade.",74
 4,,Drake Maye,QB,126.11,11,24.3,26,1264,2140,4184,"Maye made a massive Year 2 leap, jumping from 6.7 to 8.9 yards per attempt, and he's stayed efficient this season even with more turnovers. He's 24, he runs and he's still on his rookie deal, which makes him one of the best long-term holds at the position.",73
 5,,Trevor Lawrence,QB,105.06,7,27.1,146,1221,2002,3898,"Lawrence beat his expected output in 2025 after three straight years below it, and his passing efficiency has climbed again this season. At 27 with four years left on his deal, he's settled in as a legit dynasty QB1.",68
@@ -41,8 +41,8 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 40,,Chris Olave,WR,114.02,8,26.4,63,528,861,1584,"Olave has been a consistent 2.0+ YPRR producer with a 29% target share in 2025. Concussions are the lingering concern, but at 26 and signed through 2031, he's a solid dynasty WR2.",30
 41,,Nico Collins,WR,108.02,8,27.7,61,536,859,1527,"Collins has been one of the most efficient WRs in football, with 2.4+ YPRR in three of the last four seasons. He's nearly 28 and has missed time in most years, but he's a strong WR2 when healthy.",29
 42,,Colston Loveland,TE,143.05,10,22.6,17,491,822,1578,"Loveland beat his expected output by 19.4 points as a rookie, but his efficiency has cooled in Year 2. He's 22 and still has a big role in Chicago, making him a long-term TE1.",29
-43,,Tee Higgins,WR,103.04,6,27.8,67,536,848,1472,"Higgins has beaten his expected output in every season we have data for, and he's having one of his best years. He's nearly 28 and signed through 2029, so he's a win-now WR2 with a few good years left.",29
-44,,De'Von Achane,RB,121.04,6,25.1,0,523,790,1211,"Achane is recovering from a torn ACL, which clouds his short-term outlook. Before the injury he was one of the most explosive backs in football with 85+ targets in back-to-back seasons, and at 25 he has time to rebuild that value.",29
+43,,De'Von Achane,RB,121.04,6,25.1,0,523,790,1211,"Achane is recovering from a torn ACL, which clouds his short-term outlook. Before the injury he was one of the most explosive backs in football with 85+ targets in back-to-back seasons, and at 25 he has time to rebuild that value.",29
+44,,Tee Higgins,WR,103.04,6,27.8,67,536,848,1472,"Higgins has beaten his expected output in every season we have data for, and he's having one of his best years. He's nearly 28 and signed through 2029, so he's a win-now WR2 with a few good years left.",29
 45,,Carnell Tate,WR,159.09,9,21.8,60,490,830,1619,"Tate is a 21-year-old rookie who's earned a full-time role in Tennessee right away. His youth and route-running give him a high ceiling, making him a top dynasty stash at the position.",28
 46,,Isaiah Likely,TE,113.07,8,26.6,52,505,782,1346,"Likely spent years as an efficient part-timer in Baltimore, and he's broken out as New York's starter this season. He's 26 and signed through 2029, making him a legit TE1.",28
 47,,Tyler Warren,TE,143.04,13,24.5,48,441,718,1353,"Warren earned a 21.5% target share as a rookie, but his efficiency has slipped further this year. He's 24 with three-down usage, so the volume should keep him in the TE1 mix while he develops.",26
@@ -133,20 +133,20 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 132,,Ryan Flournoy,WR,134.07,14,27.1,40,346,545,941,"Flournoy has been efficient in a part-time role (1.82 YPRR in 2025) and has worked his way into more snaps. He's 27, so his ceiling is a WR5 with spot-start value.",13
 133,,AJ Barner,TE,130.03,11,24.6,36,226,366,656,"Barner beat expectation by 26 points in 2025, but he's struggled this year with an extremely low aDOT. He's 24, making him a TE3.",13
 134,,Braelon Allen,RB,129.03,13,22.8,51,265,419,692,"Allen is a powerful 22-year-old who's carved out a bigger role in New York. His receiving work is limited, which caps his ceiling, but he's a young RB3 with upside.",13
-135,,Gunnar Helm,TE,143.10,9,24.2,25,226,366,656,Helm flashed as a rookie with a 23.7% TPRR on a part-time role. He's 24 and a TE3 with upside.,13
-136,,Oronde Gadsden II,TE,147.08,7,23.4,33,213,363,674,"Gadsden had a nice rookie year (664 yards, 1.79 YPRR), but his role has shrunk this season. He's 23, so he's a buy-low TE2/TE3 stash.",13
+135,,Oronde Gadsden II,TE,147.08,7,23.4,33,213,363,674,"Gadsden had a nice rookie year (664 yards, 1.79 YPRR), but his role has shrunk this season. He's 23, so he's a buy-low TE2/TE3 stash.",13
+136,,Gunnar Helm,TE,143.10,9,24.2,25,226,366,656,Helm flashed as a rookie with a 23.7% TPRR on a part-time role. He's 24 and a TE3 with upside.,13
 137,,Nathaniel Dell,WR,120.05,8,27.1,45,334,540,918,"Dell flashed big upside as a rookie (25.2 points over expectation), but injuries have derailed his career since. He's 27 with an expiring deal, making him a deep bench piece.",13
-138,,Chris Bell,WR,159.11,6,22.4,36,315,533,1025,Bell is a 22-year-old rookie with a limited role in Miami. He's a taxi-squad stash.,13
+138,,Chris Bell,WR,159.11,6,22.4,35,315,533,1025,Bell is a 22-year-old rookie with a limited role in Miami. He's a taxi-squad stash.,13
 139,,De'Zhaun Stribling,WR,166.10,8,23.9,34,329,544,975,Stribling is a 23-year-old rookie dealing with an ankle injury. He's a taxi-squad stash until he gets on the field.,13
 140,,Alec Pierce,WR,114.10,13,26.6,0,354,562,958,"Pierce is dealing with a heel injury but topped 1,000 yards in 2025 with a 19.0 aDOT. He's 26 and a boom-bust WR4 in best-ball formats.",13
 141,,Cade Otton,TE,116.01,10,27.6,29,224,347,598,"Otton has a full-time route share but has been below expectation in each of the last two seasons, and he's been even worse this year. He's 27 and a TE3 at best.",13
-142,,Jaylen Warren,RB,118.06,9,28.1,64,281,411,525,"Warren has taken over as Pittsburgh's lead back and has been efficient doing it. He's 28 with one year left on his deal, so he's a solid RB2 for contenders.",12
-143,,Pat Bryant,WR,143.01,10,23.9,40,313,534,973,"Bryant has been a part-time player in Denver through two seasons. He's 23, so he's still a reasonable deep stash.",12
-144,,Jake Ferguson,TE,116.04,14,27.8,31,229,341,562,"Ferguson peaked with 82 catches in 2025, but his receiving role has shrunk this year. He's 27 and signed through 2030, making him a TE2/TE3.",12
+142,,Pat Bryant,WR,143.01,10,23.9,40,313,534,973,"Bryant has been a part-time player in Denver through two seasons. He's 23, so he's still a reasonable deep stash.",12
+143,,Jake Ferguson,TE,116.04,14,27.8,31,229,341,562,"Ferguson peaked with 82 catches in 2025, but his receiving role has shrunk this year. He's 27 and signed through 2030, making him a TE2/TE3.",12
+144,,Jaylen Warren,RB,118.06,9,28.1,64,281,411,525,"Warren has taken over as Pittsburgh's lead back and has been efficient doing it. He's 28 with one year left on his deal, so he's a solid RB2 for contenders.",12
 145,,Rhamondre Stevenson,RB,106.08,11,28.8,66,280,405,509,"Stevenson had a nice bounce-back 2025 (35.6 points over expectation) as the receiving complement in New England. He's nearly 29, so he's a short-term RB3.",12
-146,,Zach Charbonnet,RB,121.05,11,25.8,64,298,380,507,"Charbonnet has been efficient in a committee role, beating his expected output by 13+ points in each of the last two seasons. He's 25 with his contract expiring, and a move to a lead role could unlock RB2 value.",12
-147,,Oscar Delp,TE,161.08,8,23.3,11,204,349,648,"Delp is a 23-year-old rookie who's barely played in New Orleans. He has the athleticism to develop, but he's a taxi-squad stash for now.",12
-148,,Elijah Sarratt,WR,160.01,13,23.5,10,316,535,1025,Sarratt is a 23-year-old rookie who has barely played in Baltimore. He's a taxi-squad stash.,12
+146,,Oscar Delp,TE,161.08,8,23.3,11,204,349,648,"Delp is a 23-year-old rookie who's barely played in New Orleans. He has the athleticism to develop, but he's a taxi-squad stash for now.",12
+147,,Elijah Sarratt,WR,160.01,13,23.5,10,316,535,1025,Sarratt is a 23-year-old rookie who has barely played in Baltimore. He's a taxi-squad stash.,12
+148,,Zach Charbonnet,RB,121.05,11,25.8,64,298,380,507,"Charbonnet has been efficient in a committee role, beating his expected output by 13+ points in each of the last two seasons. He's 25 with his contract expiring, and a move to a lead role could unlock RB2 value.",12
 149,,Travis Hunter,WR,144.03,7,23.5,86,287,486,948,"Hunter is being used almost exclusively on defense right now, which kills his fantasy value. He's 23 with rare talent, so he's a hold only if you believe Jacksonville will move him back to offense.",12
 150,,Jacory Croskey-Merritt,RB,154.08,7,25.6,50,253,387,652,"Croskey-Merritt has been an efficient runner in Washington's backfield as a mid-round pick. He's 25 and doesn't catch many passes, so he's an RB3/RB4.",12
 151,,Elic Ayomanor,WR,142.01,9,23.5,39,304,515,985,"Ayomanor was well below expectation as a rookie (38.5 points short). He's 23 with some size and athleticism, but he's a WR5 until his efficiency improves.",12
@@ -178,10 +178,10 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 177,,Tre Tucker,WR,124.07,13,25.7,44,306,486,872,"Tucker has hovered around expectation as a part-time producer in Las Vegas. He's 25 with his deal up, making him a WR5.",11
 178,,Mitchell Evans,TE,150.08,5,23.7,19,184,297,533,Evans has been a part-time player in Carolina through two seasons. He's 23 and a long shot.,11
 179,,Josh Downs,WR,120.01,5,25.3,49,293,489,858,"Downs was a target magnet in 2024 (29.6% TPRR) before his role shrank in Indianapolis. He's 25 and heading toward free agency, so the right landing spot could revive his value.",11
-180,,Woody Marks,RB,141.04,8,25.9,47,237,360,578,"Marks has been well below expectation in both of his seasons (28.7 points short in 2025). He's 25 and Houston has added competition, making him an RB4.",11
-181,,Mike Gesicki,TE,93.07,6,31.2,31,199,299,433,"Gesicki has been a hit-or-miss producer throughout his career, though he's found the end zone a lot this year. He's 31, so he's a short-term TE3.",11
-182,,Elijah Arroyo,TE,143.11,11,23.7,0,183,302,544,Arroyo is dealing with a shoulder injury and was below expectation as a rookie. He's 23 and a deep stash.,11
-183,,Tony Pollard,RB,97.12,9,29.6,62,272,357,412,"Pollard has seen a nice bump in production this year, but he hasn't been truly efficient since 2022. He's nearly 30 with his deal ending, so he's a win-now RB3.",11
+180,,Mike Gesicki,TE,93.07,6,31.2,31,199,299,433,"Gesicki has been a hit-or-miss producer throughout his career, though he's found the end zone a lot this year. He's 31, so he's a short-term TE3.",11
+181,,Elijah Arroyo,TE,143.11,11,23.7,0,183,302,544,Arroyo is dealing with a shoulder injury and was below expectation as a rookie. He's 23 and a deep stash.,11
+182,,Tony Pollard,RB,97.12,9,29.6,62,272,357,412,"Pollard has seen a nice bump in production this year, but he hasn't been truly efficient since 2022. He's nearly 30 with his deal ending, so he's a win-now RB3.",11
+183,,Woody Marks,RB,141.04,8,25.9,47,237,360,578,"Marks has been well below expectation in both of his seasons (28.7 points short in 2025). He's 25 and Houston has added competition, making him an RB4.",11
 184,,RJ Harvey,RB,141.01,10,25.8,41,277,353,471,"Harvey is dealing with a knee injury, but his receiving profile (26%+ target rate) gives him standalone value. He's 25 and a solid RB3 in Denver's committee.",11
 185,,Colby Parkinson,TE,103.10,11,27.8,35,180,280,471,"Parkinson broke out with eight TDs in 2025 but has never earned a full-time role. He's 27 with an expiring deal, making him a TE3.",11
 186,,Rashod Bateman,WR,107.05,13,27,34,315,484,795,"Bateman's 2024 season (9 TDs, 50.6 points over expectation) looks like an outlier in an otherwise quiet career. He's 26 and signed through 2030, but he's a WR5.",11
@@ -211,24 +211,24 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 210,,Jayden Reed,WR,120.10,11,26.6,0,305,482,821,Reed is dealing with a neck injury and has seen his role shrink since his strong rookie season. He's 26 and needs a healthy run to rebuild value.,10
 211,,Stefon Diggs,WR,87.01,7,33,50,313,433,709,"Diggs is 32 with an expiring deal, though he was still productive in 2025 (43.2 points over expectation). He's a win-now WR4.",9
 212,,Tyler Higbee,TE,88.07,11,33.9,36,160,230,372,Higbee is nearly 34 and hasn't been a difference-maker in years. He's waiver-wire depth.,9
-213,,Tanner Koziol,TE,161.11,7,23.8,8,152,245,440,Koziol is a 23-year-old rookie who's barely played in Jacksonville. He's a taxi-squad flier.,9
-214,,Isaac TeSlaa,WR,150.07,6,24.8,25,277,468,825,"TeSlaa caught six TDs on just 16 catches as a rookie, but he hasn't earned a full-time role in Detroit. He's 24 and a deep stash.",9
+213,,Isaac TeSlaa,WR,150.07,6,24.8,25,277,468,825,"TeSlaa caught six TDs on just 16 catches as a rookie, but he hasn't earned a full-time role in Detroit. He's 24 and a deep stash.",9
+214,,Tanner Koziol,TE,161.11,7,23.8,8,152,245,440,Koziol is a 23-year-old rookie who's barely played in Jacksonville. He's a taxi-squad flier.,9
 215,,Tyjae Spears,RB,121.10,9,25.4,33,211,330,559,"Spears is dealing with a knee injury and hasn't topped 9.5 PPR points per game in any season. He's 25 with his contract expiring, so his next landing spot is everything.",9
 216,,Demario Douglas,WR,124.10,11,25.9,43,269,435,810,"Douglas has been a part-time producer in New England with occasional spike weeks. He's 25 with his deal up, making him a WR5.",9
 217,,Dontayvion Wicks,WR,121.03,10,25.4,34,271,452,794,"Wicks is dealing with an ankle injury but finally landed a bigger role after leaving Green Bay. He's 25 and signed through 2032, so he's a WR5 with a long runway.",9
-218,,Devaughn Vele,WR,134.09,8,28.9,39,290,457,697,Vele has bounced between part-time roles in Denver and New Orleans. He's 28 and depth only.,9
+218,,Devaughn Vele,WR,134.09,8,28.9,38,290,457,697,Vele has bounced between part-time roles in Denver and New Orleans. He's 28 and depth only.,9
 219,,Chris Godwin,WR,90.05,10,30.8,37,293,443,708,"Godwin is 30 and hasn't looked the same since his 2024 injury. His slot-heavy role keeps him rosterable, but there's no dynasty upside left.",9
 220,,Kayshon Boutte,WR,122.11,8,24.5,29,270,447,828,"Boutte had a strong 2025 in New England (36.5 points over expectation) as a deep threat. He's 24 with his contract up, so he's a WR5 whose next landing spot matters.",9
 221,,Nicholas Singleton,RB,158.08,9,22.8,15,223,351,494,"Singleton is a 22-year-old rookie who's barely seen the field in Tennessee. He has the athleticism to be a big-play back, making him a stash worth holding.",9
-222,,Josh Cuevas,TE,163.10,13,23.2,12,132,226,420,Cuevas is a 23-year-old rookie who's been efficient in a small role in Baltimore. He's worth a taxi-squad spot in TE-premium leagues.,9
-223,,Cole Kmet,TE,100.08,10,27.7,0,157,241,385,Kmet is dealing with a knee injury and has been pushed aside by Loveland in Chicago. He's 27 and a TE3.,9
-224,,Noah Fant,TE,96.05,8,29,16,144,224,361,Fant has been a steady but unspectacular producer throughout his career. He's 29 and depth only.,9
+222,,Cole Kmet,TE,100.08,10,27.7,0,157,241,385,Kmet is dealing with a knee injury and has been pushed aside by Loveland in Chicago. He's 27 and a TE3.,9
+223,,Noah Fant,TE,96.05,8,29,16,144,224,361,Fant has been a steady but unspectacular producer throughout his career. He's 29 and depth only.,9
+224,,Josh Cuevas,TE,163.10,13,23.2,12,132,226,420,Cuevas is a 23-year-old rookie who's been efficient in a small role in Baltimore. He's worth a taxi-squad spot in TE-premium leagues.,9
 225,,Aaron Jones,RB,91.02,6,32,45,212,291,514,"Jones has been below expectation in each of the last three seasons, and he's turning 32 with an expiring deal. He's a short-term depth piece only.",9
 226,,Harrison Wallace III,WR,163.04,14,23.6,36,263,435,805,,9
 227,,Cyrus Allen,WR,165.02,5,23.8,33,263,435,805,Allen is a 23-year-old rookie with a small role in Kansas City. He's a taxi-squad stash.,9
-228,,J.J. McCarthy,QB,128.04,8,23.8,111,658,1112,2147,"McCarthy is already on his second team, and his 4.9% INT rate in 2025 showed how raw he still is. He's 23 so there's time, but he's a superflex dart throw right now.",9
-229,,Seth McGowan,RB,159.01,13,25.1,40,192,304,544,McGowan is a 25-year-old rookie stuck behind Jonathan Taylor. He's a handcuff with little standalone value.,9
-230,,Brenen Thompson,WR,164.11,7,23.3,13,262,439,852,Thompson is a 23-year-old rookie with track speed but almost no role yet. He's a taxi-squad flier.,9
+228,,Brenen Thompson,WR,164.11,7,23.3,17,262,439,852,Thompson is a 23-year-old rookie with track speed but almost no role yet. He's a taxi-squad flier.,9
+229,,J.J. McCarthy,QB,128.04,8,23.8,111,658,1112,2147,"McCarthy is already on his second team, and his 4.9% INT rate in 2025 showed how raw he still is. He's 23 so there's time, but he's a superflex dart throw right now.",9
+230,,Seth McGowan,RB,159.01,13,25.1,40,192,304,544,McGowan is a 25-year-old rookie stuck behind Jonathan Taylor. He's a handcuff with little standalone value.,9
 231,,Matthew Hibner,TE,165.11,13,24.7,12,135,215,373,Hibner is a 24-year-old rookie stuck behind Mark Andrews in Baltimore. He's a deep-league stash.,9
 232,,Kenneth Gainwell,RB,106.06,10,27.7,6,226,353,467,"Gainwell had a surprisingly productive 2025 in Pittsburgh with 85 targets. He's nearly 28 and in a smaller role now, making him an RB4.",9
 233,,Daniel Bellinger,TE,116.02,9,26.2,14,134,211,365,Bellinger has been primarily a blocker throughout his career. He's 26 and has no fantasy value.,9
@@ -240,7 +240,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 239,,Kyle Williams,WR,149.04,11,24,33,258,427,765,Williams has been a field-stretcher with a minimal target share in New England. He's 24 and a deep stash.,8
 240,,Kirk Cousins,QB,84.10,6,38.3,140,740,1116,1669,"Cousins has found new life in Minnesota after a rough Atlanta stint, but he's 38 with his contract ending. He's a short-term QB2 at best with no long-term value.",8
 241,,Marvin Mims Jr.,WR,120.07,10,24.7,31,260,434,762,"Mims has been efficient in a gadget role, but he's never earned a full-time job. He's 24 with his contract up, making him a deep stash.",8
-242,,Jalen McMillan,WR,131.07,10,24.9,25,260,435,763,"McMillan is dealing with a PCL injury and hasn't built on his promising rookie year (8 TDs, 27.6 points over expectation). He's 24 and a deep stash.",8
+242,,Jalen McMillan,WR,131.07,10,24.9,29,260,435,763,"McMillan is dealing with a PCL injury and hasn't built on his promising rookie year (8 TDs, 27.6 points over expectation). He's 24 and a deep stash.",8
 243,,Ben Sinnott,TE,130.05,7,24.4,9,124,201,361,Sinnott has barely produced through three seasons in Washington. He's 24 and droppable.,8
 244,,Justin Joly,TE,163.12,6,22.3,6,111,204,396,Joly is a 22-year-old rookie who hasn't played yet in Miami. He's a receiving-first prospect worth a taxi-squad look.,8
 245,,Malik Washington,WR,132.11,6,26.1,0,270,436,812,"Washington has grown into a bigger role in Miami, but his efficiency hasn't followed. He's 26 and a WR5.",8
@@ -250,7 +250,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 249,,Luke Musgrave,TE,122.01,11,26.3,7,119,193,356,"Musgrave has never been able to stay healthy or earn a full-time role. He's 26 with his contract up, so he's droppable.",8
 250,,Ja'Tavion Sanders,TE,130.01,5,23.7,4,124,196,345,Sanders hasn't topped 5 PPR points per game in either of his first two seasons. He's 23 and a deep stash.,8
 251,,David Montgomery,RB,95.12,8,29.4,51,202,281,423,"Montgomery was one of the most efficient backs in football in 2024 but has slowed down since. He's 29 and in a committee in Houston, making him a short-term RB4.",8
-252,,Jordan Watkins,WR,150.01,8,24.8,38,254,407,741,"Watkins has flashed some big-play ability in limited San Francisco snaps. He's 24, and an injury ahead of him could open the door.",8
+252,,Jordan Watkins,WR,150.01,8,24.8,37,254,407,741,"Watkins has flashed some big-play ability in limited San Francisco snaps. He's 24, and an injury ahead of him could open the door.",8
 253,,Malik Benson,WR,166.07,13,24.1,13,255,422,803,Benson is a 24-year-old rookie who's barely played in Las Vegas. He's a deep flier at best.,8
 254,,Rachaad White,RB,113.02,7,27.8,36,197,288,368,"White's role has shrunk every year since his 2023 workhorse season. He's nearly 28 with his contract expiring, making him an RB4.",7
 255,,Keaton Mitchell,RB,123.08,7,24.8,33,198,282,360,Mitchell has big-play speed but has never earned a full-time role. He's 24 and a deep stash.,7
@@ -316,18 +316,18 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 315,,Darnell Mooney,WR,103.12,8,29.1,21,230,349,527,"Mooney has been well below expectation in three of the last four seasons. He's 29 with an expiring deal, so there's no dynasty value here.",5
 316,,Kyler Murray,QB,96.10,6,29.3,0,632,1018,1585,"Kyler is 29, now in Minnesota, and hasn't played a full season since 2024. His legs still give him spike-week potential, but his efficiency has slipped and he's on an expiring deal.",4
 317,,Jordan James,RB,141.05,8,22.7,7,143,223,373,"James has barely gotten on the field in San Francisco. He's 22, so there's still time, but he's a taxi-squad flier at best.",4
-318,,James Conner,RB,90.04,14,31.6,6,142,206,294,"Conner is dealing with a foot injury, and he's 31 with an expiring contract. He was a reliable producer for years, but there's no dynasty value left.",4
-319,,Gavin Bartholomew,TE,150.09,6,23.6,15,24,38,69,Bartholomew is a depth TE who's stuck behind established starters with no clear path to targets. He's a cut candidate in all but the deepest TE-premium leagues.,4
-320,,Xavier Hutchinson,WR,120.09,8,26.5,36,205,322,557,"Hutchinson has grown into a bigger role in Houston but hasn't been efficient. He's 26 with an expiring deal, making him a WR5.",4
-321,,Cooper Kupp,WR,89.10,11,33.4,32,225,311,509,Kupp is 33 and his efficiency has fallen off sharply since leaving Los Angeles (1.42 YPRR in 2025). He's depth only.,4
-322,,Andrei Iosivas,WR,122.12,6,27.1,31,210,324,532,"Iosivas is dealing with a thumb injury and has never topped 1.0 YPRR in a full season. He's 27 with his contract up, making him depth only.",4
-323,,Jahan Dotson,WR,114.03,11,26.7,24,203,320,553,Dotson has struggled to earn targets since his rookie year (21.0 points over expectation). He's 26 and only a depth piece in Atlanta.,4
-324,,Anthony Richardson,QB,119.09,13,24.5,146,501,803,1454,"Richardson's legs (499 rushing yards and six TDs in 2024) keep the upside alive, but a 4.5% INT rate and minimal playing time since have pushed him to the fringe. He's 24 with his deal expiring, so his next landing spot matters a lot.",3
-325,,Isiah Pacheco,RB,117.09,6,27.8,17,126,197,307,"Pacheco is dealing with a back injury and hasn't come close to his 2023 form (15.3 PPR points per game) since. He's nearly 28 with an expiring deal, so he's a deep bench piece.",3
+318,,Isiah Pacheco,RB,117.09,6,27.8,21,126,197,307,"Pacheco is dealing with a back injury and hasn't come close to his 2023 form (15.3 PPR points per game) since. He's nearly 28 with an expiring deal, so he's a deep bench piece.",4
+319,,James Conner,RB,90.04,14,31.6,6,142,206,294,"Conner is dealing with a foot injury, and he's 31 with an expiring contract. He was a reliable producer for years, but there's no dynasty value left.",4
+320,,Gavin Bartholomew,TE,150.09,6,23.6,15,24,38,69,Bartholomew is a depth TE who's stuck behind established starters with no clear path to targets. He's a cut candidate in all but the deepest TE-premium leagues.,4
+321,,Xavier Hutchinson,WR,120.09,8,26.5,36,205,322,557,"Hutchinson has grown into a bigger role in Houston but hasn't been efficient. He's 26 with an expiring deal, making him a WR5.",4
+322,,Cooper Kupp,WR,89.10,11,33.4,32,225,311,509,Kupp is 33 and his efficiency has fallen off sharply since leaving Los Angeles (1.42 YPRR in 2025). He's depth only.,4
+323,,Andrei Iosivas,WR,122.12,6,27.1,31,210,324,532,"Iosivas is dealing with a thumb injury and has never topped 1.0 YPRR in a full season. He's 27 with his contract up, making him depth only.",4
+324,,Jahan Dotson,WR,114.03,11,26.7,24,203,320,553,Dotson has struggled to earn targets since his rookie year (21.0 points over expectation). He's 26 and only a depth piece in Atlanta.,4
+325,,Anthony Richardson,QB,119.09,13,24.5,146,501,803,1454,"Richardson's legs (499 rushing yards and six TDs in 2024) keep the upside alive, but a 4.5% INT rate and minimal playing time since have pushed him to the fringe. He's 24 with his deal expiring, so his next landing spot matters a lot.",3
 326,,Roschon Johnson,RB,122.08,10,25.8,11,126,197,313,"Johnson has never topped 7 PPR points per game in a season and has fallen down Chicago's depth chart. He's 25 with an expiring deal, so he's roster filler.",3
 327,,Devin Singletary,RB,96.09,8,29.3,22,127,184,301,"Singletary has been below expectation for years and is now a pure backup. He's 29 with his deal expiring, so he's waiver-wire depth.",3
-328,,Isaiah Davis,RB,129.11,13,24.8,16,134,191,244,Davis has run well in small doses (5.5 yards per carry in 2025) but has never been more than a backup. He's 24 and a reasonable end-of-bench stash.,3
-329,,Audric Estime,RB,128.11,8,23.2,30,108,172,308,"Estime has already been through multiple teams without locking down a role. He's 23 with a powerful build, so he's worth a look if he lands somewhere with an open depth chart.",3
+328,,Audric Estime,RB,128.11,8,23.2,30,108,172,308,"Estime has already been through multiple teams without locking down a role. He's 23 with a powerful build, so he's worth a look if he lands somewhere with an open depth chart.",3
+329,,Isaiah Davis,RB,129.11,13,24.8,16,134,191,244,Davis has run well in small doses (5.5 yards per carry in 2025) but has never been more than a backup. He's 24 and a reasonable end-of-bench stash.,3
 330,,Emanuel Wilson,RB,125.05,11,27.5,4,129,203,273,"Wilson has been a capable backup for years and has carved out more work in Seattle. He's 27 with his contract up, so he's a handcuff with short-term value.",3
 331,,Eli Heidenreich,RB,165.08,9,23.3,3,117,189,345,Heidenreich is a 23-year-old rookie still looking for his first meaningful snaps. He's a taxi-squad flier in deep leagues.,3
 332,,Trevor Etienne,RB,147.02,5,22.3,24,111,174,292,"Etienne has seen very little work through his first two seasons. He's only 22, but he's a long shot to carve out a real role in Carolina.",3
@@ -335,14 +335,14 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 334,,Jarquez Hunter,RB,141.07,8,23.9,0,117,182,315,Hunter is a 23-year-old back without a defined role yet. He's a deep-league flier until he gets on the field.,3
 335,,J.K. Dobbins,RB,100.04,18,27.9,37,119,155,228,"Dobbins has battled injuries throughout his career but was productive when healthy in 2024. He's nearly 28 and losing work in Denver, making him an RB4.",3
 336,,Kaytron Allen,RB,158.09,6,23.8,0,116,182,295,Allen is a 23-year-old rookie who's already changed teams once. He's a taxi-squad flier with little path to touches right now.,3
-337,,Rasheen Ali,RB,133.09,13,25.8,21,107,168,267,Ali has barely seen the field in Baltimore. He's 25 and not worth a roster spot in most formats.,3
-338,,Reggie Virgil,WR,163.07,14,22.5,29,177,302,587,Virgil is a 22-year-old rookie with a tiny role in Arizona. He's a taxi-squad flier.,3
-339,,Tyquan Thornton,WR,115.08,5,26.3,0,199,317,568,Thornton is dealing with an ankle injury but has found a deep-threat role in Kansas City. He's 26 and a boom-bust WR5.,3
-340,,Arian Smith,WR,146.10,13,25.1,9,188,302,550,Smith is recovering from a torn ACL after a quiet rookie year. He's 25 and a deep stash.,3
-341,,Tai Felton,WR,142.06,6,23.7,25,171,284,525,Felton has barely produced through two seasons in Minnesota. He's 23 and only rosterable in very deep leagues.,3
-342,,Daniel Jones,QB,97.02,11,29.5,38,508,826,1579,"Jones' 2025 bounce-back (8.1 yards per attempt) fell apart this season, and he's 29 with no contract beyond this year. He's a QB3 whose value hinges on where he plays next.",2
-343,,Carson Beck,QB,158.04,14,25,86,641,855,845,Beck is a 25-year-old rookie who's barely seen the field in Arizona. He's a deep superflex stash and little more for now.,2
-344,,Geno Smith,QB,85.01,13,36.1,116,567,810,1012,"Geno has been a solid QB2 for most of the last four years, but he's 36 with his contract up. His dynasty value is limited to deep superflex leagues.",2
+337,,Reggie Virgil,WR,163.07,14,22.5,29,177,302,587,Virgil is a 22-year-old rookie with a tiny role in Arizona. He's a taxi-squad flier.,3
+338,,Tyquan Thornton,WR,115.08,5,26.3,0,199,317,568,Thornton is dealing with an ankle injury but has found a deep-threat role in Kansas City. He's 26 and a boom-bust WR5.,3
+339,,Arian Smith,WR,146.10,13,25.1,9,188,302,550,Smith is recovering from a torn ACL after a quiet rookie year. He's 25 and a deep stash.,3
+340,,Tai Felton,WR,142.06,6,23.7,25,171,284,525,Felton has barely produced through two seasons in Minnesota. He's 23 and only rosterable in very deep leagues.,3
+341,,Daniel Jones,QB,97.02,11,29.5,38,508,826,1579,"Jones' 2025 bounce-back (8.1 yards per attempt) fell apart this season, and he's 29 with no contract beyond this year. He's a QB3 whose value hinges on where he plays next.",2
+342,,Carson Beck,QB,158.04,14,25,86,641,855,845,Beck is a 25-year-old rookie who's barely seen the field in Arizona. He's a deep superflex stash and little more for now.,2
+343,,Geno Smith,QB,85.01,13,36.1,116,567,810,1012,"Geno has been a solid QB2 for most of the last four years, but he's 36 with his contract up. His dynasty value is limited to deep superflex leagues.",2
+344,,Rasheen Ali,RB,133.09,13,25.8,21,107,168,267,Ali has barely seen the field in Baltimore. He's 25 and not worth a roster spot in most formats.,2
 345,,Kendre Miller,RB,121.11,14,24.4,8,118,179,239,Miller has never stayed healthy or efficient long enough to earn a real role. He's 24 and needs a fresh start to matter.,2
 346,,CJ Donaldson,RB,163.01,8,22.3,17,99,159,285,Donaldson is a 22-year-old rookie in a small role in New Orleans. He's a big-bodied taxi-squad stash.,2
 347,,Brashard Smith,RB,146.12,5,23.6,17,99,157,281,Smith is dealing with a hamstring injury and was mostly a pass-catching specialist as a rookie (35.7% target rate). He's 23 and a deep PPR stash.,2
@@ -353,7 +353,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 352,,Dylan Laube,RB,129.07,13,26.9,20,85,132,223,"Laube is a depth back whose value comes mostly from special teams and occasional passing-down snaps. There's no path to a real role here, so he's an easy cut.",1
 353,,DJ Giddens,RB,147.05,13,23.3,15,79,125,205,Giddens hasn't been able to earn work behind Jonathan Taylor. He's 23 and a deep-league stash only.,1
 354,,KaVontae Turpin,WR,119.03,14,30.3,25,168,262,365,Turpin is a 30-year-old return specialist with a small receiving role in Dallas. He's depth only.,1
-355,,Jacob Cowing,WR,131.10,8,25.8,17,154,248,462,Cowing has barely seen the field in San Francisco. He's 25 and can be cut in most leagues.,1
+355,,Jacob Cowing,WR,131.10,8,25.8,16,154,248,462,Cowing has barely seen the field in San Francisco. He's 25 and can be cut in most leagues.,1
 356,,Tutu Atwell,WR,107.08,11,27.1,26,149,235,406,"Atwell has been a part-time deep threat in Los Angeles for years. He's 27 with his contract up, making him depth only.",1
 357,,Shedeur Sanders,QB,139.12,11,24.8,103,416,692,1307,"Sanders struggled in his rookie stint with a 4.7% INT rate, but he's still only 24. He's a cheap superflex stash who needs a clear path to starts.",-0
 358,,Jacoby Brissett,QB,88.06,13,33.9,114,531,654,949,Brissett is a 33-year-old journeyman who's struggled in his fill-in starts this year. He's only worth rostering as emergency QB depth in superflex.,-0
@@ -361,9 +361,9 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 360,,Ty Johnson,RB,98.10,7,29.2,16,75,102,152,"Johnson has been an efficient pass-catching backup in Buffalo, beating expectation in each of the last two seasons. He's 29 with an expiring deal, so he's deep PPR depth.",-0
 361,,Kalif Raymond,WR,109.12,10,32.3,38,161,223,276,Raymond is a 32-year-old role player with an expiring deal. There's no dynasty value here.,0
 362,,CJ Williams,WR,168.07,7,23.1,4,135,229,432,Williams is a 23-year-old rookie who's barely played in Jacksonville. He's a taxi-squad flier.,0
-363,,J. Michael Sturdivant,WR,165.07,11,24.2,4,137,228,421,Sturdivant is a 24-year-old backup in Green Bay with a minimal route share. He's not worth a roster spot in most formats.,-0
-364,,Demarcus Robinson,WR,88.08,8,32.2,24,157,217,268,Robinson is a 32-year-old role player on an expiring deal. There's nothing to hold here in dynasty.,-0
-365,,Luke McCaffrey,WR,132.06,7,25.7,16,132,221,387,McCaffrey is a 25-year-old backup in Washington who's lost what little role he had. He's droppable.,-0
+363,,Luke McCaffrey,WR,132.06,7,25.7,20,132,221,387,McCaffrey is a 25-year-old backup in Washington who's lost what little role he had. He's droppable.,-0
+364,,J. Michael Sturdivant,WR,165.07,11,24.2,4,137,228,421,Sturdivant is a 24-year-old backup in Green Bay with a minimal route share. He's not worth a roster spot in most formats.,-0
+365,,Demarcus Robinson,WR,88.08,8,32.2,23,157,217,268,Robinson is a 32-year-old role player on an expiring deal. There's nothing to hold here in dynasty.,-0
 366,,Samaje Perine,RB,89.09,6,31.2,43,61,70,82,Perine has been a dependable backup for years but is 31 with his contract up. He's emergency depth only.,-1
 367,,Isaac Guerendo,RB,129.09,8,26.4,0,68,98,141,Guerendo flashed in 2024 (19.3 points over expectation) but has barely played since. He's 26 and worth holding only in deep leagues.,-1
 368,,Austin Ekeler,RB,91.08,7,31.5,18,58,79,124,"Ekeler was one of the best pass-catching backs in fantasy at his peak, but he's well past it now. With little left in the tank, he's safe to cut in dynasty.",-1
@@ -385,7 +385,7 @@ Rank,Team,Player,Fantasy Position,ADP,Bye,Age,1yr. Proj,3yr. Proj,5yr. Proj,10yr
 384,,Sterling Shepard,WR,88.04,13,33.8,8,41,47,61,"Shepard is a veteran slot WR who can still catch passes, but he's a depth piece at this stage of his career. He has no dynasty value and can be cut.",-7
 385,,Anthony Gould,WR,132.07,13,25.6,7,25,41,74,Gould is a 25-year-old backup in Indianapolis who's barely been targeted. He's droppable.,-7
 386,,Jalon Daniels,QB,164.08,10,24.1,0,227,384,741,Daniels is a 24-year-old rookie with mobility but very little polish so far. He's a deep superflex stash.,-8
-387,,Kyle McCord,QB,148.02,6,24.2,25,214,358,701,,-8
+387,,Kyle McCord,QB,148.02,6,24.2,24,214,358,701,,-8
 388,,Cade Klubnik,QB,158.03,13,23.1,0,209,354,700,"Klubnik is a rookie with the experience and mobility to develop into a starter down the road. He's not a fantasy factor yet, but he's worth a taxi-squad or end-of-bench spot in superflex leagues.",-8
 389,,Tanner McKee,QB,144.08,10,26.6,-14,188,303,540,,-10
 390,,Marcus Mariota,QB,86.08,7,33.1,0,214,279,383,Mariota is a 33-year-old backup who can still move a little. He's only worth a roster spot in deep superflex leagues as Jayden Daniels insurance.,-10
