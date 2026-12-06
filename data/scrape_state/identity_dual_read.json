@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-05T20:58:15.618218+00:00",
+ "generatedAt": "2026-12-06T03:32:44.397949+00:00",
  "servedPolicy": "scraper_sleeper_attach_v1",
  "servedBy": "src.identity.resolution",
  "legacyLadderRetired": true,
  "v2WatchEnabled": true,
  "site": "scraper_sleeper_attach",
- "calls": 2023,
+ "calls": 2024,
  "v1Agree": 0,
  "v1Diverge": 0,
  "v1Examples": [],
- "v2Same": 2001,
+ "v2Same": 2002,
  "v2WouldChange": 22,
  "v2Examples": [
   {
