@@ -1,18 +1,18 @@
 {
-  "rebuiltAt": "2026-12-06T22:09:47.511813+00:00",
+  "rebuiltAt": "2026-12-07T03:52:59.913574+00:00",
   "sources": {
     "fantasyProsRosSf": {
       "status": "ok",
       "player_count": 528,
       "rows_written": 528,
-      "started_at": "2026-12-06T22:09:45.948758+00:00",
-      "completed_at": "2026-12-06T22:09:46.055594+00:00",
+      "started_at": "2026-12-07T03:52:58.663704+00:00",
+      "completed_at": "2026-12-07T03:52:58.695817+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosSf__2026-12-06T22-09-46.055594+00-00.json",
+      "run_path": "runs/fantasyProsRosSf__2026-12-07T03-52-58.695817+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "30031c94343fdca81128b0d745450ce91e8c7afec5e82fa53b50e79b521d97c6",
-      "content_state": "changed",
+      "content_state": "unchanged",
       "content_first_observed_at": "2026-10-26T21:17:53.892751+00:00",
       "last_content_change": "2026-12-06T22:09:46.055594+00:00",
       "rank_basis": {
@@ -48,36 +48,36 @@
     },
     "draftSharksRosSf": {
       "status": "ok",
-      "player_count": 226,
-      "rows_written": 226,
-      "started_at": "2026-12-06T22:09:46.083703+00:00",
-      "completed_at": "2026-12-06T22:09:46.084361+00:00",
+      "player_count": 227,
+      "rows_written": 227,
+      "started_at": "2026-12-07T03:52:58.715429+00:00",
+      "completed_at": "2026-12-07T03:52:58.716013+00:00",
       "error": null,
-      "run_path": "runs/draftSharksRosSf__2026-12-06T22-09-46.084361+00-00.json",
+      "run_path": "runs/draftSharksRosSf__2026-12-07T03-52-58.716013+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "cd1558f43446eb5735b6ddf5c363e2677bc9abc8fa1b8ff4ae700389918ca4ab",
+      "content_hash": "74a7c21e9e94d7da0fb1949f5645bc5c373bfab9fdf6d8699190f754d3ddf8c6",
       "content_state": "changed",
       "content_first_observed_at": "2026-10-26T21:17:54.002733+00:00",
-      "last_content_change": "2026-12-06T22:09:46.084361+00:00",
+      "last_content_change": "2026-12-07T03:52:58.716013+00:00",
       "rank_basis": {
         "basisDeclared": true,
         "bases": [
           {
             "basis": "draftsharks:ros-superflex",
-            "rows": 226,
+            "rows": 227,
             "totalRanked": [
               250
             ],
             "groups": {
               "KICKER": 25,
-              "OFFENSE": 201
+              "OFFENSE": 202
             }
           }
         ],
         "groupCoverage": {
           "KICKER": 25,
-          "OFFENSE": 201
+          "OFFENSE": 202
         },
         "groupBases": {
           "KICKER": [
@@ -101,34 +101,34 @@
     },
     "draftSharksRosIdp": {
       "status": "ok",
-      "player_count": 499,
-      "rows_written": 499,
-      "started_at": "2026-12-06T22:09:46.353037+00:00",
-      "completed_at": "2026-12-06T22:09:46.359981+00:00",
+      "player_count": 498,
+      "rows_written": 498,
+      "started_at": "2026-12-07T03:52:58.922562+00:00",
+      "completed_at": "2026-12-07T03:52:58.928252+00:00",
       "error": null,
-      "run_path": "runs/draftSharksRosIdp__2026-12-06T22-09-46.359981+00-00.json",
+      "run_path": "runs/draftSharksRosIdp__2026-12-07T03-52-58.928252+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "73de7d20aa4b692dceabe3c4d287f458378ec3ef923bc56bea7ead6d2a00cc76",
+      "content_hash": "a4fdec29e5e1838383a5a4231fe9ad1e365ee503f5f275c8411f36018ccccdf0",
       "content_state": "changed",
       "content_first_observed_at": "2026-10-27T21:04:59.562675+00:00",
-      "last_content_change": "2026-12-06T22:09:46.359981+00:00",
+      "last_content_change": "2026-12-07T03:52:58.928252+00:00",
       "rank_basis": {
         "basisDeclared": true,
         "bases": [
           {
             "basis": "draftsharks:ros-idp",
-            "rows": 499,
+            "rows": 498,
             "totalRanked": [
-              501
+              500
             ],
             "groups": {
-              "IDP": 499
+              "IDP": 498
             }
           }
         ],
         "groupCoverage": {
-          "IDP": 499
+          "IDP": 498
         },
         "groupBases": {
           "IDP": [
@@ -153,10 +153,10 @@
       "status": "ok",
       "player_count": 319,
       "rows_written": 319,
-      "started_at": "2026-12-06T22:09:46.412177+00:00",
-      "completed_at": "2026-12-06T22:09:46.413147+00:00",
+      "started_at": "2026-12-07T03:52:58.967067+00:00",
+      "completed_at": "2026-12-07T03:52:58.967862+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosIdp__2026-12-06T22-09-46.413147+00-00.json",
+      "run_path": "runs/fantasyProsRosIdp__2026-12-07T03-52-58.967862+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "2f7f8afb9cfcca348b4a8ac202739b1798c1cc1e0c4f96e21c2f53c9f8cd1518",
@@ -196,43 +196,43 @@
     },
     "fantasyProsRosOverall": {
       "status": "ok",
-      "player_count": 385,
-      "rows_written": 385,
-      "started_at": "2026-12-06T22:09:46.429978+00:00",
-      "completed_at": "2026-12-06T22:09:46.502958+00:00",
+      "player_count": 368,
+      "rows_written": 368,
+      "started_at": "2026-12-07T03:52:58.979531+00:00",
+      "completed_at": "2026-12-07T03:52:59.200748+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosOverall__2026-12-06T22-09-46.502958+00-00.json",
+      "run_path": "runs/fantasyProsRosOverall__2026-12-07T03-52-59.200748+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "4ac5187e48d9284de7b53a26c74c3e4d8e9631ead5df9878673600fae3e8b49a",
-      "content_state": "unchanged",
+      "content_hash": "4ec1b771d30ae0d921b5a6a729a42229d870fe4df58ccd521912cddc169e1300",
+      "content_state": "changed",
       "content_first_observed_at": "2026-10-26T21:17:54.415564+00:00",
-      "last_content_change": "2026-12-06T14:03:01.496551+00:00",
+      "last_content_change": "2026-12-07T03:52:59.200748+00:00",
       "rank_basis": {
         "basisDeclared": false,
         "bases": [
           {
-            "basis": "total_ranked:415",
-            "rows": 385,
+            "basis": "total_ranked:397",
+            "rows": 368,
             "totalRanked": [
-              415
+              397
             ],
             "groups": {
-              "KICKER": 27,
-              "OFFENSE": 358
+              "KICKER": 26,
+              "OFFENSE": 342
             }
           }
         ],
         "groupCoverage": {
-          "KICKER": 27,
-          "OFFENSE": 358
+          "KICKER": 26,
+          "OFFENSE": 342
         },
         "groupBases": {
           "KICKER": [
-            "total_ranked:415"
+            "total_ranked:397"
           ],
           "OFFENSE": [
-            "total_ranked:415"
+            "total_ranked:397"
           ]
         },
         "mixedRankBasis": false,
@@ -248,10 +248,10 @@
       "status": "ok",
       "player_count": 161,
       "rows_written": 161,
-      "started_at": "2026-12-06T22:09:46.840859+00:00",
-      "completed_at": "2026-12-06T22:09:47.358560+00:00",
+      "started_at": "2026-12-07T03:52:59.463485+00:00",
+      "completed_at": "2026-12-07T03:52:59.789657+00:00",
       "error": null,
-      "run_path": "runs/ffc2qbAdp__2026-12-06T22-09-47.358560+00-00.json",
+      "run_path": "runs/ffc2qbAdp__2026-12-07T03-52-59.789657+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "4868de766b67ed49c3ab3e10d0304a8266c5c8934dc950c2018c37ea06f27435",
