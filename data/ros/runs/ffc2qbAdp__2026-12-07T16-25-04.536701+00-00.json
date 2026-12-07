@@ -1,0 +1,63 @@
+{
+  "source_key": "ffc2qbAdp",
+  "status": "ok",
+  "error": null,
+  "started_at": "2026-12-07T16:25:04.051572+00:00",
+  "completed_at": "2026-12-07T16:25:04.536701+00:00",
+  "player_count": 161,
+  "diagnostics": {},
+  "source_id": "ffc2qbAdp",
+  "source_name": "Fantasy Football Calculator 2QB ADP",
+  "source_url": "https://fantasyfootballcalculator.com/adp/2qb",
+  "source_type": "adp",
+  "scoring_format": "ppr",
+  "is_superflex": false,
+  "is_2qb": true,
+  "is_te_premium": false,
+  "is_idp": false,
+  "is_ros": false,
+  "is_dynasty": false,
+  "is_projection_source": false,
+  "stale_after_hours": 24,
+  "kept_previous": null,
+  "kept_previous_rows": null,
+  "content_hash": "4868de766b67ed49c3ab3e10d0304a8266c5c8934dc950c2018c37ea06f27435",
+  "content_state": "unchanged",
+  "content_first_observed_at": "2026-10-26T21:17:55.045271+00:00",
+  "last_content_change": "2026-12-03T08:22:08.586582+00:00",
+  "rank_basis": {
+    "basisDeclared": false,
+    "bases": [
+      {
+        "basis": "total_ranked:174",
+        "rows": 161,
+        "totalRanked": [
+          174
+        ],
+        "groups": {
+          "OFFENSE": 152,
+          "OTHER": 9
+        }
+      }
+    ],
+    "groupCoverage": {
+      "OFFENSE": 152,
+      "OTHER": 9
+    },
+    "groupBases": {
+      "OFFENSE": [
+        "total_ranked:174"
+      ],
+      "OTHER": [
+        "total_ranked:174"
+      ]
+    },
+    "mixedRankBasis": false,
+    "groupsSplitAcrossBases": [],
+    "issues": [],
+    "transitionIssues": [],
+    "adapterIssues": [],
+    "baseline": false
+  },
+  "source_mode": null
+}
