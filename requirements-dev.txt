@@ -13,7 +13,7 @@
 # Test runner.  Minor bumped 8.3 → 9.0 on 2026-04-24 to match
 # what the local + production test envs actually have installed;
 # the original PR pin fell behind by three days.
-pytest~=9.0.0
+pytest~=9.2.0
 
 # ``fastapi.testclient.TestClient`` is a re-export of
 # ``starlette.testclient.TestClient``, which requires ``httpx`` at
@@ -21,14 +21,14 @@ pytest~=9.0.0
 # a required dep by FastAPI itself — installing FastAPI alone leaves
 # TestClient importable but unusable.  Pin httpx here so every test
 # job has it.
-httpx~=0.28.1
+httpx~=0.29.0
 
 # Lint + format + type tooling (config in pyproject.toml).  ruff format
 # is hard-gated in CI as of the A1 sweep; ruff-check and mypy gates are
 # introduced report-only/ratcheted in later phases.  Production never
 # installs requirements-dev.txt, so these stay out of the runtime image.
 ruff==0.6.9
-mypy~=2.3.1
+mypy~=2.4.1
 
 # tests/intel/test_workflow_scripts.py parses
 # .github/workflows/intel-refresh.yml to exercise the workflow's
