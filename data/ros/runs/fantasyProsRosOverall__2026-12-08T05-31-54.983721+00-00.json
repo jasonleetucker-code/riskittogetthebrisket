@@ -1,0 +1,63 @@
+{
+  "source_key": "fantasyProsRosOverall",
+  "status": "ok",
+  "error": null,
+  "started_at": "2026-12-08T05:31:54.927220+00:00",
+  "completed_at": "2026-12-08T05:31:54.983721+00:00",
+  "player_count": 379,
+  "diagnostics": {},
+  "source_id": "fantasyProsRosOverall",
+  "source_name": "FantasyPros ROS Overall (ECR)",
+  "source_url": "https://www.fantasypros.com/nfl/rankings/ros-overall.php",
+  "source_type": "ros",
+  "scoring_format": "ppr",
+  "is_superflex": false,
+  "is_2qb": false,
+  "is_te_premium": false,
+  "is_idp": false,
+  "is_ros": true,
+  "is_dynasty": false,
+  "is_projection_source": false,
+  "stale_after_hours": 168,
+  "kept_previous": null,
+  "kept_previous_rows": null,
+  "content_hash": "e4e99cbb2aa78c46d1fab3f52e9a29d059ce17c6d58a68832c7336b127df89d2",
+  "content_state": "changed",
+  "content_first_observed_at": "2026-10-26T21:17:54.415564+00:00",
+  "last_content_change": "2026-12-08T05:31:54.983721+00:00",
+  "rank_basis": {
+    "basisDeclared": false,
+    "bases": [
+      {
+        "basis": "total_ranked:409",
+        "rows": 379,
+        "totalRanked": [
+          409
+        ],
+        "groups": {
+          "KICKER": 26,
+          "OFFENSE": 353
+        }
+      }
+    ],
+    "groupCoverage": {
+      "KICKER": 26,
+      "OFFENSE": 353
+    },
+    "groupBases": {
+      "KICKER": [
+        "total_ranked:409"
+      ],
+      "OFFENSE": [
+        "total_ranked:409"
+      ]
+    },
+    "mixedRankBasis": false,
+    "groupsSplitAcrossBases": [],
+    "issues": [],
+    "transitionIssues": [],
+    "adapterIssues": [],
+    "baseline": false
+  },
+  "source_mode": null
+}

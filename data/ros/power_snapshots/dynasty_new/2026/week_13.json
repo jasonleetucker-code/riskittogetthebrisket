@@ -1,0 +1,346 @@
+{
+  "blend": {
+    "forwardWeight": 0.300316,
+    "resultsEvidence": 0.998497,
+    "resultsWeight": 0.699684,
+    "scoredGames": 13,
+    "scoredGamesDiverged": false,
+    "scoredGamesMax": 13,
+    "targetForwardWeight": 0.3,
+    "targetResultsWeight": 0.7
+  },
+  "effectiveWeights": {
+    "all_play": 0.4166057077998331,
+    "recent": 0.1442096680845576,
+    "team_ros_strength": 0.30031605484899826,
+    "wl_record": 0.13886856926661106
+  },
+  "finalizedAt": "2026-12-08T05:32:02.696809+00:00",
+  "leagueKey": "dynasty_new",
+  "methodologyVersion": "canonical-power-2026.09-v2",
+  "preseason": false,
+  "rankSource": "canonical_engine",
+  "ranking": [
+    {
+      "allPlay": 0.8632,
+      "componentRanks": {
+        "all_play": 1,
+        "recent": 1,
+        "team_ros_strength": 1,
+        "wl_record": 1
+      },
+      "components": {
+        "all_play": 0.8632,
+        "recent": 0.95,
+        "team_ros_strength": 0.95,
+        "team_vorp": null,
+        "wl_record": 0.8462
+      },
+      "displayName": "Brent",
+      "ownerId": "1002085133723299840",
+      "pointsPerGame": 184.8862,
+      "powerScore": 89.94,
+      "powerScoreDelta": -0.09,
+      "priorOwnerId": "1002085133723299840",
+      "priorPowerScore": 90.03,
+      "priorRank": 1,
+      "rank": 1,
+      "rankDelta": 0,
+      "recentAvg": 177.545,
+      "record": "11-2",
+      "rosStrengthPercentile": 0.95,
+      "teamName": "Above Average Hoes",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.735,
+      "componentRanks": {
+        "all_play": 2,
+        "recent": 4,
+        "team_ros_strength": 2,
+        "wl_record": 4
+      },
+      "components": {
+        "all_play": 0.735,
+        "recent": 0.65,
+        "team_ros_strength": 0.85,
+        "team_vorp": null,
+        "wl_record": 0.6154
+      },
+      "displayName": "Bkesss",
+      "ownerId": "861387883699879936",
+      "pointsPerGame": 165.4215,
+      "powerScore": 74.07,
+      "powerScoreDelta": 2.02,
+      "priorOwnerId": "861387883699879936",
+      "priorPowerScore": 72.05,
+      "priorRank": 2,
+      "rank": 2,
+      "rankDelta": 0,
+      "recentAvg": 158.175,
+      "record": "8-5",
+      "rosStrengthPercentile": 0.85,
+      "teamName": "Not Even Average Joe\u2019s",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.735,
+      "componentRanks": {
+        "all_play": 2,
+        "recent": 2,
+        "team_ros_strength": 4,
+        "wl_record": 2
+      },
+      "components": {
+        "all_play": 0.735,
+        "recent": 0.85,
+        "team_ros_strength": 0.65,
+        "team_vorp": null,
+        "wl_record": 0.7692
+      },
+      "displayName": "DeCline",
+      "ownerId": "360184624380633088",
+      "pointsPerGame": 166.7646,
+      "powerScore": 73.08,
+      "powerScoreDelta": 1.24,
+      "priorOwnerId": "360184624380633088",
+      "priorPowerScore": 71.84,
+      "priorRank": 3,
+      "rank": 3,
+      "rankDelta": 0,
+      "recentAvg": 169.62,
+      "record": "10-3",
+      "rosStrengthPercentile": 0.65,
+      "teamName": "BuckNasty",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.5556,
+      "componentRanks": {
+        "all_play": 5,
+        "recent": 3,
+        "team_ros_strength": 3,
+        "wl_record": 6
+      },
+      "components": {
+        "all_play": 0.5556,
+        "recent": 0.75,
+        "team_ros_strength": 0.75,
+        "team_vorp": null,
+        "wl_record": 0.4615
+      },
+      "displayName": "Comacho",
+      "ownerId": "984270279268446208",
+      "pointsPerGame": 150.2708,
+      "powerScore": 62.89,
+      "powerScoreDelta": -3.46,
+      "priorOwnerId": "984270279268446208",
+      "priorPowerScore": 66.35,
+      "priorRank": 4,
+      "rank": 4,
+      "rankDelta": 0,
+      "recentAvg": 158.53,
+      "record": "6-7",
+      "rosStrengthPercentile": 0.75,
+      "teamName": "2027 Redeem Team",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.6239,
+      "componentRanks": {
+        "all_play": 4,
+        "recent": 6,
+        "team_ros_strength": 5,
+        "wl_record": 3
+      },
+      "components": {
+        "all_play": 0.6239,
+        "recent": 0.45,
+        "team_ros_strength": 0.55,
+        "team_vorp": null,
+        "wl_record": 0.6923
+      },
+      "displayName": "Kanyn",
+      "ownerId": "640377779837296640",
+      "pointsPerGame": 153.3769,
+      "powerScore": 58.61,
+      "powerScoreDelta": 1.2,
+      "priorOwnerId": "640377779837296640",
+      "priorPowerScore": 57.41,
+      "priorRank": 5,
+      "rank": 5,
+      "rankDelta": 0,
+      "recentAvg": 135.55,
+      "record": "9-4",
+      "rosStrengthPercentile": 0.55,
+      "teamName": "Pitt Master",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.4701,
+      "componentRanks": {
+        "all_play": 6,
+        "recent": 7,
+        "team_ros_strength": 6,
+        "wl_record": 4
+      },
+      "components": {
+        "all_play": 0.4701,
+        "recent": 0.35,
+        "team_ros_strength": 0.45,
+        "team_vorp": null,
+        "wl_record": 0.6154
+      },
+      "displayName": "Jhall2002",
+      "ownerId": "1202075501976375296",
+      "pointsPerGame": 133.7246,
+      "powerScore": 46.69,
+      "powerScoreDelta": -0.87,
+      "priorOwnerId": "1202075501976375296",
+      "priorPowerScore": 47.56,
+      "priorRank": 6,
+      "rank": 6,
+      "rankDelta": 0,
+      "recentAvg": 126.365,
+      "record": "8-5",
+      "rosStrengthPercentile": 0.45,
+      "teamName": "Nixxers",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.4615,
+      "componentRanks": {
+        "all_play": 7,
+        "recent": 5,
+        "team_ros_strength": 7,
+        "wl_record": 6
+      },
+      "components": {
+        "all_play": 0.4615,
+        "recent": 0.55,
+        "team_ros_strength": 0.35,
+        "team_vorp": null,
+        "wl_record": 0.4615
+      },
+      "displayName": "shayden18",
+      "ownerId": "1202064845743071232",
+      "pointsPerGame": 132.4185,
+      "powerScore": 44.08,
+      "powerScoreDelta": -0.17,
+      "priorOwnerId": "1202064845743071232",
+      "priorPowerScore": 44.25,
+      "priorRank": 7,
+      "rank": 7,
+      "rankDelta": 0,
+      "recentAvg": 137.22,
+      "record": "6-7",
+      "rosStrengthPercentile": 0.35,
+      "teamName": "Shayders tators ",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.2479,
+      "componentRanks": {
+        "all_play": 8,
+        "recent": 10,
+        "team_ros_strength": 9,
+        "wl_record": 8
+      },
+      "components": {
+        "all_play": 0.2479,
+        "recent": 0.05,
+        "team_ros_strength": 0.15,
+        "team_vorp": null,
+        "wl_record": 0.3077
+      },
+      "displayName": "cbonex21",
+      "ownerId": "1033502330853302272",
+      "pointsPerGame": 107.7215,
+      "powerScore": 19.82,
+      "powerScoreDelta": 1.69,
+      "priorOwnerId": "1033502330853302272",
+      "priorPowerScore": 18.13,
+      "priorRank": 8,
+      "rank": 8,
+      "rankDelta": 0,
+      "recentAvg": 81.035,
+      "record": "4-9",
+      "rosStrengthPercentile": 0.15,
+      "teamName": "The Schedule",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.1538,
+      "componentRanks": {
+        "all_play": 9,
+        "recent": 8,
+        "team_ros_strength": 8,
+        "wl_record": 10
+      },
+      "components": {
+        "all_play": 0.1538,
+        "recent": 0.25,
+        "team_ros_strength": 0.25,
+        "team_vorp": null,
+        "wl_record": 0.0769
+      },
+      "displayName": "Roy",
+      "ownerId": "472206636534984704",
+      "pointsPerGame": 103.7815,
+      "powerScore": 18.59,
+      "powerScoreDelta": 2.81,
+      "priorOwnerId": "472206636534984704",
+      "priorPowerScore": 15.78,
+      "priorRank": 10,
+      "rank": 9,
+      "rankDelta": 1,
+      "recentAvg": 107.405,
+      "record": "1-12",
+      "rosStrengthPercentile": 0.25,
+      "teamName": "Chargers Team Doctor ",
+      "teamVorp": null
+    },
+    {
+      "allPlay": 0.1538,
+      "componentRanks": {
+        "all_play": 9,
+        "recent": 9,
+        "team_ros_strength": 10,
+        "wl_record": 9
+      },
+      "components": {
+        "all_play": 0.1538,
+        "recent": 0.15,
+        "team_ros_strength": 0.05,
+        "team_vorp": null,
+        "wl_record": 0.1538
+      },
+      "displayName": "tedkinney",
+      "ownerId": "720513970041061376",
+      "pointsPerGame": 100.7569,
+      "powerScore": 12.21,
+      "powerScoreDelta": -4.4,
+      "priorOwnerId": "720513970041061376",
+      "priorPowerScore": 16.61,
+      "priorRank": 9,
+      "rank": 10,
+      "rankDelta": -1,
+      "recentAvg": 102.495,
+      "record": "2-11",
+      "rosStrengthPercentile": 0.05,
+      "teamName": "Future team of Smith",
+      "teamVorp": null
+    }
+  ],
+  "schemaVersion": 1,
+  "scoringConfigFingerprint": "530c07d6220ab009a7a3263bedfeafb5d3824d82ec966d491f8db42df377c3ea",
+  "season": "2026",
+  "week": 13,
+  "weights": {
+    "all_play": 0.3,
+    "recent": 0.15,
+    "team_ros_strength": 0.3,
+    "team_vorp": 0.15,
+    "wl_record": 0.1
+  }
+}
