@@ -2,14 +2,14 @@
  "schema_version": 1,
  "sources": {
   "draftSharksRosIdp": {
-   "content_hash": "4029d2d71c7048ec245e96411d6d4e450da841bb9bb262e0de9fd86c43f37cfc",
+   "content_hash": "51df5a54718232316f054d81ec5cf89a8d8100bafeeaea49899402be6df4355d",
    "first_observed_at": "2026-10-27T21:04:59.562675+00:00",
-   "last_content_change": "2026-12-08T05:31:54.876941+00:00"
+   "last_content_change": "2026-12-08T19:10:19.408610+00:00"
   },
   "draftSharksRosSf": {
-   "content_hash": "dc214035d134c7a0ec0239ae976edcafbfde8a7243a7d9d0f37c19a4d6e8e9e1",
+   "content_hash": "ad20b5dabfced554393eac37d5a4374911ab32fd3521925147717346b57762bb",
    "first_observed_at": "2026-10-26T21:17:54.002733+00:00",
-   "last_content_change": "2026-12-08T05:31:54.645578+00:00"
+   "last_content_change": "2026-12-08T19:10:19.143470+00:00"
   },
   "fantasyProsRosIdp": {
    "content_hash": "2f7f8afb9cfcca348b4a8ac202739b1798c1cc1e0c4f96e21c2f53c9f8cd1518",
@@ -17,14 +17,14 @@
    "last_content_change": "2026-11-16T07:23:24.100937+00:00"
   },
   "fantasyProsRosOverall": {
-   "content_hash": "e4e99cbb2aa78c46d1fab3f52e9a29d059ce17c6d58a68832c7336b127df89d2",
+   "content_hash": "52ae946c8a3183cb203026b8d7be1e5e1b230ba3fe8f64283195467bf3385499",
    "first_observed_at": "2026-10-26T21:17:54.415564+00:00",
-   "last_content_change": "2026-12-08T05:31:54.983721+00:00"
+   "last_content_change": "2026-12-08T19:10:19.519768+00:00"
   },
   "fantasyProsRosSf": {
-   "content_hash": "e4d1229a98837e1296b38060f1ed37abe5155e813cda94c617b8732bcc0ac56c",
+   "content_hash": "a3e33af98998f02434ab31d0f8490ace0c8d83b39172f674420df2853f18fd5e",
    "first_observed_at": "2026-10-26T21:17:53.892751+00:00",
-   "last_content_change": "2026-12-08T05:31:54.625786+00:00"
+   "last_content_change": "2026-12-08T19:10:19.122658+00:00"
   },
   "ffc2qbAdp": {
    "content_hash": "c225d05679c9a35359ed45801e72facaa6edaae8b43571a02e9136e7b2423687",
