@@ -7,26 +7,26 @@ Caleb Williams,5,QB,CHI
 Jahmyr Gibbs,6,RB,DET
 Ja'Marr Chase,7,WR,CIN
 Bijan Robinson,8,RB,ATL
-Jayden Daniels,9,QB,WAS
-Brock Purdy,10,QB,SF
+Brock Purdy,9,QB,SF
+Jayden Daniels,10,QB,WAS
 Amon-Ra St. Brown,11,WR,DET
-Lamar Jackson,12,QB,BAL
-Trevor Lawrence,13,QB,JAC
+Trevor Lawrence,12,QB,JAC
+Lamar Jackson,13,QB,BAL
 Puka Nacua,14,WR,LAR
 CeeDee Lamb,15,WR,DAL
 Patrick Mahomes II,16,QB,KC
 Malik Nabers,17,WR,NYG
 Kenneth Walker III,18,RB,KC
-Jordan Love,19,QB,GB
-Justin Jefferson,20,WR,MIN
+Justin Jefferson,19,WR,MIN
+Jordan Love,20,QB,GB
 Drake London,21,WR,ATL
 James Cook III,22,RB,BUF
 Ashton Jeanty,23,RB,LV
 Jeremiyah Love,24,RB,ARI
 Brock Bowers,25,TE,LV
 Jalen Hurts,26,QB,PHI
-Chris Olave,27,WR,NO
-Dak Prescott,28,QB,DAL
+Dak Prescott,27,QB,DAL
+Chris Olave,28,WR,NO
 Zay Flowers,29,WR,BAL
 Trey McBride,30,TE,ARI
 C.J. Stroud,31,QB,HOU
@@ -36,19 +36,19 @@ Justin Herbert,34,QB,LAC
 De'Von Achane,35,RB,MIA
 Nico Collins,36,WR,HOU
 Parker Washington,37,WR,JAC
-Jared Goff,38,QB,DET
+Carnell Tate,38,WR,TEN
 Matthew Golden,39,WR,GB
 George Pickens,40,WR,DAL
 Bo Nix,41,QB,DEN
-Carnell Tate,42,WR,TEN
+Jared Goff,42,QB,DET
 Luther Burden III,43,WR,CHI
 Jaxson Dart,44,QB,NYG
 Tee Higgins,45,WR,CIN
 Garrett Wilson,46,WR,NYJ
 Bucky Irving,47,RB,TB
 Breece Hall,48,RB,NYJ
-Colston Loveland,49,TE,CHI
-Christian Watson,50,WR,GB
+Christian Watson,49,WR,GB
+Colston Loveland,50,TE,CHI
 Bhayshul Tuten,51,RB,JAC
 Tyler Shough,52,QB,NO
 Fernando Mendoza,53,QB,LV
@@ -58,19 +58,19 @@ Jordyn Tyson,56,WR,NO
 Bryce Young,57,QB,CAR
 Christian McCaffrey,58,RB,SF
 Chase Brown,59,RB,CIN
-Tyler Warren,60,TE,IND
-Jameson Williams,61,WR,DET
+Jameson Williams,60,WR,DET
+Tyler Warren,61,TE,IND
 KC Concepcion Jr.,62,WR,CLE
-Rashee Rice,63,WR,KC
-Tucker Kraft,64,TE,GB
-Harold Fannin Jr.,65,TE,CLE
-Omarion Hampton,66,RB,LAC
+Tucker Kraft,63,TE,GB
+Harold Fannin Jr.,64,TE,CLE
+Omarion Hampton,65,RB,LAC
+Rashee Rice,66,WR,KC
 Kyren Williams,67,RB,LAR
-Isaiah Likely,68,TE,NYG
-Javonte Williams,69,RB,DAL
-Rome Odunze,70,WR,CHI
-Ladd McConkey,71,WR,LAC
-Denzel Boston,72,WR,CLE
+Rome Odunze,68,WR,CHI
+Isaiah Likely,69,TE,NYG
+Javonte Williams,70,RB,DAL
+Denzel Boston,71,WR,CLE
+Ladd McConkey,72,WR,LAC
 Cam Ward,73,QB,TEN
 Sam LaPorta,74,TE,DET
 Makai Lemon,75,WR,PHI
@@ -93,18 +93,18 @@ J.J. McCarthy,91,QB,NYG
 George Kittle,92,TE,SF
 Jaylen Warren,93,RB,PIT
 Jadarian Price,94,RB,SEA
-Cam Skattebo,95,RB,NYG
-Michael Wilson,96,WR,ARI
+Michael Wilson,95,WR,ARI
+Cam Skattebo,96,RB,NYG
 Blake Corum,97,RB,LAR
 Derrick Henry,98,RB,BAL
 Kenyon Sadiq,99,TE,NYJ
 Josh Downs,100,WR,KC
-Malik Willis,101,QB,MIA
-Marvin Harrison Jr.,102,WR,HOU
+Marvin Harrison Jr.,101,WR,HOU
+Malik Willis,102,QB,MIA
 Brian Thomas Jr.,103,WR,JAC
 Jordan Addison,104,WR,MIN
-Michael Penix Jr.,105,QB,ATL
-De'Zhaun Stribling,106,WR,SF
+De'Zhaun Stribling,105,WR,SF
+Michael Penix Jr.,106,QB,ATL
 DK Metcalf,107,WR,PIT
 Antonio Williams,108,WR,WAS
 TreVeyon Henderson,109,RB,NE
@@ -120,9 +120,9 @@ Terry McLaurin,118,WR,WAS
 Emmett Johnson,119,RB,KC
 Caleb Douglas,120,WR,MIA
 Terrance Ferguson,121,TE,LAR
-Adonai Mitchell,122,WR,NYJ
-Zach Charbonnet,123,RB,SEA
-T.J. Hockenson,124,TE,MIN
+Zach Charbonnet,122,RB,SEA
+T.J. Hockenson,123,TE,MIN
+Adonai Mitchell,124,WR,NYJ
 Jakobi Meyers,125,WR,JAC
 Braelon Allen,126,RB,NYJ
 Rhamondre Stevenson,127,RB,NE
@@ -131,17 +131,17 @@ Chig Okonkwo,129,TE,WAS
 Germie Bernard,130,WR,PIT
 Wan'Dale Robinson,131,WR,TEN
 Xavier Worthy,132,WR,KC
-Ty Simpson,133,QB,LAR
+Pat Bryant,133,WR,DEN
 Tony Pollard,134,RB,TEN
 Ja'Kobi Lane,135,WR,BAL
-Michael Pittman Jr.,136,WR,PIT
-Courtland Sutton,137,WR,DEN
-Dallas Goedert,138,TE,PHI
-Malachi Fields,139,WR,NYG
-Kyler Murray,140,QB,MIN
+Ty Simpson,136,QB,LAR
+Michael Pittman Jr.,137,WR,PIT
+Courtland Sutton,138,WR,DEN
+Dallas Goedert,139,TE,PHI
+Malachi Fields,140,WR,NYG
 Kirk Cousins,141,QB,MIN
 Khalil Shakir,142,WR,BUF
-Pat Bryant,143,WR,DEN
+Kyler Murray,143,QB,MIN
 Travis Kelce,144,TE,KC
 Quentin Johnston,145,WR,LAC
 RJ Harvey,146,RB,DEN
@@ -156,29 +156,29 @@ Oronde Gadsden II,154,TE,LAC
 Jayden Reed,155,WR,GB
 Deebo Samuel Sr.,156,WR,SF
 Jacory Croskey-Merritt,157,RB,WAS
-Chris Godwin Jr.,158,WR,TB
-Mike Washington Jr.,159,RB,LV
-Stefon Diggs,160,WR,WAS
-Woody Marks,161,RB,HOU
-Kaelon Black,162,RB,SF
-Travis Hunter,163,WR,JAC
-Jordan Mason,164,RB,MIN
-Mark Andrews,165,TE,BAL
-Eli Raridon,166,TE,NE
-Hunter Henry,167,TE,NE
-Kenny Gainwell,168,RB,TB
-Tyler Allgeier,169,RB,ARI
-Jake Ferguson,170,TE,DAL
+Mike Washington Jr.,158,RB,LV
+Stefon Diggs,159,WR,WAS
+Woody Marks,160,RB,HOU
+Kaelon Black,161,RB,SF
+Travis Hunter,162,WR,JAC
+Jordan Mason,163,RB,MIN
+Mark Andrews,164,TE,BAL
+Eli Raridon,165,TE,NE
+Hunter Henry,166,TE,NE
+Kenny Gainwell,167,RB,TB
+Tyler Allgeier,168,RB,ARI
+Jake Ferguson,169,TE,DAL
+Ryan Flournoy,170,WR,DAL
 Geno Smith,171,QB,NYJ
-Ryan Flournoy,172,WR,DAL
-Jonathon Brooks,173,RB,CAR
+Jonathon Brooks,172,RB,CAR
+Shedeur Sanders,173,QB,CLE
 Chris Rodriguez Jr.,174,RB,JAC
-Shedeur Sanders,175,QB,CLE
-AJ Barner,176,TE,SEA
-Dylan Sampson,177,RB,CLE
-Ted Hurst III,178,WR,TB
-Rachaad White,179,RB,WAS
-Ricky Pearsall,180,WR,SF
+AJ Barner,175,TE,SEA
+Dylan Sampson,176,RB,CLE
+Ted Hurst III,177,WR,TB
+Rachaad White,178,RB,WAS
+Ricky Pearsall,179,WR,SF
+Chris Godwin Jr.,180,WR,TB
 Malik Washington,181,WR,MIA
 Aaron Jones Sr.,182,RB,MIN
 Mac Jones,183,QB,SF
@@ -200,8 +200,8 @@ Tank Bigsby,198,RB,PHI
 Brian Robinson Jr.,199,RB,ATL
 Dalton Schultz,200,TE,HOU
 Kaleb Johnson,201,RB,GB
-Mason Taylor,202,TE,NYJ
-Tyjae Spears,203,RB,TEN
+Tyjae Spears,202,RB,TEN
+Mason Taylor,203,TE,NYJ
 Zachariah Branch,204,WR,ATL
 Max Klare,205,TE,LAR
 Kayshon Boutte,206,WR,HOU
@@ -438,7 +438,7 @@ Dylan Laube,436,RB,LV
 Mo Alie-Cox,437,TE,IND
 Jam Miller,438,RB,ATL
 Josh Whyle,439,TE,GB
-Nick Westbrook-Ikhine,440,WR,IND
+Nick Westbrook-Ikhine,440,WR,FA
 Odell Beckham Jr.,441,WR,MIN
 Vinny Anthony II,442,WR,ATL
 Greg Dortch,443,WR,BUF
