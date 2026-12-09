@@ -1,10 +1,10 @@
 {
-  "computedAt": "2026-12-09T05:09:07.294701+00:00",
-  "forecastSha256": "5cb36b639100322d48c579d3cd001abb564e98bb9a58f496fb2a15948609afd6",
+  "computedAt": "2026-12-09T21:49:55.395319+00:00",
+  "forecastSha256": "95bc173329ec5c641b7010b87fe1df883fd83de30cd9442f7f16f1cf33864bfb",
   "inputs": {
     "contractGeneration": null,
-    "inputsSha256": "160060e6c4f00cfa0d03a0cd372b045bdd35ed3ef7405888b9010677fd279e49",
-    "leagueSnapshotGeneratedAt": "2026-12-09T05:09:07+00:00",
+    "inputsSha256": "9f46a926f35e44bda1160916b361a05b34f8a5be70635ae673de9dabb972aacc",
+    "leagueSnapshotGeneratedAt": "2026-12-09T21:49:55+00:00",
     "leagueSnapshotScope": [
       "season",
       "league_id",
@@ -14,21 +14,21 @@
       "winners_bracket",
       "losers_bracket"
     ],
-    "leagueSnapshotSha256": "cd1e4cde38493948e545166d83f7a89f489ec2d562a509a9c70efa3cf85ffd53",
+    "leagueSnapshotSha256": "1f3b02786143b28a82626e03d68653217acf33edb3b409034d5aa6e00b94f199",
     "pointsModelFallbackSha256": "67ee9153fce3166a2b8568add3a0af51479077d117b210fd90fa1bd03dc98f96",
     "pointsModelFileSha256": null,
     "pointsModelSource": "fallback-constants",
-    "rosAggregateSha256": "b01576b83a54d745117375648a732f455cc38fc976e3416ffd0e37d5d776c31d",
-    "rosAggregatedAt": "2026-12-09T05:09:00.693840+00:00",
+    "rosAggregateSha256": "cd75a43813494dcb5135b5162a1024512180b04d59d4238a029e355720ce5673",
+    "rosAggregatedAt": "2026-12-09T21:49:49.049488+00:00",
     "teamStrengthFileFresh": true,
-    "teamStrengthFileSha256": "a472c24216786bcce14d9f684d8bfec9a224cccc745648ae8e550eec5a36f36c"
+    "teamStrengthFileSha256": "edeb18eafd6d16e5e35e26cb064db03cb153f636e289ff3b7c35cf775ec90ada"
   },
   "kind": "playoff",
   "lastScoredWeek": 13,
   "leagueKey": "dynasty_new",
   "model": {
-    "codeSha": "cacecb18584dc37e16c42cbc2bbc01ee92d3e658",
-    "codeShaCapturedAt": "2026-12-09T05:08:58.521568+00:00",
+    "codeSha": "d05af3f2132c764f6fd80eb1b4d0dfeb2c8824ac",
+    "codeShaCapturedAt": "2026-12-09T21:49:47.250436+00:00",
     "codeShaSource": "refs/heads/main",
     "simParams": {
       "bestBall": false,
@@ -114,7 +114,7 @@
     },
     "simParamsSha256": "d5504d137044ed2850b736ff69db2f6beac75a409279b60c84b34fa37b6a8d78"
   },
-  "nSimulations": 5000,
+  "nSimulations": 4000,
   "nullReasons": {
     "inputs.contractGeneration": "not_an_input_of_the_playoff_or_title_simulators",
     "inputs.pointsModelFileSha256": "fallback_constants_in_use:file_absent"
@@ -122,5 +122,5 @@
   "producer": "src.ros.scrape._refresh_sim_caches_for_league",
   "schema": "ros-forecast-identity/v1",
   "season": "2026",
-  "week": 13
+  "week": 14
 }
