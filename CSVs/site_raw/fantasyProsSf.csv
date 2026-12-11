@@ -100,8 +100,8 @@ Matthew Stafford,98,QB,LAR
 Michael Penix Jr.,99,QB,ATL
 Derrick Henry,100,RB,BAL
 Brian Thomas Jr.,101,WR,JAC
-Antonio Williams,102,WR,WAS
-Marvin Harrison Jr.,103,WR,HOU
+Marvin Harrison Jr.,102,WR,HOU
+Antonio Williams,103,WR,WAS
 Cam Skattebo,104,RB,NYG
 De'Zhaun Stribling,105,WR,SF
 Malik Willis,106,QB,MIA
@@ -111,13 +111,13 @@ DK Metcalf,109,WR,PIT
 Jordan Addison,110,WR,MIN
 Davante Adams,111,WR,LAR
 Mike Evans,112,WR,SF
-Travis Etienne Jr.,113,RB,NO
-Caleb Douglas,114,WR,MIA
-Brenton Strange,115,TE,JAC
-Kyle Monangai,116,RB,CHI
-T.J. Hockenson,117,TE,MIN
-Kirk Cousins,118,QB,MIN
-Zach Charbonnet,119,RB,SEA
+Zach Charbonnet,113,RB,SEA
+Travis Etienne Jr.,114,RB,NO
+Caleb Douglas,115,WR,MIA
+Brenton Strange,116,TE,JAC
+Kyle Monangai,117,RB,CHI
+T.J. Hockenson,118,TE,MIN
+Kirk Cousins,119,QB,MIN
 Terrance Ferguson,120,TE,LAR
 Josh Jacobs,121,RB,GB
 Braelon Allen,122,RB,NYJ
@@ -131,8 +131,8 @@ Malachi Fields,129,WR,NYG
 Jakobi Meyers,130,WR,JAC
 Rhamondre Stevenson,131,RB,NE
 Wan'Dale Robinson,132,WR,TEN
-Eli Raridon,133,TE,NE
-Mac Jones,134,QB,SF
+Mac Jones,133,QB,SF
+Eli Raridon,134,TE,NE
 Chig Okonkwo,135,TE,WAS
 Eli Stowers,136,TE,PHI
 Tony Pollard,137,RB,TEN
@@ -149,8 +149,8 @@ RJ Harvey,147,RB,DEN
 Quentin Johnston,148,WR,LAC
 Oronde Gadsden II,149,TE,LAC
 Jacory Croskey-Merritt,150,RB,WAS
-Mike Washington Jr.,151,RB,LV
-Michael Pittman Jr.,152,WR,PIT
+Michael Pittman Jr.,151,WR,PIT
+Mike Washington Jr.,152,RB,LV
 Courtland Sutton,153,WR,DEN
 Geno Smith,154,QB,NYJ
 Ty Simpson,155,QB,LAR
@@ -501,7 +501,7 @@ Sterling Shepard,499,WR,NYJ
 Damien Alford,500,WR,FA
 Jared Wayne,501,WR,MIA
 Kevin Austin Jr.,502,WR,NO
-Lil'Jordan Humphrey,503,WR,DEN
+Lil'Jordan Humphrey,503,WR,FA
 Jamari Thrash,504,WR,TEN
 Marquez Valdes-Scantling,505,WR,DAL
 Arian Smith,506,WR,NYJ
