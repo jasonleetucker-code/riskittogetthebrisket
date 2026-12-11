@@ -1,8 +1,8 @@
 {
  "classYear": 2026,
- "lastInactiveVerifiedAt": "2026-12-10T10:52:59Z",
+ "lastInactiveVerifiedAt": "2026-12-11T06:13:48Z",
  "lastObservation": {
-  "at": "2026-12-10T10:52:59Z",
+  "at": "2026-12-11T06:13:48Z",
   "outcome": "expected_empty",
   "rawRowCount": 0,
   "reason": "expected_empty:class=2026:since=2026-10-01T00:00:00Z",
