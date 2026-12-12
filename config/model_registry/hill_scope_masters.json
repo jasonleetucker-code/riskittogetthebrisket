@@ -1,7 +1,7 @@
 {
   "modelId": "hill_scope_masters",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:20:51.607529+00:00",
+  "updatedAt": "2026-12-12T00:05:35.203924+00:00",
   "championVersion": 2,
   "versions": [
     {
@@ -50787,6 +50787,182 @@
           }
         },
         "artifact": "training_runs/40fcf0acca1ff6784c192858ca0c457122abf74da8065c0cec36e9fd2145b621.json",
+        "artifactSchema": 1
+      }
+    },
+    {
+      "modelId": "hill_scope_masters",
+      "version": 386,
+      "params": {
+        "HILL_PERCENTILE_C": 0.067,
+        "HILL_PERCENTILE_S": 1.125,
+        "HILL_GLOBAL_PERCENTILE_C": 0.063,
+        "HILL_GLOBAL_PERCENTILE_S": 0.75,
+        "IDP_HILL_PERCENTILE_C": 0.039,
+        "IDP_HILL_PERCENTILE_S": 0.86,
+        "HILL_ROOKIE_PERCENTILE_C": 0.047,
+        "HILL_ROOKIE_PERCENTILE_S": 1.21
+      },
+      "fittedAt": "2026-12-12T00:05:35.202153+00:00",
+      "producer": "scripts/fit_hill_curve_percentile.py @ 5d27be38c",
+      "status": "challenger",
+      "trainingInputs": {
+        "DraftSharks": "sha256:02963b8e5f3216dd",
+        "DynastyDaddy": "sha256:36dcf39db3daeb44",
+        "DynastyNerds": "sha256:c036ce8517f7d628",
+        "Fitzmaurice": "sha256:a4f11c6be1bb9c55",
+        "GLOBAL:IDPTradeCalc": "sha256:427a2cbe02e09c4c",
+        "IDP:DraftSharks-IDP": "sha256:dea6b7c6487426bc",
+        "KTC": "sha256:2d11641cc0868902",
+        "YahooBoone": "sha256:c8d24660a2f5771b",
+        "boardSnapshot": "sha256:d7582ac87a1748b2"
+      },
+      "holdout": {
+        "criterion": 534.45,
+        "measuredAt": "2026-12-12T00:05:35.201522+00:00",
+        "criterionName": "mean_per_source_rmse",
+        "criterionUnits": "points on the 0-9999 value scale (lower is better)",
+        "perSource": {
+          "FantasyCalc": 589.2851,
+          "OTCFFB": 658.0928,
+          "PFKDynasty": 355.9722
+        },
+        "perSourceRows": {
+          "FantasyCalc": 399,
+          "OTCFFB": 400,
+          "PFKDynasty": 400
+        },
+        "skipped": {},
+        "params": {
+          "c": 0.067,
+          "s": 1.125
+        },
+        "holdoutSources": [
+          "FantasyCalc",
+          "OTCFFB",
+          "PFKDynasty"
+        ],
+        "trainingSources": [
+          "DraftSharks",
+          "DynastyDaddy",
+          "DynastyNerds",
+          "Fitzmaurice",
+          "KTC",
+          "YahooBoone"
+        ],
+        "holdoutFamilies": [
+          "fantasyCalc",
+          "otcffbSf",
+          "pfkDynasty"
+        ],
+        "holdoutFamilyByBoard": {
+          "FantasyCalc": "fantasyCalc",
+          "OTCFFB": "otcffbSf",
+          "PFKDynasty": "pfkDynasty"
+        },
+        "trainingFamilies": [
+          "draftSharks",
+          "dynastyDaddySf",
+          "dynastyNerdsSfTep",
+          "fantasyPros",
+          "ktcCrowd",
+          "yahooBoone"
+        ],
+        "measuredDependence": {
+          "FantasyCalc": [
+            "dynastyDaddySf"
+          ],
+          "OTCFFB": [
+            "dynastyDaddySf",
+            "ktcCrowd",
+            "yahooBoone"
+          ],
+          "PFKDynasty": [
+            "ktcCrowd"
+          ]
+        },
+        "lineageDependence": {
+          "FantasyCalc": {
+            "draftSharks": "UNKNOWN",
+            "dynastyDaddySf": "MEASURED_DEPENDENCE",
+            "dynastyNerdsSfTep": "UNKNOWN",
+            "fantasyPros": "UNKNOWN",
+            "ktcCrowd": "UNKNOWN",
+            "yahooBoone": "UNKNOWN"
+          },
+          "OTCFFB": {
+            "draftSharks": "INDEPENDENT_NO_EVIDENCE",
+            "dynastyDaddySf": "MEASURED_DEPENDENCE",
+            "dynastyNerdsSfTep": "SUSPECTED_DEPENDENCE",
+            "fantasyPros": "SUSPECTED_DEPENDENCE",
+            "ktcCrowd": "MEASURED_DEPENDENCE",
+            "yahooBoone": "MEASURED_DEPENDENCE"
+          },
+          "PFKDynasty": {
+            "draftSharks": "UNKNOWN",
+            "dynastyDaddySf": "UNKNOWN",
+            "dynastyNerdsSfTep": "UNKNOWN",
+            "fantasyPros": "UNKNOWN",
+            "ktcCrowd": "MEASURED_DEPENDENCE",
+            "yahooBoone": "UNKNOWN"
+          }
+        },
+        "independentBoards": [],
+        "independentCriterion": null,
+        "independentCriterionReason": "no_independent_holdout",
+        "independentCriterionGates": false,
+        "_semantics": {
+          "measures": "generalization across dynasty markets \u2014 whether a curve fitted to the training boards also describes boards it never saw",
+          "doesNotMeasure": "accuracy against reality; every holdout board is another consensus market correlated with the training boards, and no ground truth for dynasty value exists"
+        }
+      },
+      "qualified": true,
+      "confidence": "measured",
+      "notes": [],
+      "promotedAt": null,
+      "retiredAt": null,
+      "appliedAt": null,
+      "scopeValidation": {},
+      "trainingRun": {
+        "substrateVersion": 2,
+        "manifestHash": "54584777011eed0475c328eb4daeb75b6ecfb91db1721de5f5bb83ca05e37783",
+        "codeSha": "5d27be38c",
+        "codeHash": "f6b418dc6a7d63743082544f380ea6277d14c815afecedaa60b6c860e47c1365",
+        "trainingCutoff": "2026-12-12T00:01:29+00:00",
+        "inputsOrigin": "worktree@5d27be38c10a8072bb9db1aeb1535e2469174c19",
+        "inputsCommit": "5d27be38c10a8072bb9db1aeb1535e2469174c19",
+        "reproducible": true,
+        "modelHash": "6407508764f88b54ab354cbb91387e61b6e737d071fbe955facd849eea2a36df",
+        "pinsHash": "5c2846308d13346133e60a50c88dcd9170887c388e4510d80899d798953fad13",
+        "challengerHash": "51af831c71671c63e2c4b48a1cdbf92c1b1d5647c7dc86816fd554f79c74a0b4",
+        "inputsContentHash": "816b63e3cb4cdb438921fd4e2563899983e12749fd643ca3d9d1beb4bd1eb5a1",
+        "evidenceHash": "76e935eb159fd02b00b5b5b7d862a7c983cf7783a864d90c2a90bb51f3d7d6cd",
+        "snapshot": {
+          "resolved": true,
+          "path": "exports/latest/dynasty_data_2026-12-11.json",
+          "sha256": "d7582ac87a1748b2b9e3eef062fe068c06ff22370206d19dea591d339817d333"
+        },
+        "scopes": {
+          "OFFENSE": {
+            "promotable": true,
+            "nonPromotableReasons": []
+          },
+          "GLOBAL": {
+            "promotable": true,
+            "nonPromotableReasons": []
+          },
+          "IDP": {
+            "promotable": true,
+            "nonPromotableReasons": []
+          },
+          "ROOKIE": {
+            "promotable": false,
+            "nonPromotableReasons": [
+              "declared_trainer_skipped:DraftSharks-Rookie:only 0 rookies with values"
+            ]
+          }
+        },
+        "artifact": "training_runs/51af831c71671c63e2c4b48a1cdbf92c1b1d5647c7dc86816fd554f79c74a0b4.json",
         "artifactSchema": 1
       }
     }
