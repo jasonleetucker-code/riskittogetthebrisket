@@ -1,22 +1,22 @@
 {
-  "computedAt": "2026-12-14T10:19:19.741203+00:00",
+  "computedAt": "2026-12-15T08:03:21.780490+00:00",
   "playoffOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9987,
+        0.9981,
         1.0
       ],
-      "championshipOdds": 0.6623,
+      "championshipOdds": 0.7,
       "championshipOddsCi": [
-        0.6452,
-        0.679
+        0.6795,
+        0.7197
       ],
-      "finalsOdds": 0.7333,
+      "finalsOdds": 0.7695,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.6,
+      "expectedFinish": 1.53,
       "byeOdds": 1.0,
       "topSeedOdds": 1.0,
       "missPlayoffsOdds": 0.0,
@@ -41,29 +41,29 @@
       "displayName": "Jhall2002",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9987,
+        0.9981,
         1.0
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0067,
+      "semifinalOdds": 0.006,
       "expectedFinish": 5.98,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 8.99,
+      "expectedWins": 9.0,
       "medianFinalSeed": 5,
       "mostLikelySeed": 5,
       "seedDistribution": [
         0.0,
         0.0,
         0.0,
-        0.26466666666666666,
-        0.7353333333333333,
+        0.0,
+        1.0,
         0.0,
         0.0,
         0.0,
@@ -76,21 +76,21 @@
       "displayName": "DeCline",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9987,
+        0.9981,
         1.0
       ],
-      "championshipOdds": 0.094,
+      "championshipOdds": 0.1,
       "championshipOddsCi": [
-        0.0841,
-        0.105
+        0.0876,
+        0.1139
       ],
-      "finalsOdds": 0.662,
+      "finalsOdds": 0.6775,
       "semifinalOdds": 1.0,
-      "expectedFinish": 2.24,
+      "expectedFinish": 2.22,
       "byeOdds": 1.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 10.27,
+      "expectedWins": 10.0,
       "medianFinalSeed": 2,
       "mostLikelySeed": 2,
       "seedDistribution": [
@@ -111,28 +111,28 @@
       "displayName": "Kanyn",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9987,
+        0.9981,
         1.0
       ],
-      "championshipOdds": 0.0053,
+      "championshipOdds": 0.0055,
       "championshipOddsCi": [
-        0.0033,
-        0.0086
+        0.0031,
+        0.0098
       ],
-      "finalsOdds": 0.0787,
-      "semifinalOdds": 0.375,
-      "expectedFinish": 4.17,
+      "finalsOdds": 0.077,
+      "semifinalOdds": 0.3225,
+      "expectedFinish": 4.27,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 9.99,
+      "expectedWins": 10.0,
       "medianFinalSeed": 3,
       "mostLikelySeed": 3,
       "seedDistribution": [
         0.0,
         0.0,
-        0.993,
-        0.007,
+        1.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -146,29 +146,29 @@
       "displayName": "Bkesss",
       "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9987,
+        0.9981,
         1.0
       ],
-      "championshipOdds": 0.2013,
+      "championshipOdds": 0.1705,
       "championshipOddsCi": [
-        0.1874,
-        0.2161
+        0.1547,
+        0.1876
       ],
-      "finalsOdds": 0.2707,
-      "semifinalOdds": 0.9927,
-      "expectedFinish": 2.55,
+      "finalsOdds": 0.2305,
+      "semifinalOdds": 0.994,
+      "expectedFinish": 2.62,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
-      "expectedWins": 8.73,
+      "expectedWins": 9.0,
       "medianFinalSeed": 4,
       "mostLikelySeed": 4,
       "seedDistribution": [
         0.0,
         0.0,
-        0.007,
-        0.7283333333333334,
-        0.26466666666666666,
+        0.0,
+        1.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -179,23 +179,23 @@
     {
       "ownerId": "984270279268446208",
       "displayName": "Comacho",
-      "playoffOdds": 0.919,
+      "playoffOdds": 1.0,
       "playoffOddsCi": [
-        0.9087,
-        0.9282
+        0.9981,
+        1.0
       ],
-      "championshipOdds": 0.037,
+      "championshipOdds": 0.024,
       "championshipOddsCi": [
-        0.0308,
-        0.0444
+        0.0181,
+        0.0317
       ],
-      "finalsOdds": 0.2547,
-      "semifinalOdds": 0.614,
-      "expectedFinish": 3.64,
+      "finalsOdds": 0.2455,
+      "semifinalOdds": 0.6775,
+      "expectedFinish": 3.38,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
-      "missPlayoffsOdds": 0.081,
-      "expectedWins": 6.92,
+      "missPlayoffsOdds": 0.0,
+      "expectedWins": 7.0,
       "medianFinalSeed": 6,
       "mostLikelySeed": 6,
       "seedDistribution": [
@@ -204,43 +204,8 @@
         0.0,
         0.0,
         0.0,
-        0.919,
-        0.081,
+        1.0,
         0.0,
-        0.0,
-        0.0
-      ]
-    },
-    {
-      "ownerId": "1202064845743071232",
-      "displayName": "shayden18",
-      "playoffOdds": 0.081,
-      "playoffOddsCi": [
-        0.0718,
-        0.0913
-      ],
-      "championshipOdds": 0.0,
-      "championshipOddsCi": [
-        0.0,
-        0.0013
-      ],
-      "finalsOdds": 0.0007,
-      "semifinalOdds": 0.0117,
-      "expectedFinish": 6.81,
-      "byeOdds": 0.0,
-      "topSeedOdds": 0.0,
-      "missPlayoffsOdds": 0.919,
-      "expectedWins": 6.08,
-      "medianFinalSeed": 7,
-      "mostLikelySeed": 7,
-      "seedDistribution": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.081,
-        0.919,
         0.0,
         0.0,
         0.0
@@ -252,12 +217,12 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
@@ -282,25 +247,60 @@
       ]
     },
     {
+      "ownerId": "1202064845743071232",
+      "displayName": "shayden18",
+      "playoffOdds": 0.0,
+      "playoffOddsCi": [
+        0.0,
+        0.0019
+      ],
+      "championshipOdds": 0.0,
+      "championshipOddsCi": [
+        0.0,
+        0.0019
+      ],
+      "finalsOdds": 0.0,
+      "semifinalOdds": 0.0,
+      "expectedFinish": 7.0,
+      "byeOdds": 0.0,
+      "topSeedOdds": 0.0,
+      "missPlayoffsOdds": 1.0,
+      "expectedWins": 6.0,
+      "medianFinalSeed": 7,
+      "mostLikelySeed": 7,
+      "seedDistribution": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
       "ownerId": "472206636534984704",
       "displayName": "Roy",
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
-      "expectedFinish": 9.99,
+      "expectedFinish": 10.0,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 1.0,
-      "expectedWins": 1.01,
+      "expectedWins": 1.0,
       "medianFinalSeed": 10,
       "mostLikelySeed": 10,
       "seedDistribution": [
@@ -312,8 +312,8 @@
         0.0,
         0.0,
         0.0,
-        0.012333333333333333,
-        0.9876666666666667
+        0.0,
+        1.0
       ]
     },
     {
@@ -322,20 +322,20 @@
       "playoffOdds": 0.0,
       "playoffOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "championshipOdds": 0.0,
       "championshipOddsCi": [
         0.0,
-        0.0013
+        0.0019
       ],
       "finalsOdds": 0.0,
       "semifinalOdds": 0.0,
-      "expectedFinish": 9.01,
+      "expectedFinish": 9.0,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 1.0,
-      "expectedWins": 2.01,
+      "expectedWins": 2.0,
       "medianFinalSeed": 9,
       "mostLikelySeed": 9,
       "seedDistribution": [
@@ -347,8 +347,8 @@
         0.0,
         0.0,
         0.0,
-        0.9876666666666667,
-        0.012333333333333333
+        1.0,
+        0.0
       ]
     }
   ],
@@ -359,9 +359,9 @@
     "names": {},
     "championRule": null
   },
-  "n_simulations": 3000,
+  "n_simulations": 2000,
   "converged": true,
-  "worstPlayoffOddsSe": 0.00498,
+  "worstPlayoffOddsSe": 0.0,
   "oddsSeTolerance": 0.005,
   "playoffSeeds": 6,
   "byeSeeds": 2,
@@ -395,7 +395,7 @@
   "season": 2026,
   "regularSeasonProgress": {
     "weeksTotal": 14,
-    "weeksFinal": 13,
-    "complete": false
+    "weeksFinal": 14,
+    "complete": true
   }
 }
