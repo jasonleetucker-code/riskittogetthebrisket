@@ -1,0 +1,58 @@
+{
+  "source_key": "fantasyProsRosSf",
+  "status": "ok",
+  "error": null,
+  "started_at": "2026-12-16T23:20:19.669953+00:00",
+  "completed_at": "2026-12-16T23:20:19.731372+00:00",
+  "player_count": 411,
+  "diagnostics": {},
+  "source_id": "fantasyProsRosSf",
+  "source_name": "FantasyPros Dynasty SF (ROS proxy)",
+  "source_url": "https://www.fantasypros.com/nfl/rankings/dynasty-superflex.php",
+  "source_type": "dynasty_proxy",
+  "scoring_format": "ppr",
+  "is_superflex": true,
+  "is_2qb": false,
+  "is_te_premium": false,
+  "is_idp": false,
+  "is_ros": false,
+  "is_dynasty": true,
+  "is_projection_source": false,
+  "stale_after_hours": 168,
+  "kept_previous": null,
+  "kept_previous_rows": null,
+  "content_hash": "7cf0f147bb83c39d0fa63480b6ed0c96191e3b1a79646d0b78d62ac0234dc6c6",
+  "content_state": "changed",
+  "content_first_observed_at": "2026-10-26T21:17:53.892751+00:00",
+  "last_content_change": "2026-12-16T23:20:19.731372+00:00",
+  "rank_basis": {
+    "basisDeclared": false,
+    "bases": [
+      {
+        "basis": "total_ranked:411",
+        "rows": 411,
+        "totalRanked": [
+          411
+        ],
+        "groups": {
+          "OFFENSE": 411
+        }
+      }
+    ],
+    "groupCoverage": {
+      "OFFENSE": 411
+    },
+    "groupBases": {
+      "OFFENSE": [
+        "total_ranked:411"
+      ]
+    },
+    "mixedRankBasis": false,
+    "groupsSplitAcrossBases": [],
+    "issues": [],
+    "transitionIssues": [],
+    "adapterIssues": [],
+    "baseline": false
+  },
+  "source_mode": null
+}
