@@ -1,24 +1,28 @@
 {
  "classYear": 2026,
- "lastInactiveVerifiedAt": "2026-12-15T08:01:14Z",
+ "lastInactiveVerifiedAt": null,
  "lastObservation": {
-  "at": "2026-12-15T08:01:14Z",
-  "outcome": "expected_empty",
-  "rawRowCount": 0,
-  "reason": "expected_empty:class=2026:since=2026-10-01T00:00:00Z",
-  "vendorLastUpdated": {}
+  "at": "2026-12-16T04:00:32Z",
+  "outcome": "valid_board",
+  "rawRowCount": 39
  },
  "policyId": "flock_prospects_sf_class_graduation_v1",
  "schemaVersion": 1,
- "since": "2026-10-03T05:48:40Z",
+ "since": "2026-12-16T04:00:32Z",
  "sourceKey": "flockFantasySfRookies",
- "state": "seasonally_inactive",
+ "state": "active",
  "transitions": [
   {
    "at": "2026-10-03T05:48:40Z",
    "classYear": 2026,
    "reason": "expected_empty:class=2026:since=2026-10-01T00:00:00Z",
    "state": "seasonally_inactive"
+  },
+  {
+   "at": "2026-12-16T04:00:32Z",
+   "classYear": 2026,
+   "reason": "first_valid_nonempty_response:rows=39",
+   "state": "active"
   }
  ]
 }
