@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-12-15T08:03:21.680417+00:00",
+  "computedAt": "2026-12-16T04:02:43.385806+00:00",
   "playoffOdds": [
     {
       "ownerId": "1002085133723299840",
@@ -9,14 +9,14 @@
         0.9981,
         1.0
       ],
-      "championshipOdds": 0.4615,
+      "championshipOdds": 0.635,
       "championshipOddsCi": [
-        0.4397,
-        0.4834
+        0.6137,
+        0.6558
       ],
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.54,
+      "expectedFinish": 1.36,
       "byeOdds": 1.0,
       "topSeedOdds": 1.0,
       "missPlayoffsOdds": 0.0,
@@ -87,8 +87,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.9325,
-      "expectedFinish": 3.2,
+      "semifinalOdds": 0.919,
+      "expectedFinish": 3.24,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -159,8 +159,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0675,
-      "expectedFinish": 5.8,
+      "semifinalOdds": 0.081,
+      "expectedFinish": 5.76,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -225,14 +225,14 @@
         0.9981,
         1.0
       ],
-      "championshipOdds": 0.5385,
+      "championshipOdds": 0.365,
       "championshipOddsCi": [
-        0.5166,
-        0.5603
+        0.3442,
+        0.3863
       ],
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.46,
+      "expectedFinish": 1.64,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -303,8 +303,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.994,
-      "expectedFinish": 3.02,
+      "semifinalOdds": 0.993,
+      "expectedFinish": 3.03,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -375,8 +375,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.006,
-      "expectedFinish": 6.98,
+      "semifinalOdds": 0.007,
+      "expectedFinish": 6.97,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -897,7 +897,7 @@
     "reason": "",
     "seedType": "reseed",
     "seedTypeReason": "",
-    "divisions": 3,
+    "divisions": 0,
     "divisionsReason": "",
     "divisionRule": "recorded_no_playoff_effect",
     "leagueRules": {

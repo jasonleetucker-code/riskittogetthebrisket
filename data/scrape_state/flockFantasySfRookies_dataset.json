@@ -7,9 +7,11 @@
   "since": "2026-04-01"
  },
  "health": {
-  "errors": [],
-  "since": "2026-04-21T08:47:38Z",
-  "state": "HEALTHY",
+  "errors": [
+   "row-count collapse: 39 vs own rolling median 87"
+  ],
+  "since": "2026-12-16T04:02:48Z",
+  "state": "DEGRADED",
   "warnings": []
  },
  "schemaVersion": 1,
