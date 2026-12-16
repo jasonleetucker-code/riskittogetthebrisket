@@ -1,34 +1,34 @@
 {
-  "computedAt": "2026-12-16T04:02:43.385806+00:00",
+  "computedAt": "2026-12-16T15:44:44.743452+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.635,
+      "championshipOdds": 0.6735,
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.36,
+      "expectedFinish": 1.33,
       "contenderTier": "Favorite"
     },
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
-      "championshipOdds": 0.365,
-      "finalsOdds": 1.0,
+      "championshipOdds": 0.3265,
+      "finalsOdds": 0.9995,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.64,
+      "expectedFinish": 1.67,
       "contenderTier": "Favorite"
     },
     {
       "ownerId": "1012114412049731584",
       "displayName": "Joey",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0,
-      "semifinalOdds": 0.919,
+      "finalsOdds": 0.0005,
+      "semifinalOdds": 0.976,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.24,
+      "expectedFinish": 3.07,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -36,9 +36,9 @@
       "displayName": "Kich",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.081,
+      "semifinalOdds": 0.024,
       "playoffOdds": 1.0,
-      "expectedFinish": 5.76,
+      "expectedFinish": 5.93,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -46,9 +46,9 @@
       "displayName": "Eric",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.993,
+      "semifinalOdds": 0.9955,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.03,
+      "expectedFinish": 3.02,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -56,9 +56,9 @@
       "displayName": "MaKayla",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.007,
+      "semifinalOdds": 0.0045,
       "playoffOdds": 1.0,
-      "expectedFinish": 6.97,
+      "expectedFinish": 6.98,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
