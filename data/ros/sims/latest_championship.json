@@ -1,10 +1,10 @@
 {
-  "computedAt": "2026-12-18T06:00:40.443987+00:00",
+  "computedAt": "2026-12-18T13:28:37.529231+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.718,
+      "championshipOdds": 0.723,
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
@@ -14,8 +14,8 @@
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
-      "championshipOdds": 0.282,
-      "finalsOdds": 0.9995,
+      "championshipOdds": 0.277,
+      "finalsOdds": 0.999,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
       "expectedFinish": 1.72,
@@ -25,10 +25,10 @@
       "ownerId": "1012114412049731584",
       "displayName": "Joey",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0005,
-      "semifinalOdds": 0.973,
+      "finalsOdds": 0.001,
+      "semifinalOdds": 0.964,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.08,
+      "expectedFinish": 3.11,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -36,9 +36,9 @@
       "displayName": "Kich",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.027,
+      "semifinalOdds": 0.036,
       "playoffOdds": 1.0,
-      "expectedFinish": 5.92,
+      "expectedFinish": 5.89,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -46,9 +46,9 @@
       "displayName": "Eric",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.996,
+      "semifinalOdds": 0.997,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.02,
+      "expectedFinish": 3.01,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -56,9 +56,9 @@
       "displayName": "MaKayla",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.004,
+      "semifinalOdds": 0.003,
       "playoffOdds": 1.0,
-      "expectedFinish": 6.98,
+      "expectedFinish": 6.99,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
