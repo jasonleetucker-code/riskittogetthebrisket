@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:57:17.290358+00:00",
+ "generatedAt": "2026-12-19T05:47:18.447612+00:00",
  "servedPolicy": "scraper_sleeper_attach_v1",
  "servedBy": "src.identity.resolution",
  "legacyLadderRetired": true,
@@ -9,8 +9,8 @@
  "v1Agree": 0,
  "v1Diverge": 0,
  "v1Examples": [],
- "v2Same": 1996,
- "v2WouldChange": 22,
+ "v2Same": 1997,
+ "v2WouldChange": 21,
  "v2Examples": [
   {
    "name": "Bam Knight",
@@ -123,14 +123,6 @@
    "engineV2": null,
    "v2Method": "none",
    "v2Reason": "no_candidate"
-  },
-  {
-   "name": "Tyler Johnson",
-   "pos": "",
-   "served": "6960",
-   "engineV2": null,
-   "v2Method": "exact_clean:name",
-   "v2Reason": "ambiguous"
   },
   {
    "name": "Bam Knight",
