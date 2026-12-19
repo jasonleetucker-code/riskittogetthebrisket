@@ -1,10 +1,10 @@
 {
-  "computedAt": "2026-12-19T05:49:26.716378+00:00",
-  "forecastSha256": "40ff3101835cb6e16ffa202468da73171f091a7aabc375f666e69a9c18af0806",
+  "computedAt": "2026-12-19T12:52:07.003895+00:00",
+  "forecastSha256": "ff6f82e2fe449809ec71dc648457e4c33f5f01d0665db6f5cab3fa7bf9441c89",
   "inputs": {
     "contractGeneration": null,
-    "inputsSha256": "de4e23f614ea43a648695c981d482ee331666caa078f78126a230fe6d7907b23",
-    "leagueSnapshotGeneratedAt": "2026-12-19T05:49:26+00:00",
+    "inputsSha256": "84c469a98ca48c18ab71b15b975f69c1b51071040e950daab56c29d9430ad1c7",
+    "leagueSnapshotGeneratedAt": "2026-12-19T12:52:06+00:00",
     "leagueSnapshotScope": [
       "season",
       "league_id",
@@ -14,12 +14,12 @@
       "winners_bracket",
       "losers_bracket"
     ],
-    "leagueSnapshotSha256": "37efbf95e6e40eac116c1e3d592997f3a89295ad2fcf5f444e16ae644e6f01ac",
+    "leagueSnapshotSha256": "e9a65f70aa30df458ed4fa66c27e2c75582a9c24c55d2d1b55e4fdead16b6666",
     "pointsModelFallbackSha256": "67ee9153fce3166a2b8568add3a0af51479077d117b210fd90fa1bd03dc98f96",
     "pointsModelFileSha256": null,
     "pointsModelSource": "fallback-constants",
-    "rosAggregateSha256": "b72c25ddd9185a12019d2c5c566f4b548581d048aac290f2105ec4453481e9bd",
-    "rosAggregatedAt": "2026-12-19T05:49:21.018444+00:00",
+    "rosAggregateSha256": "78c3ee24c4fa76648b73ea0a8cc092019cdc3cc30b10f9b527f8a5ba202e2a41",
+    "rosAggregatedAt": "2026-12-19T12:51:58.026045+00:00",
     "teamStrengthFileFresh": true,
     "teamStrengthFileSha256": "d986ddea84a6ba970cd5fb08a286cb133564e788b53e954e13675b5bb9c667eb"
   },
@@ -27,8 +27,8 @@
   "lastScoredWeek": 14,
   "leagueKey": "dynasty_new",
   "model": {
-    "codeSha": "c2ff56fa7cf620f77a510cb5eb68ffbacf275b43",
-    "codeShaCapturedAt": "2026-12-19T05:49:19.330573+00:00",
+    "codeSha": "316b76c0ff9561dbfd3156e8203213a7ecadf07d",
+    "codeShaCapturedAt": "2026-12-19T12:51:55.634202+00:00",
     "codeShaSource": "refs/heads/main",
     "simParams": {
       "bestBall": false,
