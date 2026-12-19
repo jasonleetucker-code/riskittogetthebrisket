@@ -18,14 +18,6 @@
   "players": {
    "changeHistory": [
     {
-     "at": "2026-09-16T21:49:28Z",
-     "broad": true,
-     "rowsAdded": 0,
-     "rowsChanged": 140,
-     "rowsRemoved": 0,
-     "rowsTotal": 446
-    },
-    {
      "at": "2026-09-17T00:59:11Z",
      "broad": true,
      "rowsAdded": 0,
@@ -1936,13 +1928,21 @@
      "rowsChanged": 35,
      "rowsRemoved": 0,
      "rowsTotal": 396
+    },
+    {
+     "at": "2026-12-19T23:38:32Z",
+     "broad": false,
+     "rowsAdded": 0,
+     "rowsChanged": 6,
+     "rowsRemoved": 0,
+     "rowsTotal": 396
     }
    ],
-   "contentSince": "2026-12-19T05:49:30Z",
-   "fingerprint": "c57ef6d4f19c964f511af909",
+   "contentSince": "2026-12-19T23:38:32Z",
+   "fingerprint": "4e3e37426dee412e4f92b8ff",
    "firstObservationIsBaseline": true,
    "firstObservedAt": "2026-04-19T19:47:46Z",
-   "lastAnyMeaningfulChangeAt": "2026-12-19T05:49:30Z",
+   "lastAnyMeaningfulChangeAt": "2026-12-19T23:38:32Z",
    "lastBroadDatasetChangeAt": "2026-12-19T05:49:30Z",
    "rowChangedAt": {},
    "rowCount": 396,
@@ -1959,7 +1959,6 @@
     398,
     398,
     398,
-    398,
     395,
     395,
     395,
@@ -1970,6 +1969,7 @@
     395,
     395,
     395,
+    396,
     396,
     396,
     396,
@@ -2065,7 +2065,7 @@
     "daniel jones": "b98d70857e",
     "darnell mooney": "72b5317e53",
     "darnell washington": "84acc9e2a3",
-    "darren waller": "cee3bb42a5",
+    "darren waller": "c63213d144",
     "davante adams": "9a9a5e8096",
     "david montgomery": "d80f03784c",
     "david njoku": "4269f1e925",
@@ -2077,7 +2077,7 @@
     "deion burks": "cc618fc696",
     "demarcus robinson": "db8ec2ec70",
     "demario douglas": "682f53e36b",
-    "demond claiborne": "3893662a1d",
+    "demond claiborne": "1b882b7518",
     "denzel boston": "040ff75303",
     "derius davis": "28a69eb747",
     "derrick henry": "377f6668be",
@@ -2171,7 +2171,7 @@
     "jaylen wright": "8c49d98547",
     "jaylin lane": "99040eed16",
     "jaylin noel": "51fa25c4a8",
-    "jeremiyah love": "0e75c31faa",
+    "jeremiyah love": "3dbfb6fda8",
     "jeremy ruckert": "7fed900350",
     "jerry jeudy": "aadf7d0336",
     "jimmy horn jr.": "21248b6706",
@@ -2323,7 +2323,7 @@
     "tahj brooks": "6e496f7f30",
     "tai felton": "0d563e0e78",
     "tank bigsby": "bae1738c09",
-    "tanner koziol": "c63213d144",
+    "tanner koziol": "f3ebfca766",
     "tanner mckee": "321137e096",
     "ted hurst": "bf5c3ccada",
     "tee higgins": "705ebe66f3",
@@ -2354,7 +2354,7 @@
     "ty johnson": "6977e5bcf7",
     "ty simpson": "fc69b21be6",
     "tyjae spears": "51b0875ab7",
-    "tyler allgeier": "f3ebfca766",
+    "tyler allgeier": "cee3bb42a5",
     "tyler goodson": "488e84eebc",
     "tyler higbee": "a1cdc88233",
     "tyler shough": "d98e6c0e3c",
@@ -2374,7 +2374,7 @@
     "zachariah branch": "46374f37da",
     "zavion thomas": "90c235bf6e",
     "zay flowers": "8b21b841c5",
-    "zonovan knight": "1b882b7518"
+    "zonovan knight": "3893662a1d"
    }
   }
  },
