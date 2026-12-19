@@ -1,0 +1,729 @@
+{
+  "challengerHash": "ac7149dc138275ab34d43a143a6f1834f34117c0212a831740e8f3bfcfcac3bb",
+  "code": {
+    "codeHash": "f6b418dc6a7d63743082544f380ea6277d14c815afecedaa60b6c860e47c1365",
+    "files": {
+      "scripts/fit_hill_curve_percentile.py": "a879ff8d47ee3ccd86ddcd49bf2f1f709ed321d61e72269e3a3060623931d366",
+      "src/canonical/tail_policy.py": "b80e570338406e30483bc1b26338a2f890fcf0bd72ae42e93aa0d7d308c18faa",
+      "src/identity/picks.py": "cb6913b0c3a5343598beb5f176e939a9554bc20bac0594efcd6ab45a3261116c",
+      "src/model_registry/training_manifest.py": "03ec75a784892b9749fd223cbfcbc2ab497b85c89b0bf6ae3dac888f411e3366",
+      "src/model_registry/training_run.py": "256d987c81cbfe5f72d346115929e2884e93a7b066eafa50f19773ffbc9b90e5",
+      "src/sources/dataset_state.py": "d4fd927aa73c297b6d13b2b62a37ef4175a2ef279a50f37b2e71b78efddf1d8c",
+      "src/sources/freshness.py": "84ede59589173fd8d5c0da5c845e987e8cece3ec9a5fadaae9a7eb722ca8dfc3"
+    },
+    "percentileCoordinateDigest": "544dc33e2ef335860df8b1427479202780669d4a5a3417f0613e9c08c840561d",
+    "percentileReferenceN": 500
+  },
+  "codeHash": "f6b418dc6a7d63743082544f380ea6277d14c815afecedaa60b6c860e47c1365",
+  "codeSha": "8714d2156",
+  "config": {
+    "cGrid": "0.005 + 0.005*i, i in [0, 100)",
+    "constantRounding": {
+      "c": 4,
+      "s": 3
+    },
+    "fitTopN": 400,
+    "hashNormalization": "crlf_to_lf",
+    "masterCombine": "unweighted mean of per-source curves (authority weighting H4: not applied)",
+    "minCombinedRows": 20,
+    "minRookieRows": 10,
+    "percentileReferenceN": 500,
+    "policy": {
+      "allowRankVoterNativeValues": true,
+      "holdoutMeasuredDependence": "retain_and_report"
+    },
+    "refine": "dc in +-{0.001, 0.002}, ds in +-{0.005, 0.01}",
+    "sGrid": "0.4 + 0.02*i, i in [0, 106)"
+  },
+  "evidenceHash": "553adb37bf408c19754f4ee4d77a2c2797c03b80e1e6ace97dde309fc8831345",
+  "freshnessConfig": {
+    "origin": "inputs",
+    "path": "config/sources/freshness_v1.json",
+    "sha256": "a6c6a8f16d2383af14a9c7a837630c62172e56c4a541af61cbb2b25d405286c5"
+  },
+  "gameFormat": {
+    "gameType": "DYNASTY",
+    "note": "TE basis lift and league scoring are serve-time steps, not training inputs",
+    "population": "players_only"
+  },
+  "inputs": {
+    "CSVs/site_raw/draftSharksIdp.csv": {
+      "bytes": 23376,
+      "csvSignal": "value",
+      "datasetState": {
+        "ageHours": 0.0,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-19T05:49:30Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-19T05:49:30Z",
+        "lastBroadDatasetChangeAt": "2026-12-19T05:49:30Z",
+        "measured": true,
+        "playersFingerprint": "90344e5de20cb7a88ee8c2b2",
+        "rowCount": 438,
+        "stateSha256": "abb0bbce64b723176f45884f6f2935643df81e82b773762ad122c101f9e67602"
+      },
+      "family": "draftSharks",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 258,
+      "picksDropped": 0,
+      "playerRows": 180,
+      "population": "players_only",
+      "rowsRead": 438,
+      "sha256": "00af953ddf7403dd2f148cb1ba3e627068af284f3b9733ca411efa02fc97db30",
+      "sourceKey": "draftSharksIdp",
+      "spacingEvidence": "native_value",
+      "universe": "offense+idp",
+      "unparsable": 0,
+      "usedBy": [
+        "GLOBAL:DraftSharks-Combined:train",
+        "IDP:DraftSharks-IDP:train"
+      ],
+      "valueColumn": "3D Value +",
+      "windowRows": 180
+    },
+    "CSVs/site_raw/draftSharksSf.csv": {
+      "bytes": 80780,
+      "csvSignal": "value",
+      "datasetState": {
+        "ageHours": 0.0,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-19T05:49:30Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-19T05:49:30Z",
+        "lastBroadDatasetChangeAt": "2026-12-19T05:49:30Z",
+        "measured": true,
+        "playersFingerprint": "c57ef6d4f19c964f511af909",
+        "rowCount": 396,
+        "stateSha256": "f17cdfcf5b4c6ab97d707979a5b76aed16fef3eff6e9d9997054f31e7b1d2ecd"
+      },
+      "family": "draftSharks",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 40,
+      "picksDropped": 0,
+      "playerRows": 356,
+      "population": "players_only",
+      "rowsRead": 396,
+      "sha256": "de9c838c60d9f9c66d524e60c16ecd16393ffcbd09dce607951c69ae2d55855b",
+      "sourceKey": "draftSharks",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "GLOBAL:DraftSharks-Combined:train",
+        "OFFENSE:DraftSharks:train"
+      ],
+      "valueColumn": "3D Value +",
+      "windowRows": 356
+    },
+    "CSVs/site_raw/dynastyDaddySf.csv": {
+      "bytes": 10364,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 0.0,
+        "coverage": 0.9472,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-19T05:49:30Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-19T05:49:30Z",
+        "lastBroadDatasetChangeAt": "2026-12-19T05:49:30Z",
+        "measured": true,
+        "playersFingerprint": "050d10082bf0f0f207352d79",
+        "rowCount": 359,
+        "stateSha256": "394515fcb86ff69327aeb3fdbabd8b12990efd2b3771f3c2ce6b5a42c35fd979"
+      },
+      "family": "dynastyDaddySf",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 359,
+      "population": "players_only",
+      "rowsRead": 359,
+      "sha256": "db8cd41cd65842c5158ca065aa2a5bc4b601c6ded3f4d97189335d5256f7060f",
+      "sourceKey": "dynastyDaddySf",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:DynastyDaddy:train"
+      ],
+      "valueColumn": "value",
+      "windowRows": 359
+    },
+    "CSVs/site_raw/dynastyNerdsSfTep.csv": {
+      "bytes": 9725,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 54.5,
+        "coverage": 1.0105,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-16T23:20:36Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-16T23:20:36Z",
+        "lastBroadDatasetChangeAt": "2026-12-16T23:20:36Z",
+        "measured": true,
+        "playersFingerprint": "3c809048656c7a8e28a74a51",
+        "rowCount": 288,
+        "stateSha256": "47d9dcb3711b1aa4fab39349642c291a92a2bfe04847cfe056142fc788b99f40"
+      },
+      "family": "dynastyNerdsSfTep",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 288,
+      "population": "players_only",
+      "rowsRead": 288,
+      "sha256": "f8d41c5f672977e668c5d4b86e1abf893b72bdc0f284e8fdee9f80b8878e3a86",
+      "sourceKey": "dynastyNerdsSfTep",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:DynastyNerds:train"
+      ],
+      "valueColumn": "Value",
+      "windowRows": 288
+    },
+    "CSVs/site_raw/fantasyCalc.csv": {
+      "bytes": 11496,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 0.0,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-19T05:49:30Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-19T05:49:30Z",
+        "lastBroadDatasetChangeAt": "2026-12-19T05:49:30Z",
+        "measured": true,
+        "playersFingerprint": "720a06546ee5b68bc45f419c",
+        "rowCount": 397,
+        "stateSha256": "6e4b971cb23cd7dda8f483ac3d1e8c147fbe9df4414416d5c64b9f4694c55a9f"
+      },
+      "family": "fantasyCalc",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 397,
+      "population": "players_only",
+      "rowsRead": 397,
+      "sha256": "41e00081999b2b286d204bcb6ac240fc61a119569699ddd1734c5e5fd4c06925",
+      "sourceKey": "fantasyCalc",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:FantasyCalc:holdout"
+      ],
+      "valueColumn": "value",
+      "windowRows": 397
+    },
+    "CSVs/site_raw/fantasyProsFitzmaurice.csv": {
+      "bytes": 8180,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 407.6,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-02T06:14:46Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-02T06:14:46Z",
+        "lastBroadDatasetChangeAt": "2026-12-02T06:14:46Z",
+        "measured": true,
+        "playersFingerprint": "e304bc19990a9a40a56112a1",
+        "rowCount": 299,
+        "stateSha256": "4846d3ef358f50bee27785637ddf450e4f7571746950e99d76e3b603f132b36f"
+      },
+      "family": "fantasyPros",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 299,
+      "population": "players_only",
+      "rowsRead": 299,
+      "sha256": "ce54c60bc9acf8bccb3bb765134f86605fa584e4926a6e7683a260ef5a9a854b",
+      "sourceKey": "fantasyProsFitzmaurice",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:Fitzmaurice:train"
+      ],
+      "valueColumn": "value",
+      "windowRows": 299
+    },
+    "CSVs/site_raw/idpTradeCalc.csv": {
+      "bytes": 26248,
+      "csvSignal": "value",
+      "datasetState": {
+        "ageHours": 115.5,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-14T10:19:24Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-14T10:19:24Z",
+        "lastBroadDatasetChangeAt": "2026-12-14T10:19:24Z",
+        "measured": true,
+        "playersFingerprint": "a2d0268736833be627df1dd6",
+        "rowCount": 900,
+        "stateSha256": "1f1d65c9198b703eda19ac444551bb5315583abcdaf9648353d1f4922a867479"
+      },
+      "family": "idpTradeCalc",
+      "gameType": "DYNASTY",
+      "liveRole": "value_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 84,
+      "playerRows": 816,
+      "population": "players_only",
+      "rowsRead": 900,
+      "sha256": "974bb5945470676126bf1425ce88d758330ab9bbcfde0bafe016d885a626a356",
+      "sourceKey": "idpTradeCalc",
+      "spacingEvidence": "native_value",
+      "universe": "offense+idp",
+      "unparsable": 0,
+      "usedBy": [
+        "GLOBAL:IDPTradeCalc:train"
+      ],
+      "valueColumn": "value",
+      "windowRows": 400
+    },
+    "CSVs/site_raw/ktc.csv": {
+      "bytes": 12845,
+      "csvSignal": "value",
+      "datasetState": {
+        "measured": false,
+        "reason": "no dataset state file"
+      },
+      "family": "ktcCrowd",
+      "gameType": "DYNASTY",
+      "liveRole": "non_voting_calibration",
+      "nonPositiveDropped": 0,
+      "picksDropped": 36,
+      "playerRows": 464,
+      "population": "players_only",
+      "rowsRead": 500,
+      "sha256": "7a6d2fbd713a2b0eb2f59f8ca86652286508771e0125af34ad48acf2663ba000",
+      "sourceKey": "ktc",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:KTC:train"
+      ],
+      "valueColumn": "value",
+      "windowRows": 400
+    },
+    "CSVs/site_raw/otcffbSf.csv": {
+      "bytes": 12132,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 10.5,
+        "coverage": 1.0265,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-18T19:22:15Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-18T19:22:15Z",
+        "lastBroadDatasetChangeAt": "2026-12-18T19:22:15Z",
+        "measured": true,
+        "playersFingerprint": "3be5dc2d44d51c6ca6abb239",
+        "rowCount": 464,
+        "stateSha256": "43c7f9847894b04ad4e1f624a2cd083b7204f56af4af49f8679db11419cc5992"
+      },
+      "family": "otcffbSf",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 464,
+      "population": "players_only",
+      "rowsRead": 464,
+      "sha256": "9f2564b8685192483afcc10b28c39b84aae8068bd877a3cbd6075a5f02470f69",
+      "sourceKey": "otcffbSf",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:OTCFFB:holdout"
+      ],
+      "valueColumn": "value",
+      "windowRows": 400
+    },
+    "CSVs/site_raw/pfkDynasty.csv": {
+      "bytes": 16525,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 5.8,
+        "coverage": 1.0,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-12-18T23:59:33Z",
+        "freshness": 1.0,
+        "freshnessState": "ON_SCHEDULE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-12-18T23:59:33Z",
+        "lastBroadDatasetChangeAt": "2026-12-18T23:59:33Z",
+        "measured": true,
+        "playersFingerprint": "dad4db33d170b69e862c4e7e",
+        "rowCount": 560,
+        "stateSha256": "45751a9dc089033cf26e86a6d9f440797342a7ff2f93b33f115ecc1c7ea75078"
+      },
+      "family": "pfkDynasty",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 560,
+      "population": "players_only",
+      "rowsRead": 560,
+      "sha256": "e74c0df5bfcbb3428fe9f10f9b9049a8452678951d0b9704dcc8911ceec4a026",
+      "sourceKey": "pfkDynasty",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:PFKDynasty:holdout"
+      ],
+      "valueColumn": "value",
+      "windowRows": 400
+    },
+    "CSVs/site_raw/yahooBoone.csv": {
+      "bytes": 8600,
+      "csvSignal": "rank",
+      "datasetState": {
+        "ageHours": 1570.8,
+        "coverage": 0.8612,
+        "coverageFactor": 1.0,
+        "dataAsOf": "2026-10-14T19:01:02Z",
+        "freshness": 0.7554,
+        "freshnessState": "OVERDUE",
+        "health": "HEALTHY",
+        "healthFactor": 1.0,
+        "lastAnyMeaningfulChangeAt": "2026-10-14T19:01:02Z",
+        "lastBroadDatasetChangeAt": "2026-10-14T19:01:02Z",
+        "measured": true,
+        "playersFingerprint": "ae1f9cb51922d1c2180e65e1",
+        "rowCount": 366,
+        "stateSha256": "87ecd1387eee8c4b090405f29de55a7841e37abae69d2117927e28a996a5ca89"
+      },
+      "family": "yahooBoone",
+      "gameType": "DYNASTY",
+      "liveRole": "rank_voter",
+      "nonPositiveDropped": 0,
+      "picksDropped": 0,
+      "playerRows": 366,
+      "population": "players_only",
+      "rowsRead": 366,
+      "sha256": "2d35ad3967c9409f6593516fe5b9733a4d1d65d8ad7e618d25524e42163ec216",
+      "sourceKey": "yahooBoone",
+      "spacingEvidence": "native_value",
+      "universe": "offense",
+      "unparsable": 0,
+      "usedBy": [
+        "OFFENSE:YahooBoone:train"
+      ],
+      "valueColumn": "boone_value",
+      "windowRows": 366
+    }
+  },
+  "inputsCommit": "8714d215625d96e5d394c5d5ad360ba486a7e686",
+  "inputsContentHash": "ba6cac8589dbc44056bc099c020a255b4b5aab0a46e006769bacb229fa738cf6",
+  "inputsOrigin": "worktree@8714d215625d96e5d394c5d5ad360ba486a7e686",
+  "lineage": {
+    "errorCount": 0,
+    "errors": [],
+    "path": "config/sources/source_lineage.json",
+    "sha256": "06eac0c8bce3a930baf47017abd48c8b1025a332512e1fa3e43a6e7300c39966",
+    "valid": true
+  },
+  "manifestHash": "54584777011eed0475c328eb4daeb75b6ecfb91db1721de5f5bb83ca05e37783",
+  "masters": {
+    "GLOBAL": {
+      "c": 0.063,
+      "rmse": 21.117,
+      "s": 0.75
+    },
+    "IDP": {
+      "c": 0.039,
+      "rmse": 40.342,
+      "s": 0.86
+    },
+    "OFFENSE": {
+      "c": 0.067,
+      "rmse": 24.261,
+      "s": 1.12
+    },
+    "ROOKIE": {
+      "c": 0.045,
+      "rmse": 10.808,
+      "s": 1.155
+    }
+  },
+  "modelHash": "b51f0f357be741d14726da3635a5cda2f5308cbe0bf038f7976a714fb3560698",
+  "perSourceFits": {
+    "GLOBAL": [
+      {
+        "c": 0.118,
+        "label": "IDPTradeCalc",
+        "n": 400,
+        "rmse": 160.831,
+        "s": 0.755
+      },
+      {
+        "c": 0.034,
+        "label": "DraftSharks-Combined",
+        "n": 400,
+        "rmse": 134.191,
+        "s": 0.81
+      }
+    ],
+    "IDP": [
+      {
+        "c": 0.068,
+        "label": "IDPTradeCalc-IDP",
+        "n": 385,
+        "rmse": 280.361,
+        "s": 0.81
+      },
+      {
+        "c": 0.024,
+        "label": "DraftSharks-IDP",
+        "n": 180,
+        "rmse": 317.159,
+        "s": 1.05
+      }
+    ],
+    "OFFENSE": [
+      {
+        "c": 0.1,
+        "label": "KTC",
+        "n": 400,
+        "rmse": 218.856,
+        "s": 0.895
+      },
+      {
+        "c": 0.051,
+        "label": "DynastyDaddy",
+        "n": 359,
+        "rmse": 316.849,
+        "s": 1.165
+      },
+      {
+        "c": 0.055,
+        "label": "DynastyNerds",
+        "n": 288,
+        "rmse": 253.609,
+        "s": 1.765
+      },
+      {
+        "c": 0.076,
+        "label": "YahooBoone",
+        "n": 366,
+        "rmse": 364.12,
+        "s": 1.25
+      },
+      {
+        "c": 0.116,
+        "label": "Fitzmaurice",
+        "n": 299,
+        "rmse": 548.374,
+        "s": 1.32
+      },
+      {
+        "c": 0.034,
+        "label": "DraftSharks",
+        "n": 356,
+        "rmse": 188.913,
+        "s": 0.895
+      }
+    ],
+    "ROOKIE": [
+      {
+        "c": 0.035,
+        "label": "KTC-Rookie",
+        "n": 73,
+        "rmse": 251.49,
+        "s": 1.13
+      },
+      {
+        "c": 0.058,
+        "label": "IDPTC-Rookie",
+        "n": 127,
+        "rmse": 220.599,
+        "s": 1.21
+      }
+    ]
+  },
+  "pinsHash": "386da1a1408d79ff8e69b81ffccf28ea6b35c23477c13526241b902b1f5308ad",
+  "reproducible": true,
+  "scopes": {
+    "GLOBAL": {
+      "excluded": {},
+      "fitSkipped": {},
+      "holdoutFamilies": [],
+      "holdouts": [],
+      "measuredDependence": {},
+      "nonPromotableReasons": [],
+      "promotable": true,
+      "trainers": [
+        "IDPTradeCalc",
+        "DraftSharks-Combined"
+      ],
+      "trainingFamilies": [
+        "draftSharks",
+        "idpTradeCalc"
+      ]
+    },
+    "IDP": {
+      "excluded": {},
+      "fitSkipped": {},
+      "holdoutFamilies": [],
+      "holdouts": [],
+      "measuredDependence": {},
+      "nonPromotableReasons": [],
+      "promotable": true,
+      "trainers": [
+        "IDPTradeCalc-IDP",
+        "DraftSharks-IDP"
+      ],
+      "trainingFamilies": [
+        "draftSharks",
+        "idpTradeCalc"
+      ]
+    },
+    "OFFENSE": {
+      "excluded": {
+        "FantasyNavigator": "confirmed_common_ancestry:ktcCrowd (trains via KTC)"
+      },
+      "fitSkipped": {},
+      "holdoutFamilies": [
+        "fantasyCalc",
+        "otcffbSf",
+        "pfkDynasty"
+      ],
+      "holdouts": [
+        "FantasyCalc",
+        "OTCFFB",
+        "PFKDynasty"
+      ],
+      "measuredDependence": {
+        "FantasyCalc": [
+          "dynastyDaddySf"
+        ],
+        "OTCFFB": [
+          "dynastyDaddySf",
+          "ktcCrowd",
+          "yahooBoone"
+        ],
+        "PFKDynasty": [
+          "ktcCrowd"
+        ]
+      },
+      "nonPromotableReasons": [],
+      "promotable": true,
+      "trainers": [
+        "KTC",
+        "DynastyDaddy",
+        "DynastyNerds",
+        "YahooBoone",
+        "Fitzmaurice",
+        "DraftSharks"
+      ],
+      "trainingFamilies": [
+        "draftSharks",
+        "dynastyDaddySf",
+        "dynastyNerdsSfTep",
+        "fantasyPros",
+        "ktcCrowd",
+        "yahooBoone"
+      ]
+    },
+    "ROOKIE": {
+      "excluded": {
+        "Boone-Rookie": "synthetic_rank_encoding: snapshot field of a rank-signal source",
+        "Fitzmaurice-Rookie": "synthetic_rank_encoding: snapshot field of a rank-signal source"
+      },
+      "fitSkipped": {
+        "DraftSharks-Rookie": "only 0 rookies with values"
+      },
+      "holdoutFamilies": [],
+      "holdouts": [],
+      "measuredDependence": {},
+      "nonPromotableReasons": [
+        "declared_trainer_skipped:DraftSharks-Rookie:only 0 rookies with values"
+      ],
+      "promotable": false,
+      "trainers": [
+        "KTC-Rookie",
+        "IDPTC-Rookie",
+        "DraftSharks-Rookie"
+      ],
+      "trainingFamilies": [
+        "draftSharks",
+        "idpTradeCalc",
+        "ktcCrowd"
+      ]
+    }
+  },
+  "snapshot": {
+    "bytes": 937393,
+    "path": "exports/latest/dynasty_data_2026-12-19.json",
+    "resolved": true,
+    "scrapeTimestamp": "2026-12-19T05:47:18.414349+00:00",
+    "sha256": "e7ead3e6f644bad2290632a4eb64e8f3d308af0e12bae5143019995c8abf0771"
+  },
+  "substrateVersion": 2,
+  "trainingContent": {
+    "GLOBAL": {
+      "DraftSharks-Combined": "3f926276249de5f71c0a5298adc5a307bcfe78b3cacfafed6fa02b910fc7c690",
+      "IDPTradeCalc": "2e7f05b36b1b6b52157b97085db676ee6520c091782287b13cbbdcda9295916a"
+    },
+    "IDP": {
+      "DraftSharks-IDP": "0c563fc760d2a24a1cd22ea4fbd9518c3fea5a7a3e67c092813e2258f9748b6e",
+      "IDPTradeCalc-IDP": "b21b147edf78cd967f4874fdf589a8f52d60cb1f48963dbfdd65782ae8b1802d"
+    },
+    "OFFENSE": {
+      "DraftSharks": "3b5b1359ccbbe946c74edc8415a334eab0ae3e1e33e5762cc25525b12cddbc09",
+      "DynastyDaddy": "b607ad480e31a603cd9ea18d2f93128be578dac2ea1732fa58c79973ee14f4af",
+      "DynastyNerds": "6efc29d17b3aff7b85be5281361ecd79faeef864a9aacabad14f964a1eaf8688",
+      "Fitzmaurice": "96e7a381cec32e2b452a741bc497868afc347d496a8727c9371f1545df89e1a2",
+      "KTC": "d0f4d2ffd8a0203c43b4b09138e5fe0a41c340f2af778f750685691bbbd13fd3",
+      "YahooBoone": "2d6460900175d23e6ddcc68ddee5da847077f780cca0418caec7a8a82319c1e1"
+    },
+    "ROOKIE": {
+      "IDPTC-Rookie": "063d154b63e6f8042dbde1d6c66cc34cdb11c4d6bb0bdc1450414adf686c2553",
+      "KTC-Rookie": "b49e7d87eedb77b313d311c9564bde2d37cc632e72dcf47395c650fa3e7ac8ed"
+    }
+  },
+  "trainingCutoff": "2026-12-19T05:49:30+00:00"
+}
