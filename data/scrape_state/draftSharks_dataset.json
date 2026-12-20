@@ -18,14 +18,6 @@
   "players": {
    "changeHistory": [
     {
-     "at": "2026-09-18T21:21:18Z",
-     "broad": true,
-     "rowsAdded": 0,
-     "rowsChanged": 26,
-     "rowsRemoved": 0,
-     "rowsTotal": 446
-    },
-    {
      "at": "2026-09-19T00:44:07Z",
      "broad": false,
      "rowsAdded": 0,
@@ -1936,13 +1928,21 @@
      "rowsChanged": 12,
      "rowsRemoved": 0,
      "rowsTotal": 396
+    },
+    {
+     "at": "2026-12-20T23:56:51Z",
+     "broad": false,
+     "rowsAdded": 0,
+     "rowsChanged": 2,
+     "rowsRemoved": 0,
+     "rowsTotal": 396
     }
    ],
-   "contentSince": "2026-12-20T18:56:47Z",
-   "fingerprint": "dd797469b8338068e5caec06",
+   "contentSince": "2026-12-20T23:56:51Z",
+   "fingerprint": "d1417ae34d4431c4eea9b381",
    "firstObservationIsBaseline": true,
    "firstObservedAt": "2026-04-19T19:47:46Z",
-   "lastAnyMeaningfulChangeAt": "2026-12-20T18:56:47Z",
+   "lastAnyMeaningfulChangeAt": "2026-12-20T23:56:51Z",
    "lastBroadDatasetChangeAt": "2026-12-20T18:56:47Z",
    "rowChangedAt": {
     "a.j. brown": "2026-12-19T05:49:30Z",
@@ -1984,7 +1984,7 @@
     "bryce young": "2026-12-19T05:49:30Z",
     "bucky irving": "2026-12-19T05:49:30Z",
     "c.j. stroud": "2026-12-19T05:49:30Z",
-    "cade klubnik": "2026-12-19T05:49:30Z",
+    "cade klubnik": "2026-12-20T23:56:51Z",
     "cade otton": "2026-12-19T05:49:30Z",
     "cade stover": "2026-12-19T05:49:30Z",
     "caleb douglas": "2026-12-19T05:49:30Z",
@@ -2193,7 +2193,7 @@
     "kimani vidal": "2026-12-19T05:49:30Z",
     "kirk cousins": "2026-12-19T05:49:30Z",
     "konata mumpfield": "2026-12-19T05:49:30Z",
-    "kyle mccord": "2026-12-19T05:49:30Z",
+    "kyle mccord": "2026-12-20T23:56:51Z",
     "kyle monangai": "2026-12-19T05:49:30Z",
     "kyle pitts": "2026-12-19T05:49:30Z",
     "kyle williams": "2026-12-19T05:49:30Z",
@@ -2353,7 +2353,6 @@
     398,
     398,
     398,
-    398,
     395,
     395,
     395,
@@ -2364,6 +2363,7 @@
     395,
     395,
     395,
+    396,
     396,
     396,
     396,
@@ -2415,7 +2415,7 @@
     "bryce young": "ca9fb7a3bc",
     "bucky irving": "aee3a6e9cd",
     "c.j. stroud": "6fc8a6a1fa",
-    "cade klubnik": "9a026d971e",
+    "cade klubnik": "d03fed9e1f",
     "cade otton": "98f625cf3b",
     "cade stover": "2eead4e947",
     "caleb douglas": "d5e70212d8",
@@ -2624,7 +2624,7 @@
     "kimani vidal": "ea3e43cf23",
     "kirk cousins": "e656df563f",
     "konata mumpfield": "dab53f13ad",
-    "kyle mccord": "1063828e69",
+    "kyle mccord": "9a026d971e",
     "kyle monangai": "a6d9eba4e8",
     "kyle pitts": "b7d1cfcde6",
     "kyle williams": "d668fda657",
