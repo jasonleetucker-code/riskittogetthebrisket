@@ -14,14 +14,14 @@
       "selectedLabel": "Crowdsourced Values",
       "selectedControlValue": "1",
       "pageUrl": "https://keeptradecut.com/dynasty-rankings?sf=true&tep=0&filters=QB|WR|RB|TE|RDP",
-      "capturedAt": "2026-12-20T18:52:19.399855+00:00",
+      "capturedAt": "2026-12-20T23:52:29.093882+00:00",
       "gameType": "DYNASTY",
       "superflex": true,
       "tePremium": "TE++",
       "tePremiumLevel": 2,
       "rowCount": 500,
       "pricedCount": 500,
-      "contentHash": "40537d0193a3197cbf38999c7d10d78cfbaa50b319f12adb5839a76cf617668b",
+      "contentHash": "db9d8ea0d5b134744d13ae16e87763b2d16b403ffdc793e72f07da5a169af9a6",
       "signalType": "native_value"
     },
     "trades": {
@@ -30,14 +30,14 @@
       "selectedLabel": "Tradesourced Values",
       "selectedControlValue": "3",
       "pageUrl": "https://keeptradecut.com/dynasty-rankings?sf=true&tep=0&filters=QB|WR|RB|TE|RDP",
-      "capturedAt": "2026-12-20T18:52:19.399855+00:00",
+      "capturedAt": "2026-12-20T23:52:29.093882+00:00",
       "gameType": "DYNASTY",
       "superflex": true,
       "tePremium": "TE++",
       "tePremiumLevel": 2,
       "rowCount": 500,
       "pricedCount": 500,
-      "contentHash": "e5095d387228385d9e18166c90d8426653bd80bf5d6eb8288c650499b1f94059",
+      "contentHash": "bbb2c796ac156784162394dd950980988f52125ca7c2c0cb7916f08c500cd24b",
       "signalType": "native_value"
     },
     "crowd_trades": {
@@ -46,14 +46,14 @@
       "selectedLabel": "Crowd + Trade Values",
       "selectedControlValue": "2",
       "pageUrl": "https://keeptradecut.com/dynasty-rankings?sf=true&tep=0&filters=QB|WR|RB|TE|RDP",
-      "capturedAt": "2026-12-20T18:52:19.399855+00:00",
+      "capturedAt": "2026-12-20T23:52:29.093882+00:00",
       "gameType": "DYNASTY",
       "superflex": true,
       "tePremium": "TE++",
       "tePremiumLevel": 2,
       "rowCount": 500,
       "pricedCount": 500,
-      "contentHash": "62360a0f68cb68e76669a220ddf1291f5de191c93c16768f5f43da42dbef4ed8",
+      "contentHash": "fcca6627d6f670bb58b632cbad18b4d9bb44b0e759ac1912e91713246e27cf9b",
       "signalType": "native_value"
     }
   },
@@ -61,55 +61,55 @@
     {
       "name": "Saquon Barkley",
       "playerId": 1,
-      "crowdValue": 3736.0,
+      "crowdValue": 3729.0,
       "tradesValue": 3809.0,
-      "delta": 73.0,
-      "percentDelta": 1.9539614561027836,
+      "delta": 80.0,
+      "percentDelta": 2.145347278090641,
       "direction": "trade_premium"
     },
     {
       "name": "Greg Dortch",
       "playerId": 10,
-      "crowdValue": 827.0,
+      "crowdValue": 824.0,
       "tradesValue": 1258.0,
-      "delta": 431.0,
-      "percentDelta": 52.11608222490931,
+      "delta": 434.0,
+      "percentDelta": 52.66990291262136,
       "direction": "trade_premium"
     },
     {
       "name": "Ja'Marr Chase",
       "playerId": 1004,
-      "crowdValue": 8986.0,
+      "crowdValue": 8983.0,
       "tradesValue": 8465.0,
-      "delta": -521.0,
-      "percentDelta": -5.797907856665925,
+      "delta": -518.0,
+      "percentDelta": -5.766447734609819,
       "direction": "crowd_premium"
     },
     {
       "name": "DeVonta Smith",
       "playerId": 1005,
-      "crowdValue": 4983.0,
+      "crowdValue": 4977.0,
       "tradesValue": 4768.0,
-      "delta": -215.0,
-      "percentDelta": -4.314669877583785,
+      "delta": -209.0,
+      "percentDelta": -4.199316857544706,
       "direction": "crowd_premium"
     },
     {
       "name": "Jaylen Waddle",
       "playerId": 1007,
-      "crowdValue": 3192.0,
+      "crowdValue": 3195.0,
       "tradesValue": 3211.0,
-      "delta": 19.0,
-      "percentDelta": 0.5952380952380952,
+      "delta": 16.0,
+      "percentDelta": 0.5007824726134585,
       "direction": "trade_premium"
     },
     {
       "name": "Amon-Ra St. Brown",
       "playerId": 1010,
-      "crowdValue": 7639.0,
+      "crowdValue": 7642.0,
       "tradesValue": 7397.0,
-      "delta": -242.0,
-      "percentDelta": -3.1679539206702447,
+      "delta": -245.0,
+      "percentDelta": -3.2059670243391785,
       "direction": "crowd_premium"
     },
     {
@@ -133,19 +133,19 @@
     {
       "name": "Chuba Hubbard",
       "playerId": 1014,
-      "crowdValue": 5328.0,
+      "crowdValue": 5334.0,
       "tradesValue": 5262.0,
-      "delta": -66.0,
-      "percentDelta": -1.2387387387387387,
+      "delta": -72.0,
+      "percentDelta": -1.3498312710911136,
       "direction": "crowd_premium"
     },
     {
       "name": "Justin Fields",
       "playerId": 1015,
-      "crowdValue": 1423.0,
+      "crowdValue": 1426.0,
       "tradesValue": 1938.0,
-      "delta": 515.0,
-      "percentDelta": 36.191145467322556,
+      "delta": 512.0,
+      "percentDelta": 35.90462833099579,
       "direction": "trade_premium"
     },
     {
@@ -160,10 +160,10 @@
     {
       "name": "Trey Lance",
       "playerId": 1017,
-      "crowdValue": 625.0,
+      "crowdValue": 628.0,
       "tradesValue": 1259.0,
-      "delta": 634.0,
-      "percentDelta": 101.44,
+      "delta": 631.0,
+      "percentDelta": 100.47770700636943,
       "direction": "trade_premium"
     },
     {
@@ -187,19 +187,19 @@
     {
       "name": "Travis Etienne",
       "playerId": 1030,
-      "crowdValue": 3216.0,
+      "crowdValue": 3212.0,
       "tradesValue": 3338.0,
-      "delta": 122.0,
-      "percentDelta": 3.7935323383084576,
+      "delta": 126.0,
+      "percentDelta": 3.922789539227895,
       "direction": "trade_premium"
     },
     {
       "name": "Kenneth Gainwell",
       "playerId": 1032,
-      "crowdValue": 2343.0,
+      "crowdValue": 2345.0,
       "tradesValue": 2268.0,
-      "delta": -75.0,
-      "percentDelta": -3.201024327784891,
+      "delta": -77.0,
+      "percentDelta": -3.2835820895522385,
       "direction": "crowd_premium"
     },
     {
@@ -223,10 +223,10 @@
     {
       "name": "Rhamondre Stevenson",
       "playerId": 1036,
-      "crowdValue": 3378.0,
+      "crowdValue": 3375.0,
       "tradesValue": 3398.0,
-      "delta": 20.0,
-      "percentDelta": 0.5920663114268798,
+      "delta": 23.0,
+      "percentDelta": 0.6814814814814816,
       "direction": "trade_premium"
     },
     {
@@ -241,28 +241,28 @@
     {
       "name": "Kyle Pitts",
       "playerId": 1051,
-      "crowdValue": 3923.0,
+      "crowdValue": 3920.0,
       "tradesValue": 3902.0,
-      "delta": -21.0,
-      "percentDelta": -0.5353046138159572,
+      "delta": -18.0,
+      "percentDelta": -0.4591836734693878,
       "direction": "crowd_premium"
     },
     {
       "name": "Brevin Jordan",
       "playerId": 1052,
-      "crowdValue": 1014.0,
-      "tradesValue": 1622.0,
+      "crowdValue": 1015.0,
+      "tradesValue": 1623.0,
       "delta": 608.0,
-      "percentDelta": 59.96055226824457,
+      "percentDelta": 59.90147783251232,
       "direction": "trade_premium"
     },
     {
       "name": "Pat Freiermuth",
       "playerId": 1053,
-      "crowdValue": 3153.0,
+      "crowdValue": 3146.0,
       "tradesValue": 3246.0,
-      "delta": 93.0,
-      "percentDelta": 2.949571836346337,
+      "delta": 100.0,
+      "percentDelta": 3.178639542275906,
       "direction": "trade_premium"
     },
     {
@@ -277,10 +277,10 @@
     {
       "name": "Noah Gray",
       "playerId": 1059,
-      "crowdValue": 2278.0,
+      "crowdValue": 2274.0,
       "tradesValue": 2300.0,
-      "delta": 22.0,
-      "percentDelta": 0.9657594381035997,
+      "delta": 26.0,
+      "percentDelta": 1.1433597185576077,
       "direction": "trade_premium"
     },
     {
@@ -304,10 +304,10 @@
     {
       "name": "Rashod Bateman",
       "playerId": 1070,
-      "crowdValue": 1933.0,
+      "crowdValue": 1939.0,
       "tradesValue": 1880.0,
-      "delta": -53.0,
-      "percentDelta": -2.7418520434557685,
+      "delta": -59.0,
+      "percentDelta": -3.042805569881382,
       "direction": "crowd_premium"
     },
     {
@@ -322,10 +322,10 @@
     {
       "name": "Trevor Lawrence",
       "playerId": 1094,
-      "crowdValue": 6853.0,
+      "crowdValue": 6855.0,
       "tradesValue": 6556.0,
-      "delta": -297.0,
-      "percentDelta": -4.333868378812198,
+      "delta": -299.0,
+      "percentDelta": -4.361779722830051,
       "direction": "crowd_premium"
     },
     {
@@ -340,10 +340,10 @@
     {
       "name": "Cody White",
       "playerId": 1157,
-      "crowdValue": 710.0,
+      "crowdValue": 707.0,
       "tradesValue": 676.0,
-      "delta": -34.0,
-      "percentDelta": -4.788732394366197,
+      "delta": -31.0,
+      "percentDelta": -4.384724186704385,
       "direction": "crowd_premium"
     },
     {
@@ -358,10 +358,10 @@
     {
       "name": "Rachaad White",
       "playerId": 1180,
-      "crowdValue": 2182.0,
+      "crowdValue": 2179.0,
       "tradesValue": 2249.0,
-      "delta": 67.0,
-      "percentDelta": 3.07057745187901,
+      "delta": 70.0,
+      "percentDelta": 3.2124827902707667,
       "direction": "trade_premium"
     },
     {
@@ -403,10 +403,10 @@
     {
       "name": "Jaylen Warren",
       "playerId": 1201,
-      "crowdValue": 3850.0,
+      "crowdValue": 3852.0,
       "tradesValue": 3778.0,
-      "delta": -72.0,
-      "percentDelta": -1.87012987012987,
+      "delta": -74.0,
+      "percentDelta": -1.9210799584631362,
       "direction": "crowd_premium"
     },
     {
@@ -421,10 +421,10 @@
     {
       "name": "Dameon Pierce",
       "playerId": 1207,
-      "crowdValue": 922.0,
+      "crowdValue": 925.0,
       "tradesValue": 1620.0,
-      "delta": 698.0,
-      "percentDelta": 75.70498915401302,
+      "delta": 695.0,
+      "percentDelta": 75.13513513513513,
       "direction": "trade_premium"
     },
     {
@@ -439,55 +439,55 @@
     {
       "name": "Malik Willis",
       "playerId": 1210,
-      "crowdValue": 2964.0,
+      "crowdValue": 2968.0,
       "tradesValue": 2902.0,
-      "delta": -62.0,
-      "percentDelta": -2.0917678812415654,
+      "delta": -66.0,
+      "percentDelta": -2.223719676549865,
       "direction": "crowd_premium"
     },
     {
       "name": "Brock Purdy",
       "playerId": 1214,
-      "crowdValue": 7673.0,
+      "crowdValue": 7679.0,
       "tradesValue": 7020.0,
-      "delta": -653.0,
-      "percentDelta": -8.510361006125375,
+      "delta": -659.0,
+      "percentDelta": -8.581846594608674,
       "direction": "crowd_premium"
     },
     {
       "name": "Tanner McKee",
       "playerId": 1218,
-      "crowdValue": 1163.0,
+      "crowdValue": 1166.0,
       "tradesValue": 2017.0,
-      "delta": 854.0,
-      "percentDelta": 73.43078245915736,
+      "delta": 851.0,
+      "percentDelta": 72.98456260720411,
       "direction": "trade_premium"
     },
     {
       "name": "Breece Hall",
       "playerId": 1224,
-      "crowdValue": 4815.0,
+      "crowdValue": 4809.0,
       "tradesValue": 4646.0,
-      "delta": -169.0,
-      "percentDelta": -3.509865005192108,
+      "delta": -163.0,
+      "percentDelta": -3.389478061967145,
       "direction": "crowd_premium"
     },
     {
       "name": "Kyren Williams",
       "playerId": 1226,
-      "crowdValue": 4197.0,
+      "crowdValue": 4198.0,
       "tradesValue": 4128.0,
-      "delta": -69.0,
-      "percentDelta": -1.6440314510364546,
+      "delta": -70.0,
+      "percentDelta": -1.6674606955693185,
       "direction": "crowd_premium"
     },
     {
       "name": "Kenneth Walker III",
       "playerId": 1227,
-      "crowdValue": 6828.0,
+      "crowdValue": 6835.0,
       "tradesValue": 6739.0,
-      "delta": -89.0,
-      "percentDelta": -1.3034563561804335,
+      "delta": -96.0,
+      "percentDelta": -1.4045354791514264,
       "direction": "crowd_premium"
     },
     {
@@ -502,28 +502,28 @@
     {
       "name": "James Cook",
       "playerId": 1231,
-      "crowdValue": 6205.0,
+      "crowdValue": 6207.0,
       "tradesValue": 6202.0,
-      "delta": -3.0,
-      "percentDelta": -0.048348106365834004,
+      "delta": -5.0,
+      "percentDelta": -0.08055421298533913,
       "direction": "crowd_premium"
     },
     {
       "name": "Brian Robinson",
       "playerId": 1232,
-      "crowdValue": 2224.0,
+      "crowdValue": 2226.0,
       "tradesValue": 2193.0,
-      "delta": -31.0,
-      "percentDelta": -1.393884892086331,
+      "delta": -33.0,
+      "percentDelta": -1.482479784366577,
       "direction": "crowd_premium"
     },
     {
       "name": "Romeo Doubs",
       "playerId": 1238,
-      "crowdValue": 2666.0,
+      "crowdValue": 2660.0,
       "tradesValue": 2320.0,
-      "delta": -346.0,
-      "percentDelta": -12.978244561140285,
+      "delta": -340.0,
+      "percentDelta": -12.781954887218044,
       "direction": "crowd_premium"
     },
     {
@@ -547,10 +547,10 @@
     {
       "name": "Tyquan Thornton",
       "playerId": 1246,
-      "crowdValue": 1844.0,
+      "crowdValue": 1841.0,
       "tradesValue": 1813.0,
-      "delta": -31.0,
-      "percentDelta": -1.6811279826464207,
+      "delta": -28.0,
+      "percentDelta": -1.520912547528517,
       "direction": "crowd_premium"
     },
     {
@@ -565,19 +565,19 @@
     {
       "name": "Christian Watson",
       "playerId": 1248,
-      "crowdValue": 5907.0,
+      "crowdValue": 5899.0,
       "tradesValue": 5531.0,
-      "delta": -376.0,
-      "percentDelta": -6.365329270357203,
+      "delta": -368.0,
+      "percentDelta": -6.238345482285133,
       "direction": "crowd_premium"
     },
     {
       "name": "Trey McBride",
       "playerId": 1253,
-      "crowdValue": 8554.0,
+      "crowdValue": 8558.0,
       "tradesValue": 8395.0,
-      "delta": -159.0,
-      "percentDelta": -1.8587795183539864,
+      "delta": -163.0,
+      "percentDelta": -1.9046506193035755,
       "direction": "crowd_premium"
     },
     {
@@ -592,19 +592,19 @@
     {
       "name": "Greg Dulcich",
       "playerId": 1256,
-      "crowdValue": 2546.0,
-      "tradesValue": 2678.0,
-      "delta": 132.0,
-      "percentDelta": 5.184603299293008,
+      "crowdValue": 2539.0,
+      "tradesValue": 2679.0,
+      "delta": 140.0,
+      "percentDelta": 5.513981882630957,
       "direction": "trade_premium"
     },
     {
       "name": "Isaiah Likely",
       "playerId": 1257,
-      "crowdValue": 6109.0,
+      "crowdValue": 6116.0,
       "tradesValue": 6096.0,
-      "delta": -13.0,
-      "percentDelta": -0.21280078572597808,
+      "delta": -20.0,
+      "percentDelta": -0.3270111183780248,
       "direction": "crowd_premium"
     },
     {
@@ -619,10 +619,10 @@
     {
       "name": "Cade Otton",
       "playerId": 1261,
-      "crowdValue": 2791.0,
+      "crowdValue": 2787.0,
       "tradesValue": 2855.0,
-      "delta": 64.0,
-      "percentDelta": 2.293084915800788,
+      "delta": 68.0,
+      "percentDelta": 2.4398995335486187,
       "direction": "trade_premium"
     },
     {
@@ -637,19 +637,19 @@
     {
       "name": "Isiah Pacheco",
       "playerId": 1266,
-      "crowdValue": 1406.0,
+      "crowdValue": 1409.0,
       "tradesValue": 2054.0,
-      "delta": 648.0,
-      "percentDelta": 46.088193456614505,
+      "delta": 645.0,
+      "percentDelta": 45.77714691270405,
       "direction": "trade_premium"
     },
     {
       "name": "Drake London",
       "playerId": 1268,
-      "crowdValue": 6248.0,
+      "crowdValue": 6241.0,
       "tradesValue": 6201.0,
-      "delta": -47.0,
-      "percentDelta": -0.7522407170294494,
+      "delta": -40.0,
+      "percentDelta": -0.6409229290177856,
       "direction": "crowd_premium"
     },
     {
@@ -664,37 +664,37 @@
     {
       "name": "Garrett Wilson",
       "playerId": 1270,
-      "crowdValue": 5511.0,
+      "crowdValue": 5508.0,
       "tradesValue": 5085.0,
-      "delta": -426.0,
-      "percentDelta": -7.729994556341861,
+      "delta": -423.0,
+      "percentDelta": -7.6797385620915035,
       "direction": "crowd_premium"
     },
     {
       "name": "Chris Olave",
       "playerId": 1271,
-      "crowdValue": 5856.0,
+      "crowdValue": 5865.0,
       "tradesValue": 5538.0,
-      "delta": -318.0,
-      "percentDelta": -5.4303278688524586,
+      "delta": -327.0,
+      "percentDelta": -5.57544757033248,
       "direction": "crowd_premium"
     },
     {
       "name": "Jahan Dotson",
       "playerId": 1272,
-      "crowdValue": 1575.0,
+      "crowdValue": 1572.0,
       "tradesValue": 1732.0,
-      "delta": 157.0,
-      "percentDelta": 9.968253968253968,
+      "delta": 160.0,
+      "percentDelta": 10.178117048346055,
       "direction": "trade_premium"
     },
     {
       "name": "Jameson Williams",
       "playerId": 1273,
-      "crowdValue": 4832.0,
+      "crowdValue": 4838.0,
       "tradesValue": 4363.0,
-      "delta": -469.0,
-      "percentDelta": -9.706125827814569,
+      "delta": -475.0,
+      "percentDelta": -9.818106655642827,
       "direction": "crowd_premium"
     },
     {
@@ -718,28 +718,28 @@
     {
       "name": "John Metchie",
       "playerId": 1276,
-      "crowdValue": 1282.0,
+      "crowdValue": 1280.0,
       "tradesValue": 1575.0,
-      "delta": 293.0,
-      "percentDelta": 22.85491419656786,
+      "delta": 295.0,
+      "percentDelta": 23.046875,
       "direction": "trade_premium"
     },
     {
       "name": "Khalil Shakir",
       "playerId": 1278,
-      "crowdValue": 2983.0,
+      "crowdValue": 2986.0,
       "tradesValue": 2680.0,
-      "delta": -303.0,
-      "percentDelta": -10.157559503855179,
+      "delta": -306.0,
+      "percentDelta": -10.247823174815807,
       "direction": "crowd_premium"
     },
     {
       "name": "George Pickens",
       "playerId": 1279,
-      "crowdValue": 5651.0,
+      "crowdValue": 5655.0,
       "tradesValue": 5527.0,
-      "delta": -124.0,
-      "percentDelta": -2.194301893470182,
+      "delta": -128.0,
+      "percentDelta": -2.2634836427939877,
       "direction": "crowd_premium"
     },
     {
@@ -754,19 +754,19 @@
     {
       "name": "Alec Pierce",
       "playerId": 1285,
-      "crowdValue": 3130.0,
+      "crowdValue": 3133.0,
       "tradesValue": 2918.0,
-      "delta": -212.0,
-      "percentDelta": -6.773162939297124,
+      "delta": -215.0,
+      "percentDelta": -6.862432173635494,
       "direction": "crowd_premium"
     },
     {
       "name": "Jakobi Meyers",
       "playerId": 13,
-      "crowdValue": 2827.0,
+      "crowdValue": 2819.0,
       "tradesValue": 2509.0,
-      "delta": -318.0,
-      "percentDelta": -11.248673505482843,
+      "delta": -310.0,
+      "percentDelta": -10.996807378503014,
       "direction": "crowd_premium"
     },
     {
@@ -781,19 +781,10 @@
     {
       "name": "Daniel Bellinger",
       "playerId": 1322,
-      "crowdValue": 1577.0,
+      "crowdValue": 1573.0,
       "tradesValue": 2121.0,
-      "delta": 544.0,
-      "percentDelta": 34.495878249841475,
-      "direction": "trade_premium"
-    },
-    {
-      "name": "Julius Chestnut",
-      "playerId": 1325,
-      "crowdValue": 440.0,
-      "tradesValue": 565.0,
-      "delta": 125.0,
-      "percentDelta": 28.40909090909091,
+      "delta": 548.0,
+      "percentDelta": 34.83788938334393,
       "direction": "trade_premium"
     },
     {
@@ -817,19 +808,19 @@
     {
       "name": "Jake Tonges",
       "playerId": 1356,
-      "crowdValue": 1887.0,
+      "crowdValue": 1883.0,
       "tradesValue": 2578.0,
-      "delta": 691.0,
-      "percentDelta": 36.61897191308956,
+      "delta": 695.0,
+      "percentDelta": 36.909187466808284,
       "direction": "trade_premium"
     },
     {
       "name": "Rashid Shaheed",
       "playerId": 1360,
-      "crowdValue": 2068.0,
+      "crowdValue": 2065.0,
       "tradesValue": 2134.0,
-      "delta": 66.0,
-      "percentDelta": 3.1914893617021276,
+      "delta": 69.0,
+      "percentDelta": 3.3414043583535107,
       "direction": "trade_premium"
     },
     {
@@ -853,19 +844,19 @@
     {
       "name": "Zach Charbonnet",
       "playerId": 1384,
-      "crowdValue": 4414.0,
+      "crowdValue": 4411.0,
       "tradesValue": 4108.0,
-      "delta": -306.0,
-      "percentDelta": -6.932487539646578,
+      "delta": -303.0,
+      "percentDelta": -6.8691906597143495,
       "direction": "crowd_premium"
     },
     {
       "name": "Kendre Miller",
       "playerId": 1386,
-      "crowdValue": 1614.0,
+      "crowdValue": 1620.0,
       "tradesValue": 1953.0,
-      "delta": 339.0,
-      "percentDelta": 21.00371747211896,
+      "delta": 333.0,
+      "percentDelta": 20.555555555555554,
       "direction": "trade_premium"
     },
     {
@@ -880,55 +871,55 @@
     {
       "name": "Roschon Johnson",
       "playerId": 1390,
-      "crowdValue": 1519.0,
+      "crowdValue": 1514.0,
       "tradesValue": 1637.0,
-      "delta": 118.0,
-      "percentDelta": 7.7682685977616845,
+      "delta": 123.0,
+      "percentDelta": 8.124174372523116,
       "direction": "trade_premium"
     },
     {
       "name": "Keaton Mitchell",
       "playerId": 1393,
-      "crowdValue": 2186.0,
+      "crowdValue": 2189.0,
       "tradesValue": 2020.0,
-      "delta": -166.0,
-      "percentDelta": -7.593778591033852,
+      "delta": -169.0,
+      "percentDelta": -7.720420283234354,
       "direction": "crowd_premium"
     },
     {
       "name": "Chase Brown",
       "playerId": 1396,
-      "crowdValue": 4109.0,
+      "crowdValue": 4112.0,
       "tradesValue": 4100.0,
-      "delta": -9.0,
-      "percentDelta": -0.21903139449987835,
+      "delta": -12.0,
+      "percentDelta": -0.2918287937743191,
       "direction": "crowd_premium"
     },
     {
       "name": "De'Von Achane",
       "playerId": 1398,
-      "crowdValue": 5673.0,
+      "crowdValue": 5664.0,
       "tradesValue": 5271.0,
-      "delta": -402.0,
-      "percentDelta": -7.086197778952935,
+      "delta": -393.0,
+      "percentDelta": -6.938559322033898,
       "direction": "crowd_premium"
     },
     {
       "name": "Jalin Hyatt",
       "playerId": 1399,
-      "crowdValue": 1034.0,
+      "crowdValue": 1037.0,
       "tradesValue": 1299.0,
-      "delta": 265.0,
-      "percentDelta": 25.62862669245648,
+      "delta": 262.0,
+      "percentDelta": 25.265188042430086,
       "direction": "trade_premium"
     },
     {
       "name": "Sean Tucker",
       "playerId": 1400,
-      "crowdValue": 2841.0,
+      "crowdValue": 2852.0,
       "tradesValue": 2491.0,
-      "delta": -350.0,
-      "percentDelta": -12.319605772615276,
+      "delta": -361.0,
+      "percentDelta": -12.657784011220198,
       "direction": "crowd_premium"
     },
     {
@@ -952,10 +943,10 @@
     {
       "name": "C.J. Stroud",
       "playerId": 1403,
-      "crowdValue": 6097.0,
+      "crowdValue": 6091.0,
       "tradesValue": 6030.0,
-      "delta": -67.0,
-      "percentDelta": -1.098901098901099,
+      "delta": -61.0,
+      "percentDelta": -1.001477589886718,
       "direction": "crowd_premium"
     },
     {
@@ -988,10 +979,10 @@
     {
       "name": "Bijan Robinson",
       "playerId": 1414,
-      "crowdValue": 9039.0,
+      "crowdValue": 9037.0,
       "tradesValue": 8515.0,
-      "delta": -524.0,
-      "percentDelta": -5.797101449275362,
+      "delta": -522.0,
+      "percentDelta": -5.776253181365497,
       "direction": "crowd_premium"
     },
     {
@@ -1006,19 +997,19 @@
     {
       "name": "Tyjae Spears",
       "playerId": 1417,
-      "crowdValue": 2158.0,
+      "crowdValue": 2155.0,
       "tradesValue": 1967.0,
-      "delta": -191.0,
-      "percentDelta": -8.850787766450416,
+      "delta": -188.0,
+      "percentDelta": -8.723897911832946,
       "direction": "crowd_premium"
     },
     {
       "name": "Tucker Kraft",
       "playerId": 1418,
-      "crowdValue": 4858.0,
+      "crowdValue": 4862.0,
       "tradesValue": 4854.0,
-      "delta": -4.0,
-      "percentDelta": -0.08233841086867023,
+      "delta": -8.0,
+      "percentDelta": -0.16454134101192924,
       "direction": "crowd_premium"
     },
     {
@@ -1033,19 +1024,19 @@
     {
       "name": "Jordan Addison",
       "playerId": 1420,
-      "crowdValue": 3418.0,
+      "crowdValue": 3421.0,
       "tradesValue": 3113.0,
-      "delta": -305.0,
-      "percentDelta": -8.923346986541837,
+      "delta": -308.0,
+      "percentDelta": -9.003215434083602,
       "direction": "crowd_premium"
     },
     {
       "name": "Michael Wilson",
       "playerId": 1421,
-      "crowdValue": 3944.0,
+      "crowdValue": 3953.0,
       "tradesValue": 3381.0,
-      "delta": -563.0,
-      "percentDelta": -14.274847870182555,
+      "delta": -572.0,
+      "percentDelta": -14.470022767518339,
       "direction": "crowd_premium"
     },
     {
@@ -1069,37 +1060,37 @@
     {
       "name": "Puka Nacua",
       "playerId": 1426,
-      "crowdValue": 7067.0,
+      "crowdValue": 7070.0,
       "tradesValue": 6743.0,
-      "delta": -324.0,
-      "percentDelta": -4.584689401443328,
+      "delta": -327.0,
+      "percentDelta": -4.625176803394625,
       "direction": "crowd_premium"
     },
     {
       "name": "Michael Mayer",
       "playerId": 1427,
-      "crowdValue": 3646.0,
+      "crowdValue": 3643.0,
       "tradesValue": 3277.0,
-      "delta": -369.0,
-      "percentDelta": -10.120680197476686,
+      "delta": -366.0,
+      "percentDelta": -10.046664836673072,
       "direction": "crowd_premium"
     },
     {
       "name": "Dalton Kincaid",
       "playerId": 1428,
-      "crowdValue": 4023.0,
-      "tradesValue": 4175.0,
-      "delta": 152.0,
-      "percentDelta": 3.7782749192145166,
+      "crowdValue": 4021.0,
+      "tradesValue": 4176.0,
+      "delta": 155.0,
+      "percentDelta": 3.85476249689132,
       "direction": "trade_premium"
     },
     {
       "name": "Sam LaPorta",
       "playerId": 1429,
-      "crowdValue": 5632.0,
-      "tradesValue": 5414.0,
-      "delta": -218.0,
-      "percentDelta": -3.8707386363636362,
+      "crowdValue": 5642.0,
+      "tradesValue": 5413.0,
+      "delta": -229.0,
+      "percentDelta": -4.058844381425026,
       "direction": "crowd_premium"
     },
     {
@@ -1114,73 +1105,73 @@
     {
       "name": "Darnell Washington",
       "playerId": 1431,
-      "crowdValue": 2945.0,
+      "crowdValue": 2938.0,
       "tradesValue": 2666.0,
-      "delta": -279.0,
-      "percentDelta": -9.473684210526317,
+      "delta": -272.0,
+      "percentDelta": -9.257998638529612,
       "direction": "crowd_premium"
     },
     {
       "name": "Davis Allen",
       "playerId": 1434,
-      "crowdValue": 1852.0,
-      "tradesValue": 1501.0,
-      "delta": -351.0,
-      "percentDelta": -18.952483801295898,
+      "crowdValue": 1849.0,
+      "tradesValue": 1502.0,
+      "delta": -347.0,
+      "percentDelta": -18.766901027582477,
       "direction": "crowd_premium"
     },
     {
       "name": "Jaxon Smith-Njigba",
       "playerId": 1437,
-      "crowdValue": 9995.0,
+      "crowdValue": 9997.0,
       "tradesValue": 9022.0,
-      "delta": -973.0,
-      "percentDelta": -9.734867433716857,
+      "delta": -975.0,
+      "percentDelta": -9.752925877763328,
       "direction": "crowd_premium"
     },
     {
       "name": "Tank Dell",
       "playerId": 1438,
-      "crowdValue": 2745.0,
+      "crowdValue": 2739.0,
       "tradesValue": 2409.0,
-      "delta": -336.0,
-      "percentDelta": -12.240437158469945,
+      "delta": -330.0,
+      "percentDelta": -12.048192771084338,
       "direction": "crowd_premium"
     },
     {
       "name": "Josh Downs",
       "playerId": 1440,
-      "crowdValue": 4099.0,
-      "tradesValue": 3664.0,
-      "delta": -435.0,
-      "percentDelta": -10.612344474262017,
+      "crowdValue": 4090.0,
+      "tradesValue": 3661.0,
+      "delta": -429.0,
+      "percentDelta": -10.488997555012226,
       "direction": "crowd_premium"
     },
     {
       "name": "Quentin Johnston",
       "playerId": 1441,
-      "crowdValue": 2643.0,
+      "crowdValue": 2646.0,
       "tradesValue": 2278.0,
-      "delta": -365.0,
-      "percentDelta": -13.81006432084752,
+      "delta": -368.0,
+      "percentDelta": -13.907785336356765,
       "direction": "crowd_premium"
     },
     {
       "name": "Marvin Mims",
       "playerId": 1442,
-      "crowdValue": 1746.0,
+      "crowdValue": 1752.0,
       "tradesValue": 1885.0,
-      "delta": 139.0,
-      "percentDelta": 7.961053837342496,
+      "delta": 133.0,
+      "percentDelta": 7.591324200913243,
       "direction": "trade_premium"
     },
     {
       "name": "Zay Flowers",
       "playerId": 1443,
-      "crowdValue": 6068.0,
+      "crowdValue": 6059.0,
       "tradesValue": 5700.0,
-      "delta": -368.0,
-      "percentDelta": -6.064601186552406,
+      "delta": -359.0,
+      "percentDelta": -5.925070143588051,
       "direction": "crowd_premium"
     },
     {
@@ -1195,19 +1186,19 @@
     {
       "name": "Parker Washington",
       "playerId": 1445,
-      "crowdValue": 5995.0,
+      "crowdValue": 5996.0,
       "tradesValue": 5593.0,
-      "delta": -402.0,
-      "percentDelta": -6.70558798999166,
+      "delta": -403.0,
+      "percentDelta": -6.72114743162108,
       "direction": "crowd_premium"
     },
     {
       "name": "Kayshon Boutte",
       "playerId": 1446,
-      "crowdValue": 2324.0,
+      "crowdValue": 2327.0,
       "tradesValue": 2040.0,
-      "delta": -284.0,
-      "percentDelta": -12.220309810671257,
+      "delta": -287.0,
+      "percentDelta": -12.333476579286636,
       "direction": "crowd_premium"
     },
     {
@@ -1222,19 +1213,19 @@
     {
       "name": "Dontayvion Wicks",
       "playerId": 1448,
-      "crowdValue": 2280.0,
+      "crowdValue": 2283.0,
       "tradesValue": 2138.0,
-      "delta": -142.0,
-      "percentDelta": -6.228070175438597,
+      "delta": -145.0,
+      "percentDelta": -6.351292159439334,
       "direction": "crowd_premium"
     },
     {
       "name": "Jonathan Mingo",
       "playerId": 1450,
-      "crowdValue": 976.0,
+      "crowdValue": 979.0,
       "tradesValue": 1099.0,
-      "delta": 123.0,
-      "percentDelta": 12.602459016393441,
+      "delta": 120.0,
+      "percentDelta": 12.257405515832483,
       "direction": "trade_premium"
     },
     {
@@ -1249,19 +1240,19 @@
     {
       "name": "Xavier Hutchinson",
       "playerId": 1454,
-      "crowdValue": 2557.0,
+      "crowdValue": 2560.0,
       "tradesValue": 1898.0,
-      "delta": -659.0,
-      "percentDelta": -25.772389518967543,
+      "delta": -662.0,
+      "percentDelta": -25.859375,
       "direction": "crowd_premium"
     },
     {
       "name": "Bryce Young",
       "playerId": 1456,
-      "crowdValue": 5321.0,
+      "crowdValue": 5330.0,
       "tradesValue": 5024.0,
-      "delta": -297.0,
-      "percentDelta": -5.58165758316106,
+      "delta": -306.0,
+      "percentDelta": -5.741088180112571,
       "direction": "crowd_premium"
     },
     {
@@ -1276,19 +1267,19 @@
     {
       "name": "Brenton Strange",
       "playerId": 1461,
-      "crowdValue": 3819.0,
-      "tradesValue": 3593.0,
-      "delta": -226.0,
-      "percentDelta": -5.917779523435454,
+      "crowdValue": 3814.0,
+      "tradesValue": 3592.0,
+      "delta": -222.0,
+      "percentDelta": -5.820660723649711,
       "direction": "crowd_premium"
     },
     {
       "name": "Demario Douglas",
       "playerId": 1468,
-      "crowdValue": 2379.0,
+      "crowdValue": 2376.0,
       "tradesValue": 2114.0,
-      "delta": -265.0,
-      "percentDelta": -11.139134089953762,
+      "delta": -262.0,
+      "percentDelta": -11.026936026936026,
       "direction": "crowd_premium"
     },
     {
@@ -1312,55 +1303,55 @@
     {
       "name": "Tyson Bagent",
       "playerId": 1478,
-      "crowdValue": 1492.0,
+      "crowdValue": 1486.0,
       "tradesValue": 1938.0,
-      "delta": 446.0,
-      "percentDelta": 29.892761394101875,
+      "delta": 452.0,
+      "percentDelta": 30.41722745625841,
       "direction": "trade_premium"
     },
     {
       "name": "Emari Demercado",
       "playerId": 1481,
-      "crowdValue": 1054.0,
+      "crowdValue": 1045.0,
       "tradesValue": 1417.0,
-      "delta": 363.0,
-      "percentDelta": 34.440227703984824,
+      "delta": 372.0,
+      "percentDelta": 35.59808612440191,
       "direction": "trade_premium"
     },
     {
       "name": "Jaleel McLaughlin",
       "playerId": 1486,
-      "crowdValue": 1081.0,
+      "crowdValue": 1090.0,
       "tradesValue": 1538.0,
-      "delta": 457.0,
-      "percentDelta": 42.275670675300645,
+      "delta": 448.0,
+      "percentDelta": 41.10091743119266,
       "direction": "trade_premium"
     },
     {
       "name": "Chris Brooks",
       "playerId": 1490,
-      "crowdValue": 1199.0,
+      "crowdValue": 1202.0,
       "tradesValue": 1544.0,
-      "delta": 345.0,
-      "percentDelta": 28.77397831526272,
+      "delta": 342.0,
+      "percentDelta": 28.452579034941767,
       "direction": "trade_premium"
     },
     {
       "name": "Xavier Gipson",
       "playerId": 1504,
-      "crowdValue": 696.0,
+      "crowdValue": 699.0,
       "tradesValue": 951.0,
-      "delta": 255.0,
-      "percentDelta": 36.637931034482754,
+      "delta": 252.0,
+      "percentDelta": 36.05150214592275,
       "direction": "trade_premium"
     },
     {
       "name": "Emanuel Wilson",
       "playerId": 1515,
-      "crowdValue": 1960.0,
+      "crowdValue": 1963.0,
       "tradesValue": 2029.0,
-      "delta": 69.0,
-      "percentDelta": 3.520408163265306,
+      "delta": 66.0,
+      "percentDelta": 3.3622007131940905,
       "direction": "trade_premium"
     },
     {
@@ -1375,28 +1366,28 @@
     {
       "name": "Kendrick Bourne",
       "playerId": 153,
-      "crowdValue": 1080.0,
+      "crowdValue": 1077.0,
       "tradesValue": 1797.0,
-      "delta": 717.0,
-      "percentDelta": 66.38888888888889,
+      "delta": 720.0,
+      "percentDelta": 66.85236768802228,
       "direction": "trade_premium"
     },
     {
       "name": "Caleb Williams",
       "playerId": 1550,
-      "crowdValue": 8480.0,
+      "crowdValue": 8481.0,
       "tradesValue": 7668.0,
-      "delta": -812.0,
-      "percentDelta": -9.575471698113208,
+      "delta": -813.0,
+      "percentDelta": -9.58613371064733,
       "direction": "crowd_premium"
     },
     {
       "name": "Drake Maye",
       "playerId": 1551,
-      "crowdValue": 7226.0,
+      "crowdValue": 7216.0,
       "tradesValue": 6874.0,
-      "delta": -352.0,
-      "percentDelta": -4.871298090229726,
+      "delta": -342.0,
+      "percentDelta": -4.739467849223947,
       "direction": "crowd_premium"
     },
     {
@@ -1411,10 +1402,10 @@
     {
       "name": "Bo Nix",
       "playerId": 1553,
-      "crowdValue": 4597.0,
+      "crowdValue": 4591.0,
       "tradesValue": 4732.0,
-      "delta": 135.0,
-      "percentDelta": 2.936697846421579,
+      "delta": 141.0,
+      "percentDelta": 3.0712263123502503,
       "direction": "trade_premium"
     },
     {
@@ -1429,46 +1420,46 @@
     {
       "name": "J.J. McCarthy",
       "playerId": 1555,
-      "crowdValue": 3570.0,
+      "crowdValue": 3567.0,
       "tradesValue": 3316.0,
-      "delta": -254.0,
-      "percentDelta": -7.11484593837535,
+      "delta": -251.0,
+      "percentDelta": -7.036725539669189,
       "direction": "crowd_premium"
     },
     {
       "name": "Joe Milton",
       "playerId": 1556,
-      "crowdValue": 2865.0,
+      "crowdValue": 2853.0,
       "tradesValue": 2590.0,
-      "delta": -275.0,
-      "percentDelta": -9.598603839441536,
+      "delta": -263.0,
+      "percentDelta": -9.218366631615844,
       "direction": "crowd_premium"
     },
     {
       "name": "Spencer Rattler",
       "playerId": 1557,
-      "crowdValue": 2129.0,
+      "crowdValue": 2132.0,
       "tradesValue": 2083.0,
-      "delta": -46.0,
-      "percentDelta": -2.1606387975575387,
+      "delta": -49.0,
+      "percentDelta": -2.298311444652908,
       "direction": "crowd_premium"
     },
     {
       "name": "Jarrett Stidham",
       "playerId": 156,
-      "crowdValue": 443.0,
+      "crowdValue": 446.0,
       "tradesValue": 520.0,
-      "delta": 77.0,
-      "percentDelta": 17.381489841986454,
+      "delta": 74.0,
+      "percentDelta": 16.591928251121075,
       "direction": "trade_premium"
     },
     {
       "name": "Blake Corum",
       "playerId": 1564,
-      "crowdValue": 5011.0,
+      "crowdValue": 5008.0,
       "tradesValue": 4551.0,
-      "delta": -460.0,
-      "percentDelta": -9.179804430253443,
+      "delta": -457.0,
+      "percentDelta": -9.125399361022364,
       "direction": "crowd_premium"
     },
     {
@@ -1483,37 +1474,37 @@
     {
       "name": "Audric Estime",
       "playerId": 1566,
-      "crowdValue": 2059.0,
+      "crowdValue": 2065.0,
       "tradesValue": 1825.0,
-      "delta": -234.0,
-      "percentDelta": -11.364740165128703,
+      "delta": -240.0,
+      "percentDelta": -11.62227602905569,
       "direction": "crowd_premium"
     },
     {
       "name": "Braelon Allen",
       "playerId": 1567,
-      "crowdValue": 3981.0,
+      "crowdValue": 3978.0,
       "tradesValue": 3312.0,
-      "delta": -669.0,
-      "percentDelta": -16.80482290881688,
+      "delta": -666.0,
+      "percentDelta": -16.7420814479638,
       "direction": "crowd_premium"
     },
     {
       "name": "Jonathon Brooks",
       "playerId": 1568,
-      "crowdValue": 2815.0,
+      "crowdValue": 2819.0,
       "tradesValue": 2389.0,
-      "delta": -426.0,
-      "percentDelta": -15.133214920071048,
+      "delta": -430.0,
+      "percentDelta": -15.253636041149344,
       "direction": "crowd_premium"
     },
     {
       "name": "Bucky Irving",
       "playerId": 1569,
-      "crowdValue": 3500.0,
+      "crowdValue": 3465.0,
       "tradesValue": 5219.0,
-      "delta": 1719.0,
-      "percentDelta": 49.114285714285714,
+      "delta": 1754.0,
+      "percentDelta": 50.62049062049062,
       "direction": "trade_premium"
     },
     {
@@ -1537,28 +1528,28 @@
     {
       "name": "Ray Davis",
       "playerId": 1574,
-      "crowdValue": 1591.0,
+      "crowdValue": 1597.0,
       "tradesValue": 1870.0,
-      "delta": 279.0,
-      "percentDelta": 17.536140791954747,
+      "delta": 273.0,
+      "percentDelta": 17.09455228553538,
       "direction": "trade_premium"
     },
     {
       "name": "MarShawn Lloyd",
       "playerId": 1575,
-      "crowdValue": 1787.0,
+      "crowdValue": 1781.0,
       "tradesValue": 1992.0,
-      "delta": 205.0,
-      "percentDelta": 11.471740346950195,
+      "delta": 211.0,
+      "percentDelta": 11.84727681078046,
       "direction": "trade_premium"
     },
     {
       "name": "Kendall Milton",
       "playerId": 1577,
-      "crowdValue": 507.0,
+      "crowdValue": 510.0,
       "tradesValue": 843.0,
-      "delta": 336.0,
-      "percentDelta": 66.27218934911244,
+      "delta": 333.0,
+      "percentDelta": 65.29411764705883,
       "direction": "trade_premium"
     },
     {
@@ -1573,10 +1564,10 @@
     {
       "name": "Jaylen Wright",
       "playerId": 1581,
-      "crowdValue": 2088.0,
+      "crowdValue": 2092.0,
       "tradesValue": 1906.0,
-      "delta": -182.0,
-      "percentDelta": -8.71647509578544,
+      "delta": -186.0,
+      "percentDelta": -8.891013384321225,
       "direction": "crowd_premium"
     },
     {
@@ -1591,73 +1582,73 @@
     {
       "name": "Marvin Harrison Jr.",
       "playerId": 1585,
-      "crowdValue": 3242.0,
+      "crowdValue": 3230.0,
       "tradesValue": 3230.0,
-      "delta": -12.0,
-      "percentDelta": -0.3701418877236274,
-      "direction": "crowd_premium"
+      "delta": 0.0,
+      "percentDelta": 0.0,
+      "direction": "aligned"
     },
     {
       "name": "Malik Nabers",
       "playerId": 1586,
-      "crowdValue": 7086.0,
+      "crowdValue": 7077.0,
       "tradesValue": 7015.0,
-      "delta": -71.0,
-      "percentDelta": -1.0019757267852103,
+      "delta": -62.0,
+      "percentDelta": -0.8760774339409354,
       "direction": "crowd_premium"
     },
     {
       "name": "Rome Odunze",
       "playerId": 1587,
-      "crowdValue": 5255.0,
+      "crowdValue": 5266.0,
       "tradesValue": 4850.0,
-      "delta": -405.0,
-      "percentDelta": -7.706945765937203,
+      "delta": -416.0,
+      "percentDelta": -7.899734143562476,
       "direction": "crowd_premium"
     },
     {
       "name": "Keon Coleman",
       "playerId": 1588,
-      "crowdValue": 2585.0,
+      "crowdValue": 2588.0,
       "tradesValue": 2340.0,
-      "delta": -245.0,
-      "percentDelta": -9.477756286266924,
+      "delta": -248.0,
+      "percentDelta": -9.582689335394127,
       "direction": "crowd_premium"
     },
     {
       "name": "Brian Thomas Jr.",
       "playerId": 1589,
-      "crowdValue": 3013.0,
+      "crowdValue": 3011.0,
       "tradesValue": 2827.0,
-      "delta": -186.0,
-      "percentDelta": -6.173249253235977,
+      "delta": -184.0,
+      "percentDelta": -6.110926602457655,
       "direction": "crowd_premium"
     },
     {
       "name": "Tyler Higbee",
       "playerId": 159,
-      "crowdValue": 2344.0,
+      "crowdValue": 2348.0,
       "tradesValue": 2559.0,
-      "delta": 215.0,
-      "percentDelta": 9.172354948805461,
+      "delta": 211.0,
+      "percentDelta": 8.986371379897786,
       "direction": "trade_premium"
     },
     {
       "name": "Troy Franklin",
       "playerId": 1590,
-      "crowdValue": 2060.0,
+      "crowdValue": 2063.0,
       "tradesValue": 1957.0,
-      "delta": -103.0,
-      "percentDelta": -5.0,
+      "delta": -106.0,
+      "percentDelta": -5.138148327678139,
       "direction": "crowd_premium"
     },
     {
       "name": "Xavier Worthy",
       "playerId": 1591,
-      "crowdValue": 2738.0,
+      "crowdValue": 2744.0,
       "tradesValue": 2382.0,
-      "delta": -356.0,
-      "percentDelta": -13.002191380569759,
+      "delta": -362.0,
+      "percentDelta": -13.192419825072887,
       "direction": "crowd_premium"
     },
     {
@@ -1672,10 +1663,10 @@
     {
       "name": "Ricky Pearsall",
       "playerId": 1593,
-      "crowdValue": 2712.0,
+      "crowdValue": 2709.0,
       "tradesValue": 2480.0,
-      "delta": -232.0,
-      "percentDelta": -8.55457227138643,
+      "delta": -229.0,
+      "percentDelta": -8.453303802141011,
       "direction": "crowd_premium"
     },
     {
@@ -1699,46 +1690,46 @@
     {
       "name": "Adonai Mitchell",
       "playerId": 1597,
-      "crowdValue": 3102.0,
+      "crowdValue": 3099.0,
       "tradesValue": 2572.0,
-      "delta": -530.0,
-      "percentDelta": -17.08575112830432,
+      "delta": -527.0,
+      "percentDelta": -17.0054856405292,
       "direction": "crowd_premium"
     },
     {
       "name": "Ladd McConkey",
       "playerId": 1598,
-      "crowdValue": 4658.0,
+      "crowdValue": 4661.0,
       "tradesValue": 4341.0,
-      "delta": -317.0,
-      "percentDelta": -6.805495920996135,
+      "delta": -320.0,
+      "percentDelta": -6.865479510834585,
       "direction": "crowd_premium"
     },
     {
       "name": "Jalen McMillan",
       "playerId": 1599,
-      "crowdValue": 2469.0,
+      "crowdValue": 2466.0,
       "tradesValue": 2123.0,
-      "delta": -346.0,
-      "percentDelta": -14.013770757391656,
+      "delta": -343.0,
+      "percentDelta": -13.909164639091646,
       "direction": "crowd_premium"
     },
     {
       "name": "Roman Wilson",
       "playerId": 1600,
-      "crowdValue": 2382.0,
+      "crowdValue": 2379.0,
       "tradesValue": 2037.0,
-      "delta": -345.0,
-      "percentDelta": -14.483627204030228,
+      "delta": -342.0,
+      "percentDelta": -14.37578814627995,
       "direction": "crowd_premium"
     },
     {
       "name": "Isaiah Williams",
       "playerId": 1601,
-      "crowdValue": 1463.0,
+      "crowdValue": 1460.0,
       "tradesValue": 692.0,
-      "delta": -771.0,
-      "percentDelta": -52.69993164730007,
+      "delta": -768.0,
+      "percentDelta": -52.602739726027394,
       "direction": "crowd_premium"
     },
     {
@@ -1798,19 +1789,19 @@
     {
       "name": "Brock Bowers",
       "playerId": 1612,
-      "crowdValue": 9578.0,
+      "crowdValue": 9579.0,
       "tradesValue": 9315.0,
-      "delta": -263.0,
-      "percentDelta": -2.745875965754855,
+      "delta": -264.0,
+      "percentDelta": -2.7560288130285,
       "direction": "crowd_premium"
     },
     {
       "name": "Cade Stover",
       "playerId": 1613,
-      "crowdValue": 1633.0,
+      "crowdValue": 1634.0,
       "tradesValue": 2057.0,
-      "delta": 424.0,
-      "percentDelta": 25.964482547458665,
+      "delta": 423.0,
+      "percentDelta": 25.887392900856792,
       "direction": "trade_premium"
     },
     {
@@ -1825,19 +1816,19 @@
     {
       "name": "Ben Sinnott",
       "playerId": 1615,
-      "crowdValue": 2289.0,
+      "crowdValue": 2292.0,
       "tradesValue": 2331.0,
-      "delta": 42.0,
-      "percentDelta": 1.834862385321101,
+      "delta": 39.0,
+      "percentDelta": 1.7015706806282722,
       "direction": "trade_premium"
     },
     {
       "name": "Erick All",
       "playerId": 1616,
-      "crowdValue": 1715.0,
-      "tradesValue": 2135.0,
-      "delta": 420.0,
-      "percentDelta": 24.489795918367346,
+      "crowdValue": 1712.0,
+      "tradesValue": 2136.0,
+      "delta": 424.0,
+      "percentDelta": 24.766355140186917,
       "direction": "trade_premium"
     },
     {
@@ -1852,10 +1843,10 @@
     {
       "name": "Jared Wiley",
       "playerId": 1619,
-      "crowdValue": 947.0,
-      "tradesValue": 1662.0,
+      "crowdValue": 946.0,
+      "tradesValue": 1661.0,
       "delta": 715.0,
-      "percentDelta": 75.50158394931363,
+      "percentDelta": 75.5813953488372,
       "direction": "trade_premium"
     },
     {
@@ -1879,55 +1870,55 @@
     {
       "name": "Malik Washington",
       "playerId": 1623,
-      "crowdValue": 2711.0,
+      "crowdValue": 2705.0,
       "tradesValue": 2292.0,
-      "delta": -419.0,
-      "percentDelta": -15.455551457026928,
+      "delta": -413.0,
+      "percentDelta": -15.268022181146026,
       "direction": "crowd_premium"
     },
     {
       "name": "Isaac Guerendo",
       "playerId": 1626,
-      "crowdValue": 982.0,
+      "crowdValue": 979.0,
       "tradesValue": 1535.0,
-      "delta": 553.0,
-      "percentDelta": 56.313645621181266,
+      "delta": 556.0,
+      "percentDelta": 56.7926455566905,
       "direction": "trade_premium"
     },
     {
       "name": "Sione Vaki",
       "playerId": 1627,
-      "crowdValue": 1987.0,
+      "crowdValue": 1984.0,
       "tradesValue": 2009.0,
-      "delta": 22.0,
-      "percentDelta": 1.1071967790639154,
+      "delta": 25.0,
+      "percentDelta": 1.2600806451612903,
       "direction": "trade_premium"
     },
     {
       "name": "AJ Barner",
       "playerId": 1629,
-      "crowdValue": 3449.0,
-      "tradesValue": 2937.0,
+      "crowdValue": 3448.0,
+      "tradesValue": 2936.0,
       "delta": -512.0,
-      "percentDelta": -14.844882574659321,
+      "percentDelta": -14.849187935034802,
       "direction": "crowd_premium"
     },
     {
       "name": "Rasheen Ali",
       "playerId": 1631,
-      "crowdValue": 1055.0,
+      "crowdValue": 1058.0,
       "tradesValue": 1160.0,
-      "delta": 105.0,
-      "percentDelta": 9.95260663507109,
+      "delta": 102.0,
+      "percentDelta": 9.640831758034027,
       "direction": "trade_premium"
     },
     {
       "name": "Tyrone Tracy",
       "playerId": 1632,
-      "crowdValue": 1890.0,
+      "crowdValue": 1887.0,
       "tradesValue": 1997.0,
-      "delta": 107.0,
-      "percentDelta": 5.661375661375661,
+      "delta": 110.0,
+      "percentDelta": 5.829358770535241,
       "direction": "trade_premium"
     },
     {
@@ -1951,10 +1942,10 @@
     {
       "name": "Kimani Vidal",
       "playerId": 1636,
-      "crowdValue": 2012.0,
+      "crowdValue": 2015.0,
       "tradesValue": 1944.0,
-      "delta": -68.0,
-      "percentDelta": -3.3797216699801194,
+      "delta": -71.0,
+      "percentDelta": -3.5235732009925558,
       "direction": "crowd_premium"
     },
     {
@@ -1978,10 +1969,10 @@
     {
       "name": "Devaughn Vele",
       "playerId": 1643,
-      "crowdValue": 2379.0,
+      "crowdValue": 2376.0,
       "tradesValue": 2081.0,
-      "delta": -298.0,
-      "percentDelta": -12.526271542664984,
+      "delta": -295.0,
+      "percentDelta": -12.415824915824917,
       "direction": "crowd_premium"
     },
     {
@@ -1996,10 +1987,10 @@
     {
       "name": "Jalen Coker",
       "playerId": 1653,
-      "crowdValue": 4184.0,
+      "crowdValue": 4187.0,
       "tradesValue": 3416.0,
-      "delta": -768.0,
-      "percentDelta": -18.35564053537285,
+      "delta": -771.0,
+      "percentDelta": -18.414139001671842,
       "direction": "crowd_premium"
     },
     {
@@ -2023,127 +2014,127 @@
     {
       "name": "2027 Early 1st",
       "playerId": 1702,
-      "crowdValue": 6515.0,
-      "tradesValue": 5384.0,
-      "delta": -1131.0,
-      "percentDelta": -17.35993860322333,
+      "crowdValue": 6520.0,
+      "tradesValue": 5394.0,
+      "delta": -1126.0,
+      "percentDelta": -17.26993865030675,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Mid 1st",
       "playerId": 1703,
-      "crowdValue": 5511.0,
+      "crowdValue": 5505.0,
       "tradesValue": 4554.0,
-      "delta": -957.0,
-      "percentDelta": -17.365269461077844,
+      "delta": -951.0,
+      "percentDelta": -17.275204359673026,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Late 1st",
       "playerId": 1704,
-      "crowdValue": 4843.0,
-      "tradesValue": 4002.0,
-      "delta": -841.0,
-      "percentDelta": -17.365269461077844,
+      "crowdValue": 4852.0,
+      "tradesValue": 4014.0,
+      "delta": -838.0,
+      "percentDelta": -17.271228359439405,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Early 2nd",
       "playerId": 1705,
-      "crowdValue": 4062.0,
-      "tradesValue": 3476.0,
-      "delta": -586.0,
-      "percentDelta": -14.426390940423437,
+      "crowdValue": 4053.0,
+      "tradesValue": 3464.0,
+      "delta": -589.0,
+      "percentDelta": -14.532445102393288,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Mid 2nd",
       "playerId": 1706,
-      "crowdValue": 3494.0,
+      "crowdValue": 3497.0,
       "tradesValue": 2989.0,
-      "delta": -505.0,
-      "percentDelta": -14.453348597595877,
+      "delta": -508.0,
+      "percentDelta": -14.526737203317127,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Late 2nd",
       "playerId": 1707,
       "crowdValue": 3195.0,
-      "tradesValue": 2733.0,
-      "delta": -462.0,
-      "percentDelta": -14.460093896713616,
+      "tradesValue": 2730.0,
+      "delta": -465.0,
+      "percentDelta": -14.553990610328638,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Early 3rd",
       "playerId": 1708,
       "crowdValue": 2729.0,
-      "tradesValue": 2204.0,
-      "delta": -525.0,
-      "percentDelta": -19.237816049835104,
+      "tradesValue": 2201.0,
+      "delta": -528.0,
+      "percentDelta": -19.34774642726273,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Mid 3rd",
       "playerId": 1709,
-      "crowdValue": 2599.0,
-      "tradesValue": 2099.0,
-      "delta": -500.0,
-      "percentDelta": -19.23816852635629,
+      "crowdValue": 2602.0,
+      "tradesValue": 2098.0,
+      "delta": -504.0,
+      "percentDelta": -19.369715603382016,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Late 3rd",
       "playerId": 1710,
       "crowdValue": 2497.0,
-      "tradesValue": 2017.0,
-      "delta": -480.0,
-      "percentDelta": -19.22306768121746,
+      "tradesValue": 2014.0,
+      "delta": -483.0,
+      "percentDelta": -19.34321185422507,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Early 4th",
       "playerId": 1711,
       "crowdValue": 1964.0,
-      "tradesValue": 1666.0,
-      "delta": -298.0,
-      "percentDelta": -15.173116089613034,
+      "tradesValue": 1663.0,
+      "delta": -301.0,
+      "percentDelta": -15.325865580448065,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Mid 4th",
       "playerId": 1712,
-      "crowdValue": 1891.0,
+      "crowdValue": 1894.0,
       "tradesValue": 1604.0,
-      "delta": -287.0,
-      "percentDelta": -15.177154944473822,
+      "delta": -290.0,
+      "percentDelta": -15.311510031678988,
       "direction": "crowd_premium"
     },
     {
       "name": "2027 Late 4th",
       "playerId": 1713,
-      "crowdValue": 1786.0,
+      "crowdValue": 1789.0,
       "tradesValue": 1515.0,
-      "delta": -271.0,
-      "percentDelta": -15.173572228443449,
+      "delta": -274.0,
+      "percentDelta": -15.315818893236443,
       "direction": "crowd_premium"
     },
     {
       "name": "Cam Ward",
       "playerId": 1730,
-      "crowdValue": 5448.0,
+      "crowdValue": 5451.0,
       "tradesValue": 5187.0,
-      "delta": -261.0,
-      "percentDelta": -4.790748898678414,
+      "delta": -264.0,
+      "percentDelta": -4.843148046230049,
       "direction": "crowd_premium"
     },
     {
       "name": "Shedeur Sanders",
       "playerId": 1731,
-      "crowdValue": 3382.0,
+      "crowdValue": 3385.0,
       "tradesValue": 3360.0,
-      "delta": -22.0,
-      "percentDelta": -0.6505026611472502,
+      "delta": -25.0,
+      "percentDelta": -0.7385524372230428,
       "direction": "crowd_premium"
     },
     {
@@ -2185,10 +2176,10 @@
     {
       "name": "Will Howard",
       "playerId": 1736,
-      "crowdValue": 1759.0,
+      "crowdValue": 1762.0,
       "tradesValue": 1846.0,
-      "delta": 87.0,
-      "percentDelta": 4.945992040932349,
+      "delta": 84.0,
+      "percentDelta": 4.767309875141884,
       "direction": "trade_premium"
     },
     {
@@ -2203,37 +2194,37 @@
     {
       "name": "Kyle McCord",
       "playerId": 1738,
-      "crowdValue": 1770.0,
+      "crowdValue": 1767.0,
       "tradesValue": 1788.0,
-      "delta": 18.0,
-      "percentDelta": 1.0169491525423728,
+      "delta": 21.0,
+      "percentDelta": 1.1884550084889642,
       "direction": "trade_premium"
     },
     {
       "name": "Tyler Shough",
       "playerId": 1739,
-      "crowdValue": 4167.0,
+      "crowdValue": 4164.0,
       "tradesValue": 4018.0,
-      "delta": -149.0,
-      "percentDelta": -3.5757139428845695,
+      "delta": -146.0,
+      "percentDelta": -3.506243996157541,
       "direction": "crowd_premium"
     },
     {
       "name": "Ashton Jeanty",
       "playerId": 1742,
-      "crowdValue": 6142.0,
+      "crowdValue": 6145.0,
       "tradesValue": 6142.0,
-      "delta": 0.0,
-      "percentDelta": 0.0,
-      "direction": "aligned"
+      "delta": -3.0,
+      "percentDelta": -0.04882017900732303,
+      "direction": "crowd_premium"
     },
     {
       "name": "TreVeyon Henderson",
       "playerId": 1743,
-      "crowdValue": 3387.0,
+      "crowdValue": 3379.0,
       "tradesValue": 3218.0,
-      "delta": -169.0,
-      "percentDelta": -4.989666371420136,
+      "delta": -161.0,
+      "percentDelta": -4.764723290914471,
       "direction": "crowd_premium"
     },
     {
@@ -2266,10 +2257,10 @@
     {
       "name": "Dylan Sampson",
       "playerId": 1747,
-      "crowdValue": 2978.0,
+      "crowdValue": 2972.0,
       "tradesValue": 2510.0,
-      "delta": -468.0,
-      "percentDelta": -15.715245130960376,
+      "delta": -462.0,
+      "percentDelta": -15.545087483176312,
       "direction": "crowd_premium"
     },
     {
@@ -2284,10 +2275,10 @@
     {
       "name": "Brashard Smith",
       "playerId": 1749,
-      "crowdValue": 1193.0,
+      "crowdValue": 1190.0,
       "tradesValue": 1690.0,
-      "delta": 497.0,
-      "percentDelta": 41.65968147527242,
+      "delta": 500.0,
+      "percentDelta": 42.016806722689076,
       "direction": "trade_premium"
     },
     {
@@ -2302,10 +2293,10 @@
     {
       "name": "Quinshon Judkins",
       "playerId": 1751,
-      "crowdValue": 4626.0,
+      "crowdValue": 4622.0,
       "tradesValue": 4232.0,
-      "delta": -394.0,
-      "percentDelta": -8.51707738867272,
+      "delta": -390.0,
+      "percentDelta": -8.437905668541756,
       "direction": "crowd_premium"
     },
     {
@@ -2320,19 +2311,28 @@
     {
       "name": "Woody Marks",
       "playerId": 1753,
-      "crowdValue": 2792.0,
+      "crowdValue": 2783.0,
       "tradesValue": 2588.0,
-      "delta": -204.0,
-      "percentDelta": -7.306590257879657,
+      "delta": -195.0,
+      "percentDelta": -7.006827164929932,
       "direction": "crowd_premium"
+    },
+    {
+      "name": "Damien Martinez",
+      "playerId": 1754,
+      "crowdValue": 440.0,
+      "tradesValue": 1371.0,
+      "delta": 931.0,
+      "percentDelta": 211.59090909090907,
+      "direction": "trade_premium"
     },
     {
       "name": "Jordan James",
       "playerId": 1755,
-      "crowdValue": 1645.0,
+      "crowdValue": 1642.0,
       "tradesValue": 1865.0,
-      "delta": 220.0,
-      "percentDelta": 13.37386018237082,
+      "delta": 223.0,
+      "percentDelta": 13.580998781973202,
       "direction": "trade_premium"
     },
     {
@@ -2347,19 +2347,19 @@
     {
       "name": "Tahj Brooks",
       "playerId": 1758,
-      "crowdValue": 1133.0,
+      "crowdValue": 1136.0,
       "tradesValue": 1662.0,
-      "delta": 529.0,
-      "percentDelta": 46.69020300088261,
+      "delta": 526.0,
+      "percentDelta": 46.30281690140845,
       "direction": "trade_premium"
     },
     {
       "name": "Ollie Gordon II",
       "playerId": 1759,
-      "crowdValue": 3529.0,
+      "crowdValue": 3528.0,
       "tradesValue": 3080.0,
-      "delta": -449.0,
-      "percentDelta": -12.723151034287334,
+      "delta": -448.0,
+      "percentDelta": -12.698412698412698,
       "direction": "crowd_premium"
     },
     {
@@ -2374,10 +2374,10 @@
     {
       "name": "LeQuint Allen",
       "playerId": 1761,
-      "crowdValue": 1545.0,
+      "crowdValue": 1543.0,
       "tradesValue": 1809.0,
-      "delta": 264.0,
-      "percentDelta": 17.0873786407767,
+      "delta": 266.0,
+      "percentDelta": 17.239144523655217,
       "direction": "trade_premium"
     },
     {
@@ -2401,28 +2401,28 @@
     {
       "name": "Jarquez Hunter",
       "playerId": 1764,
-      "crowdValue": 1067.0,
+      "crowdValue": 1064.0,
       "tradesValue": 1704.0,
-      "delta": 637.0,
-      "percentDelta": 59.700093720712275,
+      "delta": 640.0,
+      "percentDelta": 60.150375939849624,
       "direction": "trade_premium"
     },
     {
       "name": "Kyle Monangai",
       "playerId": 1766,
-      "crowdValue": 3856.0,
+      "crowdValue": 3867.0,
       "tradesValue": 3312.0,
-      "delta": -544.0,
-      "percentDelta": -14.107883817427386,
+      "delta": -555.0,
+      "percentDelta": -14.3522110162917,
       "direction": "crowd_premium"
     },
     {
       "name": "RJ Harvey",
       "playerId": 1768,
-      "crowdValue": 3209.0,
+      "crowdValue": 3219.0,
       "tradesValue": 3094.0,
-      "delta": -115.0,
-      "percentDelta": -3.5836709255219694,
+      "delta": -125.0,
+      "percentDelta": -3.8831935383659517,
       "direction": "crowd_premium"
     },
     {
@@ -2437,10 +2437,10 @@
     {
       "name": "Luther Burden",
       "playerId": 1770,
-      "crowdValue": 5830.0,
+      "crowdValue": 5835.0,
       "tradesValue": 5459.0,
-      "delta": -371.0,
-      "percentDelta": -6.363636363636363,
+      "delta": -376.0,
+      "percentDelta": -6.443873179091689,
       "direction": "crowd_premium"
     },
     {
@@ -2455,145 +2455,145 @@
     {
       "name": "Tre Harris",
       "playerId": 1772,
-      "crowdValue": 2596.0,
+      "crowdValue": 2593.0,
       "tradesValue": 2256.0,
-      "delta": -340.0,
-      "percentDelta": -13.097072419106318,
+      "delta": -337.0,
+      "percentDelta": -12.996529116853067,
       "direction": "crowd_premium"
     },
     {
       "name": "Elic Ayomanor",
       "playerId": 1773,
-      "crowdValue": 2656.0,
+      "crowdValue": 2653.0,
       "tradesValue": 2147.0,
-      "delta": -509.0,
-      "percentDelta": -19.164156626506024,
+      "delta": -506.0,
+      "percentDelta": -19.072747832642293,
       "direction": "crowd_premium"
     },
     {
       "name": "Travis Hunter",
       "playerId": 1774,
-      "crowdValue": 2632.0,
+      "crowdValue": 2638.0,
       "tradesValue": 2546.0,
-      "delta": -86.0,
-      "percentDelta": -3.2674772036474162,
+      "delta": -92.0,
+      "percentDelta": -3.4874905231235784,
       "direction": "crowd_premium"
     },
     {
       "name": "Matthew Golden",
       "playerId": 1775,
-      "crowdValue": 6472.0,
+      "crowdValue": 6464.0,
       "tradesValue": 6213.0,
-      "delta": -259.0,
-      "percentDelta": -4.00185414091471,
+      "delta": -251.0,
+      "percentDelta": -3.8830445544554455,
       "direction": "crowd_premium"
     },
     {
       "name": "Isaiah Bond",
       "playerId": 1776,
-      "crowdValue": 1621.0,
+      "crowdValue": 1624.0,
       "tradesValue": 1800.0,
-      "delta": 179.0,
-      "percentDelta": 11.042566317088218,
+      "delta": 176.0,
+      "percentDelta": 10.83743842364532,
       "direction": "trade_premium"
     },
     {
       "name": "Xavier Restrepo",
       "playerId": 1777,
-      "crowdValue": 1332.0,
+      "crowdValue": 1328.0,
       "tradesValue": 1471.0,
-      "delta": 139.0,
-      "percentDelta": 10.435435435435435,
+      "delta": 143.0,
+      "percentDelta": 10.768072289156628,
       "direction": "trade_premium"
     },
     {
       "name": "Jack Bech",
       "playerId": 1778,
-      "crowdValue": 2520.0,
+      "crowdValue": 2517.0,
       "tradesValue": 2134.0,
-      "delta": -386.0,
-      "percentDelta": -15.317460317460318,
+      "delta": -383.0,
+      "percentDelta": -15.21652761223679,
       "direction": "crowd_premium"
     },
     {
       "name": "Tez Johnson",
       "playerId": 1779,
-      "crowdValue": 2025.0,
+      "crowdValue": 2022.0,
       "tradesValue": 1773.0,
-      "delta": -252.0,
-      "percentDelta": -12.444444444444445,
+      "delta": -249.0,
+      "percentDelta": -12.314540059347182,
       "direction": "crowd_premium"
     },
     {
       "name": "Jaylin Noel",
       "playerId": 1780,
-      "crowdValue": 2613.0,
+      "crowdValue": 2616.0,
       "tradesValue": 2207.0,
-      "delta": -406.0,
-      "percentDelta": -15.53769613471106,
+      "delta": -409.0,
+      "percentDelta": -15.634556574923547,
       "direction": "crowd_premium"
     },
     {
       "name": "Emeka Egbuka",
       "playerId": 1781,
-      "crowdValue": 4787.0,
+      "crowdValue": 4788.0,
       "tradesValue": 4300.0,
-      "delta": -487.0,
-      "percentDelta": -10.173386254439105,
+      "delta": -488.0,
+      "percentDelta": -10.192147034252297,
       "direction": "crowd_premium"
     },
     {
       "name": "Pat Bryant",
       "playerId": 1782,
-      "crowdValue": 3302.0,
-      "tradesValue": 3218.0,
-      "delta": -84.0,
-      "percentDelta": -2.543912780133253,
+      "crowdValue": 3307.0,
+      "tradesValue": 3222.0,
+      "delta": -85.0,
+      "percentDelta": -2.5703054127608103,
       "direction": "crowd_premium"
     },
     {
       "name": "Jayden Higgins",
       "playerId": 1783,
-      "crowdValue": 2987.0,
+      "crowdValue": 2986.0,
       "tradesValue": 2613.0,
-      "delta": -374.0,
-      "percentDelta": -12.52092400401741,
+      "delta": -373.0,
+      "percentDelta": -12.491627595445411,
       "direction": "crowd_premium"
     },
     {
       "name": "Jalen Royals",
       "playerId": 1786,
-      "crowdValue": 1688.0,
+      "crowdValue": 1685.0,
       "tradesValue": 1781.0,
-      "delta": 93.0,
-      "percentDelta": 5.509478672985782,
+      "delta": 96.0,
+      "percentDelta": 5.697329376854599,
       "direction": "trade_premium"
     },
     {
       "name": "Dont'e Thornton",
       "playerId": 1787,
-      "crowdValue": 1462.0,
+      "crowdValue": 1465.0,
       "tradesValue": 1836.0,
-      "delta": 374.0,
-      "percentDelta": 25.581395348837212,
+      "delta": 371.0,
+      "percentDelta": 25.324232081911262,
       "direction": "trade_premium"
     },
     {
       "name": "Foster Moreau",
       "playerId": 179,
-      "crowdValue": 1126.0,
+      "crowdValue": 1122.0,
       "tradesValue": 1061.0,
-      "delta": -65.0,
-      "percentDelta": -5.772646536412078,
+      "delta": -61.0,
+      "percentDelta": -5.436720142602495,
       "direction": "crowd_premium"
     },
     {
       "name": "Savion Williams",
       "playerId": 1796,
-      "crowdValue": 1924.0,
+      "crowdValue": 1927.0,
       "tradesValue": 1753.0,
-      "delta": -171.0,
-      "percentDelta": -8.887733887733889,
+      "delta": -174.0,
+      "percentDelta": -9.029579657498703,
       "direction": "crowd_premium"
     },
     {
@@ -2608,10 +2608,10 @@
     {
       "name": "Tory Horton",
       "playerId": 1798,
-      "crowdValue": 2062.0,
+      "crowdValue": 2059.0,
       "tradesValue": 1918.0,
-      "delta": -144.0,
-      "percentDelta": -6.9835111542192045,
+      "delta": -141.0,
+      "percentDelta": -6.847984458474989,
       "direction": "crowd_premium"
     },
     {
@@ -2626,73 +2626,73 @@
     {
       "name": "Tyler Warren",
       "playerId": 1802,
-      "crowdValue": 5914.0,
+      "crowdValue": 5920.0,
       "tradesValue": 5762.0,
-      "delta": -152.0,
-      "percentDelta": -2.5701724721001016,
+      "delta": -158.0,
+      "percentDelta": -2.668918918918919,
       "direction": "crowd_premium"
     },
     {
       "name": "Harold Fannin",
       "playerId": 1803,
       "crowdValue": 6264.0,
-      "tradesValue": 6125.0,
-      "delta": -139.0,
-      "percentDelta": -2.219029374201788,
+      "tradesValue": 6144.0,
+      "delta": -120.0,
+      "percentDelta": -1.9157088122605364,
       "direction": "crowd_premium"
     },
     {
       "name": "Colston Loveland",
       "playerId": 1804,
-      "crowdValue": 6511.0,
-      "tradesValue": 6389.0,
-      "delta": -122.0,
-      "percentDelta": -1.8737521118107818,
+      "crowdValue": 6509.0,
+      "tradesValue": 6378.0,
+      "delta": -131.0,
+      "percentDelta": -2.012597941312029,
       "direction": "crowd_premium"
     },
     {
       "name": "Gunnar Helm",
       "playerId": 1805,
-      "crowdValue": 3062.0,
+      "crowdValue": 3060.0,
       "tradesValue": 2698.0,
-      "delta": -364.0,
-      "percentDelta": -11.887655127367735,
+      "delta": -362.0,
+      "percentDelta": -11.830065359477123,
       "direction": "crowd_premium"
     },
     {
       "name": "Mason Taylor",
       "playerId": 1806,
-      "crowdValue": 3302.0,
-      "tradesValue": 2953.0,
-      "delta": -349.0,
-      "percentDelta": -10.569351907934585,
+      "crowdValue": 3315.0,
+      "tradesValue": 2951.0,
+      "delta": -364.0,
+      "percentDelta": -10.980392156862745,
       "direction": "crowd_premium"
     },
     {
       "name": "Terrance Ferguson",
       "playerId": 1807,
-      "crowdValue": 3759.0,
-      "tradesValue": 3420.0,
-      "delta": -339.0,
-      "percentDelta": -9.018355945730248,
+      "crowdValue": 3761.0,
+      "tradesValue": 3418.0,
+      "delta": -343.0,
+      "percentDelta": -9.11991491624568,
       "direction": "crowd_premium"
     },
     {
       "name": "Elijah Arroyo",
       "playerId": 1808,
-      "crowdValue": 2520.0,
+      "crowdValue": 2516.0,
       "tradesValue": 2569.0,
-      "delta": 49.0,
-      "percentDelta": 1.9444444444444444,
+      "delta": 53.0,
+      "percentDelta": 2.1065182829888713,
       "direction": "trade_premium"
     },
     {
       "name": "Mitchell Evans",
       "playerId": 1809,
-      "crowdValue": 1872.0,
+      "crowdValue": 1871.0,
       "tradesValue": 1742.0,
-      "delta": -130.0,
-      "percentDelta": -6.944444444444445,
+      "delta": -129.0,
+      "percentDelta": -6.894708711918759,
       "direction": "crowd_premium"
     },
     {
@@ -2707,19 +2707,19 @@
     {
       "name": "Isaac TeSlaa",
       "playerId": 1813,
-      "crowdValue": 2486.0,
+      "crowdValue": 2483.0,
       "tradesValue": 2007.0,
-      "delta": -479.0,
-      "percentDelta": -19.26790024135157,
+      "delta": -476.0,
+      "percentDelta": -19.170358437374144,
       "direction": "crowd_premium"
     },
     {
       "name": "Chimere Dike",
       "playerId": 1814,
-      "crowdValue": 2523.0,
+      "crowdValue": 2520.0,
       "tradesValue": 2074.0,
-      "delta": -449.0,
-      "percentDelta": -17.796274276654774,
+      "delta": -446.0,
+      "percentDelta": -17.6984126984127,
       "direction": "crowd_premium"
     },
     {
@@ -2770,10 +2770,10 @@
     {
       "name": "Konata Mumpfield",
       "playerId": 1830,
-      "crowdValue": 2450.0,
+      "crowdValue": 2453.0,
       "tradesValue": 2130.0,
-      "delta": -320.0,
-      "percentDelta": -13.061224489795919,
+      "delta": -323.0,
+      "percentDelta": -13.167549938850387,
       "direction": "crowd_premium"
     },
     {
@@ -2788,10 +2788,10 @@
     {
       "name": "Efton Chism",
       "playerId": 1838,
-      "crowdValue": 1856.0,
+      "crowdValue": 1859.0,
       "tradesValue": 1698.0,
-      "delta": -158.0,
-      "percentDelta": -8.512931034482758,
+      "delta": -161.0,
+      "percentDelta": -8.660570199031739,
       "direction": "crowd_premium"
     },
     {
@@ -2807,108 +2807,108 @@
       "name": "2028 Early 1st",
       "playerId": 1882,
       "crowdValue": 5726.0,
-      "tradesValue": 4846.0,
-      "delta": -880.0,
-      "percentDelta": -15.368494586098496,
+      "tradesValue": 4850.0,
+      "delta": -876.0,
+      "percentDelta": -15.298637792525325,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Mid 1st",
       "playerId": 1883,
-      "crowdValue": 4852.0,
+      "crowdValue": 4848.0,
       "tradesValue": 4107.0,
-      "delta": -745.0,
-      "percentDelta": -15.35449299258038,
+      "delta": -741.0,
+      "percentDelta": -15.284653465346535,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Late 1st",
       "playerId": 1884,
-      "crowdValue": 4559.0,
-      "tradesValue": 3859.0,
-      "delta": -700.0,
-      "percentDelta": -15.354244351831541,
+      "crowdValue": 4555.0,
+      "tradesValue": 3858.0,
+      "delta": -697.0,
+      "percentDelta": -15.301866081229418,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Early 2nd",
       "playerId": 1885,
-      "crowdValue": 3432.0,
-      "tradesValue": 2947.0,
-      "delta": -485.0,
-      "percentDelta": -14.131701631701631,
+      "crowdValue": 3433.0,
+      "tradesValue": 2952.0,
+      "delta": -481.0,
+      "percentDelta": -14.011069035828722,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Mid 2nd",
       "playerId": 1886,
-      "crowdValue": 3210.0,
+      "crowdValue": 3205.0,
       "tradesValue": 2756.0,
-      "delta": -454.0,
-      "percentDelta": -14.143302180685357,
+      "delta": -449.0,
+      "percentDelta": -14.009360374414975,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Late 2nd",
       "playerId": 1887,
-      "crowdValue": 2997.0,
-      "tradesValue": 2573.0,
-      "delta": -424.0,
-      "percentDelta": -14.147480814147482,
+      "crowdValue": 3003.0,
+      "tradesValue": 2582.0,
+      "delta": -421.0,
+      "percentDelta": -14.019314019314018,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Early 3rd",
       "playerId": 1888,
-      "crowdValue": 2584.0,
-      "tradesValue": 2158.0,
-      "delta": -426.0,
-      "percentDelta": -16.486068111455108,
+      "crowdValue": 2578.0,
+      "tradesValue": 2149.0,
+      "delta": -429.0,
+      "percentDelta": -16.64080682699767,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Mid 3rd",
       "playerId": 1889,
-      "crowdValue": 2397.0,
-      "tradesValue": 2002.0,
-      "delta": -395.0,
-      "percentDelta": -16.478931998331248,
+      "crowdValue": 2400.0,
+      "tradesValue": 2001.0,
+      "delta": -399.0,
+      "percentDelta": -16.625,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Late 3rd",
       "playerId": 1890,
       "crowdValue": 2352.0,
-      "tradesValue": 1964.0,
-      "delta": -388.0,
-      "percentDelta": -16.49659863945578,
+      "tradesValue": 1961.0,
+      "delta": -391.0,
+      "percentDelta": -16.624149659863946,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Early 4th",
       "playerId": 1891,
-      "crowdValue": 1807.0,
-      "tradesValue": 1758.0,
-      "delta": -49.0,
-      "percentDelta": -2.7116768123962367,
+      "crowdValue": 1804.0,
+      "tradesValue": 1757.0,
+      "delta": -47.0,
+      "percentDelta": -2.6053215077605323,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Mid 4th",
       "playerId": 1892,
       "crowdValue": 1730.0,
-      "tradesValue": 1684.0,
-      "delta": -46.0,
-      "percentDelta": -2.6589595375722546,
+      "tradesValue": 1685.0,
+      "delta": -45.0,
+      "percentDelta": -2.601156069364162,
       "direction": "crowd_premium"
     },
     {
       "name": "2028 Late 4th",
       "playerId": 1893,
-      "crowdValue": 1567.0,
-      "tradesValue": 1524.0,
-      "delta": -43.0,
-      "percentDelta": -2.744097000638162,
+      "crowdValue": 1561.0,
+      "tradesValue": 1520.0,
+      "delta": -41.0,
+      "percentDelta": -2.626521460602178,
       "direction": "crowd_premium"
     },
     {
@@ -2950,19 +2950,19 @@
     {
       "name": "Fernando Mendoza",
       "playerId": 1924,
-      "crowdValue": 6063.0,
+      "crowdValue": 6075.0,
       "tradesValue": 5614.0,
-      "delta": -449.0,
-      "percentDelta": -7.405574797954808,
+      "delta": -461.0,
+      "percentDelta": -7.588477366255145,
       "direction": "crowd_premium"
     },
     {
       "name": "Ty Simpson",
       "playerId": 1925,
-      "crowdValue": 3606.0,
+      "crowdValue": 3605.0,
       "tradesValue": 3380.0,
-      "delta": -226.0,
-      "percentDelta": -6.2673322240709926,
+      "delta": -225.0,
+      "percentDelta": -6.2413314840499305,
       "direction": "crowd_premium"
     },
     {
@@ -2977,10 +2977,10 @@
     {
       "name": "Carson Beck",
       "playerId": 1928,
-      "crowdValue": 2666.0,
+      "crowdValue": 2663.0,
       "tradesValue": 2439.0,
-      "delta": -227.0,
-      "percentDelta": -8.514628657164291,
+      "delta": -224.0,
+      "percentDelta": -8.411565903116786,
       "direction": "crowd_premium"
     },
     {
@@ -2995,10 +2995,10 @@
     {
       "name": "Drew Allar",
       "playerId": 1930,
-      "crowdValue": 2409.0,
+      "crowdValue": 2406.0,
       "tradesValue": 2331.0,
-      "delta": -78.0,
-      "percentDelta": -3.23785803237858,
+      "delta": -75.0,
+      "percentDelta": -3.117206982543641,
       "direction": "crowd_premium"
     },
     {
@@ -3013,55 +3013,55 @@
     {
       "name": "Jeremiyah Love",
       "playerId": 1934,
-      "crowdValue": 6214.0,
+      "crowdValue": 6217.0,
       "tradesValue": 6216.0,
-      "delta": 2.0,
-      "percentDelta": 0.0321853878339234,
-      "direction": "trade_premium"
+      "delta": -1.0,
+      "percentDelta": -0.016084928422068524,
+      "direction": "crowd_premium"
     },
     {
       "name": "Jadarian Price",
       "playerId": 1935,
-      "crowdValue": 4056.0,
+      "crowdValue": 4053.0,
       "tradesValue": 3603.0,
-      "delta": -453.0,
-      "percentDelta": -11.168639053254438,
+      "delta": -450.0,
+      "percentDelta": -11.102886750555143,
       "direction": "crowd_premium"
     },
     {
       "name": "Emmett Johnson",
       "playerId": 1936,
-      "crowdValue": 4532.0,
-      "tradesValue": 3865.0,
-      "delta": -667.0,
-      "percentDelta": -14.71756398940865,
+      "crowdValue": 4520.0,
+      "tradesValue": 3857.0,
+      "delta": -663.0,
+      "percentDelta": -14.668141592920353,
       "direction": "crowd_premium"
     },
     {
       "name": "Seth McGowan",
       "playerId": 1937,
-      "crowdValue": 2697.0,
+      "crowdValue": 2706.0,
       "tradesValue": 2193.0,
-      "delta": -504.0,
-      "percentDelta": -18.687430478309235,
+      "delta": -513.0,
+      "percentDelta": -18.957871396895786,
       "direction": "crowd_premium"
     },
     {
       "name": "Nicholas Singleton",
       "playerId": 1938,
-      "crowdValue": 2425.0,
+      "crowdValue": 2428.0,
       "tradesValue": 2175.0,
-      "delta": -250.0,
-      "percentDelta": -10.309278350515463,
+      "delta": -253.0,
+      "percentDelta": -10.420098846787479,
       "direction": "crowd_premium"
     },
     {
       "name": "Jonah Coleman",
       "playerId": 1939,
-      "crowdValue": 5532.0,
+      "crowdValue": 5530.0,
       "tradesValue": 5101.0,
-      "delta": -431.0,
-      "percentDelta": -7.791033984092552,
+      "delta": -429.0,
+      "percentDelta": -7.757685352622061,
       "direction": "crowd_premium"
     },
     {
@@ -3085,19 +3085,19 @@
     {
       "name": "Mike Washington Jr.",
       "playerId": 1944,
-      "crowdValue": 2932.0,
+      "crowdValue": 2964.0,
       "tradesValue": 2581.0,
-      "delta": -351.0,
-      "percentDelta": -11.971350613915416,
+      "delta": -383.0,
+      "percentDelta": -12.921727395411606,
       "direction": "crowd_premium"
     },
     {
       "name": "Kaelon Black",
       "playerId": 1947,
-      "crowdValue": 3237.0,
+      "crowdValue": 3234.0,
       "tradesValue": 2800.0,
-      "delta": -437.0,
-      "percentDelta": -13.500154464009887,
+      "delta": -434.0,
+      "percentDelta": -13.41991341991342,
       "direction": "crowd_premium"
     },
     {
@@ -3130,46 +3130,46 @@
     {
       "name": "Carnell Tate",
       "playerId": 1959,
-      "crowdValue": 6523.0,
+      "crowdValue": 6517.0,
       "tradesValue": 6030.0,
-      "delta": -493.0,
-      "percentDelta": -7.557872144718687,
+      "delta": -487.0,
+      "percentDelta": -7.472763541506828,
       "direction": "crowd_premium"
     },
     {
       "name": "Jordyn Tyson",
       "playerId": 1960,
-      "crowdValue": 5154.0,
+      "crowdValue": 5157.0,
       "tradesValue": 4778.0,
-      "delta": -376.0,
-      "percentDelta": -7.2953046177726035,
+      "delta": -379.0,
+      "percentDelta": -7.349234050804732,
       "direction": "crowd_premium"
     },
     {
       "name": "Makai Lemon",
       "playerId": 1961,
-      "crowdValue": 4519.0,
+      "crowdValue": 4531.0,
       "tradesValue": 3976.0,
-      "delta": -543.0,
-      "percentDelta": -12.015932728479752,
+      "delta": -555.0,
+      "percentDelta": -12.24895166629883,
       "direction": "crowd_premium"
     },
     {
       "name": "Denzel Boston",
       "playerId": 1962,
-      "crowdValue": 4796.0,
+      "crowdValue": 4785.0,
       "tradesValue": 3930.0,
-      "delta": -866.0,
-      "percentDelta": -18.05671392827356,
+      "delta": -855.0,
+      "percentDelta": -17.86833855799373,
       "direction": "crowd_premium"
     },
     {
       "name": "KC Concepcion",
       "playerId": 1963,
-      "crowdValue": 5274.0,
+      "crowdValue": 5276.0,
       "tradesValue": 4611.0,
-      "delta": -663.0,
-      "percentDelta": -12.571103526734925,
+      "delta": -665.0,
+      "percentDelta": -12.604245640636847,
       "direction": "crowd_premium"
     },
     {
@@ -3184,19 +3184,19 @@
     {
       "name": "Germie Bernard",
       "playerId": 1965,
-      "crowdValue": 3386.0,
+      "crowdValue": 3390.0,
       "tradesValue": 2932.0,
-      "delta": -454.0,
-      "percentDelta": -13.40815121086828,
+      "delta": -458.0,
+      "percentDelta": -13.510324483775813,
       "direction": "crowd_premium"
     },
     {
       "name": "CJ Daniels",
       "playerId": 1966,
-      "crowdValue": 1582.0,
+      "crowdValue": 1585.0,
       "tradesValue": 1237.0,
-      "delta": -345.0,
-      "percentDelta": -21.807838179519596,
+      "delta": -348.0,
+      "percentDelta": -21.95583596214511,
       "direction": "crowd_premium"
     },
     {
@@ -3211,10 +3211,10 @@
     {
       "name": "Chris Bell",
       "playerId": 1968,
-      "crowdValue": 2995.0,
+      "crowdValue": 2983.0,
       "tradesValue": 2421.0,
-      "delta": -574.0,
-      "percentDelta": -19.165275459098496,
+      "delta": -562.0,
+      "percentDelta": -18.84009386523634,
       "direction": "crowd_premium"
     },
     {
@@ -3247,10 +3247,10 @@
     {
       "name": "Deion Burks",
       "playerId": 1972,
-      "crowdValue": 1520.0,
+      "crowdValue": 1517.0,
       "tradesValue": 1373.0,
-      "delta": -147.0,
-      "percentDelta": -9.671052631578947,
+      "delta": -144.0,
+      "percentDelta": -9.492419248516809,
       "direction": "crowd_premium"
     },
     {
@@ -3265,37 +3265,37 @@
     {
       "name": "Antonio Williams",
       "playerId": 1974,
-      "crowdValue": 4155.0,
+      "crowdValue": 4152.0,
       "tradesValue": 3378.0,
-      "delta": -777.0,
-      "percentDelta": -18.700361010830324,
+      "delta": -774.0,
+      "percentDelta": -18.641618497109828,
       "direction": "crowd_premium"
     },
     {
       "name": "De'Zhaun Stribling",
       "playerId": 1976,
-      "crowdValue": 3421.0,
+      "crowdValue": 3422.0,
       "tradesValue": 3068.0,
-      "delta": -353.0,
-      "percentDelta": -10.318620286465945,
+      "delta": -354.0,
+      "percentDelta": -10.344827586206897,
       "direction": "crowd_premium"
     },
     {
       "name": "Ja'Kobi Lane",
       "playerId": 1979,
-      "crowdValue": 2978.0,
+      "crowdValue": 2975.0,
       "tradesValue": 2587.0,
-      "delta": -391.0,
-      "percentDelta": -13.129617192746808,
+      "delta": -388.0,
+      "percentDelta": -13.042016806722689,
       "direction": "crowd_premium"
     },
     {
       "name": "Cyrus Allen",
       "playerId": 1980,
-      "crowdValue": 2582.0,
+      "crowdValue": 2579.0,
       "tradesValue": 2032.0,
-      "delta": -550.0,
-      "percentDelta": -21.30131680867545,
+      "delta": -547.0,
+      "percentDelta": -21.209771229158587,
       "direction": "crowd_premium"
     },
     {
@@ -3319,10 +3319,10 @@
     {
       "name": "Zavion Thomas",
       "playerId": 1983,
-      "crowdValue": 2238.0,
+      "crowdValue": 2241.0,
       "tradesValue": 1830.0,
-      "delta": -408.0,
-      "percentDelta": -18.230563002680967,
+      "delta": -411.0,
+      "percentDelta": -18.340026773761714,
       "direction": "crowd_premium"
     },
     {
@@ -3346,10 +3346,10 @@
     {
       "name": "Kevin Coleman",
       "playerId": 1990,
-      "crowdValue": 2159.0,
+      "crowdValue": 2162.0,
       "tradesValue": 1886.0,
-      "delta": -273.0,
-      "percentDelta": -12.644742936544699,
+      "delta": -276.0,
+      "percentDelta": -12.76595744680851,
       "direction": "crowd_premium"
     },
     {
@@ -3382,10 +3382,10 @@
     {
       "name": "Barion Brown",
       "playerId": 2003,
-      "crowdValue": 1390.0,
+      "crowdValue": 1387.0,
       "tradesValue": 1253.0,
-      "delta": -137.0,
-      "percentDelta": -9.85611510791367,
+      "delta": -134.0,
+      "percentDelta": -9.66113914924297,
       "direction": "crowd_premium"
     },
     {
@@ -3400,28 +3400,28 @@
     {
       "name": "Kenyon Sadiq",
       "playerId": 2005,
-      "crowdValue": 4845.0,
+      "crowdValue": 4842.0,
       "tradesValue": 4424.0,
-      "delta": -421.0,
-      "percentDelta": -8.68937048503612,
+      "delta": -418.0,
+      "percentDelta": -8.632796365138374,
       "direction": "crowd_premium"
     },
     {
       "name": "Eli Stowers",
       "playerId": 2006,
-      "crowdValue": 3550.0,
+      "crowdValue": 3544.0,
       "tradesValue": 3391.0,
-      "delta": -159.0,
-      "percentDelta": -4.47887323943662,
+      "delta": -153.0,
+      "percentDelta": -4.317155756207676,
       "direction": "crowd_premium"
     },
     {
       "name": "Jack Endries",
       "playerId": 2007,
-      "crowdValue": 1873.0,
-      "tradesValue": 1404.0,
-      "delta": -469.0,
-      "percentDelta": -25.040042712226374,
+      "crowdValue": 1871.0,
+      "tradesValue": 1405.0,
+      "delta": -466.0,
+      "percentDelta": -24.906467129877072,
       "direction": "crowd_premium"
     },
     {
@@ -3436,82 +3436,82 @@
     {
       "name": "Max Klare",
       "playerId": 2009,
-      "crowdValue": 2967.0,
+      "crowdValue": 2964.0,
       "tradesValue": 2694.0,
-      "delta": -273.0,
-      "percentDelta": -9.201213346814964,
+      "delta": -270.0,
+      "percentDelta": -9.109311740890687,
       "direction": "crowd_premium"
     },
     {
       "name": "Justin Joly",
       "playerId": 2010,
-      "crowdValue": 1749.0,
-      "tradesValue": 2313.0,
-      "delta": 564.0,
-      "percentDelta": 32.24699828473413,
+      "crowdValue": 1743.0,
+      "tradesValue": 2314.0,
+      "delta": 571.0,
+      "percentDelta": 32.759609868043604,
       "direction": "trade_premium"
     },
     {
       "name": "Sam Roush",
       "playerId": 2011,
-      "crowdValue": 2376.0,
+      "crowdValue": 2373.0,
       "tradesValue": 2233.0,
-      "delta": -143.0,
-      "percentDelta": -6.018518518518518,
+      "delta": -140.0,
+      "percentDelta": -5.899705014749262,
       "direction": "crowd_premium"
     },
     {
       "name": "Oscar Delp",
       "playerId": 2013,
-      "crowdValue": 2374.0,
+      "crowdValue": 2373.0,
       "tradesValue": 2526.0,
-      "delta": 152.0,
-      "percentDelta": 6.402695871946082,
+      "delta": 153.0,
+      "percentDelta": 6.447534766118837,
       "direction": "trade_premium"
     },
     {
       "name": "Nate Boerkircher",
       "playerId": 2014,
-      "crowdValue": 2142.0,
+      "crowdValue": 2145.0,
       "tradesValue": 1184.0,
-      "delta": -958.0,
-      "percentDelta": -44.724556489262376,
+      "delta": -961.0,
+      "percentDelta": -44.8018648018648,
       "direction": "crowd_premium"
     },
     {
       "name": "Marlin Klein",
       "playerId": 2015,
-      "crowdValue": 1950.0,
+      "crowdValue": 1951.0,
       "tradesValue": 1712.0,
-      "delta": -238.0,
-      "percentDelta": -12.205128205128204,
+      "delta": -239.0,
+      "percentDelta": -12.250128139415684,
       "direction": "crowd_premium"
     },
     {
       "name": "Caleb Douglas",
       "playerId": 2016,
-      "crowdValue": 3737.0,
+      "crowdValue": 3741.0,
       "tradesValue": 3156.0,
-      "delta": -581.0,
-      "percentDelta": -15.547230398715547,
+      "delta": -585.0,
+      "percentDelta": -15.637530072173217,
       "direction": "crowd_premium"
     },
     {
       "name": "Will Kacmarek",
       "playerId": 2017,
-      "crowdValue": 1693.0,
-      "tradesValue": 1355.0,
-      "delta": -338.0,
-      "percentDelta": -19.964559952746605,
+      "crowdValue": 1696.0,
+      "tradesValue": 1354.0,
+      "delta": -342.0,
+      "percentDelta": -20.16509433962264,
       "direction": "crowd_premium"
     },
     {
       "name": "Eli Raridon",
       "playerId": 2018,
-      "crowdValue": 3819.0,
-      "tradesValue": 3560.0,
-      "delta": -259.0,
-      "percentDelta": -6.781880073317622,
+      "crowdValue": 3812.0,
+      "tradesValue": 3561.0,
+      "delta": -251.0,
+      "percentDelta": -6.584470094438615,
       "direction": "crowd_premium"
     },
     {
@@ -3535,19 +3535,19 @@
     {
       "name": "Josh Cuevas",
       "playerId": 2025,
-      "crowdValue": 2051.0,
-      "tradesValue": 1277.0,
-      "delta": -774.0,
-      "percentDelta": -37.73768893222818,
+      "crowdValue": 2054.0,
+      "tradesValue": 1276.0,
+      "delta": -778.0,
+      "percentDelta": -37.877312560856865,
       "direction": "crowd_premium"
     },
     {
       "name": "Adam Randall",
       "playerId": 2026,
-      "crowdValue": 1723.0,
+      "crowdValue": 1726.0,
       "tradesValue": 1947.0,
-      "delta": 224.0,
-      "percentDelta": 13.000580383052815,
+      "delta": 221.0,
+      "percentDelta": 12.804171494785631,
       "direction": "trade_premium"
     },
     {
@@ -3625,37 +3625,37 @@
     {
       "name": "2029 Early 1st",
       "playerId": 2126,
-      "crowdValue": 4839.0,
-      "tradesValue": 3977.0,
-      "delta": -862.0,
-      "percentDelta": -17.813597850795617,
+      "crowdValue": 4845.0,
+      "tradesValue": 3985.0,
+      "delta": -860.0,
+      "percentDelta": -17.750257997936018,
       "direction": "crowd_premium"
     },
     {
       "name": "2029 Mid 1st",
       "playerId": 2127,
-      "crowdValue": 4550.0,
+      "crowdValue": 4546.0,
       "tradesValue": 3739.0,
-      "delta": -811.0,
-      "percentDelta": -17.824175824175825,
+      "delta": -807.0,
+      "percentDelta": -17.751869775626925,
       "direction": "crowd_premium"
     },
     {
       "name": "2029 Late 1st",
       "playerId": 2128,
-      "crowdValue": 4094.0,
-      "tradesValue": 3364.0,
-      "delta": -730.0,
-      "percentDelta": -17.83097215437225,
+      "crowdValue": 4105.0,
+      "tradesValue": 3376.0,
+      "delta": -729.0,
+      "percentDelta": -17.758830694275275,
       "direction": "crowd_premium"
     },
     {
       "name": "2029 Early 2nd",
       "playerId": 2129,
-      "crowdValue": 3139.0,
-      "tradesValue": 2723.0,
+      "crowdValue": 3145.0,
+      "tradesValue": 2729.0,
       "delta": -416.0,
-      "percentDelta": -13.252628225549538,
+      "percentDelta": -13.227344992050874,
       "direction": "crowd_premium"
     },
     {
@@ -3670,10 +3670,10 @@
     {
       "name": "2029 Late 2nd",
       "playerId": 2131,
-      "crowdValue": 2726.0,
-      "tradesValue": 2365.0,
-      "delta": -361.0,
-      "percentDelta": -13.242846661775495,
+      "crowdValue": 2730.0,
+      "tradesValue": 2368.0,
+      "delta": -362.0,
+      "percentDelta": -13.260073260073261,
       "direction": "crowd_premium"
     },
     {
@@ -3706,28 +3706,28 @@
     {
       "name": "2029 Early 4th",
       "playerId": 2135,
-      "crowdValue": 1662.0,
-      "tradesValue": 1882.0,
-      "delta": 220.0,
-      "percentDelta": 13.237063778580024,
+      "crowdValue": 1665.0,
+      "tradesValue": 1881.0,
+      "delta": 216.0,
+      "percentDelta": 12.972972972972974,
       "direction": "trade_premium"
     },
     {
       "name": "2029 Mid 4th",
       "playerId": 2136,
-      "crowdValue": 1422.0,
+      "crowdValue": 1425.0,
       "tradesValue": 1610.0,
-      "delta": 188.0,
-      "percentDelta": 13.220815752461323,
+      "delta": 185.0,
+      "percentDelta": 12.982456140350877,
       "direction": "trade_premium"
     },
     {
       "name": "2029 Late 4th",
       "playerId": 2137,
       "crowdValue": 1233.0,
-      "tradesValue": 1396.0,
-      "delta": 163.0,
-      "percentDelta": 13.21978913219789,
+      "tradesValue": 1393.0,
+      "delta": 160.0,
+      "percentDelta": 12.9764801297648,
       "direction": "trade_premium"
     },
     {
@@ -3742,10 +3742,10 @@
     {
       "name": "Baker Mayfield",
       "playerId": 215,
-      "crowdValue": 3539.0,
+      "crowdValue": 3544.0,
       "tradesValue": 3728.0,
-      "delta": 189.0,
-      "percentDelta": 5.340491664311953,
+      "delta": 184.0,
+      "percentDelta": 5.191873589164786,
       "direction": "trade_premium"
     },
     {
@@ -3769,19 +3769,19 @@
     {
       "name": "DK Metcalf",
       "playerId": 224,
-      "crowdValue": 2746.0,
+      "crowdValue": 2743.0,
       "tradesValue": 2748.0,
-      "delta": 2.0,
-      "percentDelta": 0.07283321194464676,
+      "delta": 5.0,
+      "percentDelta": 0.18228217280349981,
       "direction": "trade_premium"
     },
     {
       "name": "Courtland Sutton",
       "playerId": 226,
-      "crowdValue": 1930.0,
+      "crowdValue": 1927.0,
       "tradesValue": 2164.0,
-      "delta": 234.0,
-      "percentDelta": 12.124352331606218,
+      "delta": 237.0,
+      "percentDelta": 12.298910223144786,
       "direction": "trade_premium"
     },
     {
@@ -3805,10 +3805,10 @@
     {
       "name": "Aaron Rodgers",
       "playerId": 235,
-      "crowdValue": 780.0,
+      "crowdValue": 783.0,
       "tradesValue": 2147.0,
-      "delta": 1367.0,
-      "percentDelta": 175.25641025641025,
+      "delta": 1364.0,
+      "percentDelta": 174.20178799489145,
       "direction": "trade_premium"
     },
     {
@@ -3823,19 +3823,19 @@
     {
       "name": "Noah Fant",
       "playerId": 243,
-      "crowdValue": 1747.0,
-      "tradesValue": 2143.0,
-      "delta": 396.0,
-      "percentDelta": 22.667429879793932,
+      "crowdValue": 1750.0,
+      "tradesValue": 2142.0,
+      "delta": 392.0,
+      "percentDelta": 22.400000000000002,
       "direction": "trade_premium"
     },
     {
       "name": "T.J. Hockenson",
       "playerId": 247,
-      "crowdValue": 3852.0,
+      "crowdValue": 3859.0,
       "tradesValue": 4158.0,
-      "delta": 306.0,
-      "percentDelta": 7.943925233644859,
+      "delta": 299.0,
+      "percentDelta": 7.7481212749416954,
       "direction": "trade_premium"
     },
     {
@@ -3850,19 +3850,19 @@
     {
       "name": "Deshaun Watson",
       "playerId": 261,
-      "crowdValue": 1422.0,
+      "crowdValue": 1419.0,
       "tradesValue": 2793.0,
-      "delta": 1371.0,
-      "percentDelta": 96.41350210970464,
+      "delta": 1374.0,
+      "percentDelta": 96.82875264270614,
       "direction": "trade_premium"
     },
     {
       "name": "Stefon Diggs",
       "playerId": 262,
-      "crowdValue": 2678.0,
-      "tradesValue": 2644.0,
-      "delta": -34.0,
-      "percentDelta": -1.2696041822255415,
+      "crowdValue": 2672.0,
+      "tradesValue": 2645.0,
+      "delta": -27.0,
+      "percentDelta": -1.0104790419161676,
       "direction": "crowd_premium"
     },
     {
@@ -3886,64 +3886,64 @@
     {
       "name": "James Conner",
       "playerId": 268,
-      "crowdValue": 689.0,
+      "crowdValue": 686.0,
       "tradesValue": 1776.0,
-      "delta": 1087.0,
-      "percentDelta": 157.76487663280116,
+      "delta": 1090.0,
+      "percentDelta": 158.89212827988337,
       "direction": "trade_premium"
     },
     {
       "name": "Patrick Mahomes",
       "playerId": 272,
-      "crowdValue": 6254.0,
+      "crowdValue": 6249.0,
       "tradesValue": 6400.0,
-      "delta": 146.0,
-      "percentDelta": 2.3345059162136232,
+      "delta": 151.0,
+      "percentDelta": 2.4163866218594974,
       "direction": "trade_premium"
     },
     {
       "name": "Mike Evans",
       "playerId": 275,
-      "crowdValue": 3160.0,
+      "crowdValue": 3157.0,
       "tradesValue": 3193.0,
-      "delta": 33.0,
-      "percentDelta": 1.0443037974683544,
+      "delta": 36.0,
+      "percentDelta": 1.1403230915426037,
       "direction": "trade_premium"
     },
     {
       "name": "Davante Adams",
       "playerId": 277,
-      "crowdValue": 3072.0,
+      "crowdValue": 3071.0,
       "tradesValue": 3132.0,
-      "delta": 60.0,
-      "percentDelta": 1.953125,
+      "delta": 61.0,
+      "percentDelta": 1.9863236730706608,
       "direction": "trade_premium"
     },
     {
       "name": "Alvin Kamara",
       "playerId": 282,
-      "crowdValue": 1666.0,
+      "crowdValue": 1663.0,
       "tradesValue": 2046.0,
-      "delta": 380.0,
-      "percentDelta": 22.809123649459785,
+      "delta": 383.0,
+      "percentDelta": 23.030667468430547,
       "direction": "trade_premium"
     },
     {
       "name": "Christian McCaffrey",
       "playerId": 283,
-      "crowdValue": 5430.0,
+      "crowdValue": 5427.0,
       "tradesValue": 5598.0,
-      "delta": 168.0,
-      "percentDelta": 3.0939226519337018,
+      "delta": 171.0,
+      "percentDelta": 3.150912106135987,
       "direction": "trade_premium"
     },
     {
       "name": "Tyreek Hill",
       "playerId": 286,
-      "crowdValue": 653.0,
+      "crowdValue": 650.0,
       "tradesValue": 2044.0,
-      "delta": 1391.0,
-      "percentDelta": 213.01684532924963,
+      "delta": 1394.0,
+      "percentDelta": 214.46153846153848,
       "direction": "trade_premium"
     },
     {
@@ -3967,10 +3967,10 @@
     {
       "name": "Derrick Henry",
       "playerId": 296,
-      "crowdValue": 3391.0,
+      "crowdValue": 3394.0,
       "tradesValue": 3711.0,
-      "delta": 320.0,
-      "percentDelta": 9.436744323208494,
+      "delta": 317.0,
+      "percentDelta": 9.340011785503831,
       "direction": "trade_premium"
     },
     {
@@ -3985,10 +3985,10 @@
     {
       "name": "Chris Godwin",
       "playerId": 299,
-      "crowdValue": 1943.0,
+      "crowdValue": 1946.0,
       "tradesValue": 2102.0,
-      "delta": 159.0,
-      "percentDelta": 8.183221821924858,
+      "delta": 156.0,
+      "percentDelta": 8.016443987667008,
       "direction": "trade_premium"
     },
     {
@@ -4012,37 +4012,37 @@
     {
       "name": "D.J. Moore",
       "playerId": 304,
-      "crowdValue": 3443.0,
+      "crowdValue": 3468.0,
       "tradesValue": 3469.0,
-      "delta": 26.0,
-      "percentDelta": 0.7551553877432472,
+      "delta": 1.0,
+      "percentDelta": 0.02883506343713956,
       "direction": "trade_premium"
     },
     {
       "name": "Cooper Kupp",
       "playerId": 310,
-      "crowdValue": 1363.0,
+      "crowdValue": 1366.0,
       "tradesValue": 1820.0,
-      "delta": 457.0,
-      "percentDelta": 33.52898019075569,
+      "delta": 454.0,
+      "percentDelta": 33.23572474377745,
       "direction": "trade_premium"
     },
     {
       "name": "Terry McLaurin",
       "playerId": 328,
-      "crowdValue": 2631.0,
+      "crowdValue": 2628.0,
       "tradesValue": 2371.0,
-      "delta": -260.0,
-      "percentDelta": -9.882174078297226,
+      "delta": -257.0,
+      "percentDelta": -9.779299847792998,
       "direction": "crowd_premium"
     },
     {
       "name": "Drew Lock",
       "playerId": 33,
-      "crowdValue": 2334.0,
+      "crowdValue": 2330.0,
       "tradesValue": 2097.0,
-      "delta": -237.0,
-      "percentDelta": -10.154241645244216,
+      "delta": -233.0,
+      "percentDelta": -10.0,
       "direction": "crowd_premium"
     },
     {
@@ -4057,19 +4057,19 @@
     {
       "name": "Sam Darnold",
       "playerId": 331,
-      "crowdValue": 3609.0,
+      "crowdValue": 3610.0,
       "tradesValue": 3715.0,
-      "delta": 106.0,
-      "percentDelta": 2.9371016902188973,
+      "delta": 105.0,
+      "percentDelta": 2.9085872576177287,
       "direction": "trade_premium"
     },
     {
       "name": "Tony Pollard",
       "playerId": 344,
-      "crowdValue": 3415.0,
+      "crowdValue": 3412.0,
       "tradesValue": 3500.0,
-      "delta": 85.0,
-      "percentDelta": 2.4890190336749636,
+      "delta": 88.0,
+      "percentDelta": 2.5791324736225087,
       "direction": "trade_premium"
     },
     {
@@ -4084,19 +4084,19 @@
     {
       "name": "Matthew Stafford",
       "playerId": 356,
-      "crowdValue": 3009.0,
+      "crowdValue": 3012.0,
       "tradesValue": 3202.0,
-      "delta": 193.0,
-      "percentDelta": 6.414091060152876,
+      "delta": 190.0,
+      "percentDelta": 6.308100929614874,
       "direction": "trade_premium"
     },
     {
       "name": "Josh Allen",
       "playerId": 365,
-      "crowdValue": 9444.0,
+      "crowdValue": 9443.0,
       "tradesValue": 8632.0,
-      "delta": -812.0,
-      "percentDelta": -8.598051673019908,
+      "delta": -811.0,
+      "percentDelta": -8.588372339298951,
       "direction": "crowd_premium"
     },
     {
@@ -4120,10 +4120,10 @@
     {
       "name": "Dak Prescott",
       "playerId": 371,
-      "crowdValue": 5192.0,
+      "crowdValue": 5180.0,
       "tradesValue": 5400.0,
-      "delta": 208.0,
-      "percentDelta": 4.006163328197227,
+      "delta": 220.0,
+      "percentDelta": 4.247104247104247,
       "direction": "trade_premium"
     },
     {
@@ -4138,28 +4138,28 @@
     {
       "name": "Kyler Murray",
       "playerId": 379,
-      "crowdValue": 2311.0,
+      "crowdValue": 2314.0,
       "tradesValue": 2644.0,
-      "delta": 333.0,
-      "percentDelta": 14.409346603202078,
+      "delta": 330.0,
+      "percentDelta": 14.261019878997407,
       "direction": "trade_premium"
     },
     {
       "name": "Dallas Goedert",
       "playerId": 382,
-      "crowdValue": 2889.0,
+      "crowdValue": 2893.0,
       "tradesValue": 3231.0,
-      "delta": 342.0,
-      "percentDelta": 11.838006230529595,
+      "delta": 338.0,
+      "percentDelta": 11.683373660559973,
       "direction": "trade_premium"
     },
     {
       "name": "Deebo Samuel",
       "playerId": 383,
-      "crowdValue": 2701.0,
+      "crowdValue": 2707.0,
       "tradesValue": 2572.0,
-      "delta": -129.0,
-      "percentDelta": -4.776008885597927,
+      "delta": -135.0,
+      "percentDelta": -4.987070557813078,
       "direction": "crowd_premium"
     },
     {
@@ -4174,19 +4174,19 @@
     {
       "name": "Jared Goff",
       "playerId": 388,
-      "crowdValue": 4825.0,
+      "crowdValue": 4831.0,
       "tradesValue": 5110.0,
-      "delta": 285.0,
-      "percentDelta": 5.9067357512953365,
+      "delta": 279.0,
+      "percentDelta": 5.775201821569033,
       "direction": "trade_premium"
     },
     {
       "name": "Kirk Cousins",
       "playerId": 396,
-      "crowdValue": 2987.0,
+      "crowdValue": 2990.0,
       "tradesValue": 3156.0,
-      "delta": 169.0,
-      "percentDelta": 5.657850686307332,
+      "delta": 166.0,
+      "percentDelta": 5.551839464882943,
       "direction": "trade_premium"
     },
     {
@@ -4273,19 +4273,19 @@
     {
       "name": "Justin Jefferson",
       "playerId": 542,
-      "crowdValue": 6787.0,
+      "crowdValue": 6790.0,
       "tradesValue": 6838.0,
-      "delta": 51.0,
-      "percentDelta": 0.7514365699130691,
+      "delta": 48.0,
+      "percentDelta": 0.7069219440353461,
       "direction": "trade_premium"
     },
     {
       "name": "Tee Higgins",
       "playerId": 543,
-      "crowdValue": 5629.0,
+      "crowdValue": 5626.0,
       "tradesValue": 5342.0,
-      "delta": -287.0,
-      "percentDelta": -5.0985965535619115,
+      "delta": -284.0,
+      "percentDelta": -5.047991468183434,
       "direction": "crowd_premium"
     },
     {
@@ -4300,19 +4300,19 @@
     {
       "name": "CeeDee Lamb",
       "playerId": 546,
-      "crowdValue": 7428.0,
+      "crowdValue": 7432.0,
       "tradesValue": 7367.0,
-      "delta": -61.0,
-      "percentDelta": -0.8212170166935918,
+      "delta": -65.0,
+      "percentDelta": -0.8745963401506996,
       "direction": "crowd_premium"
     },
     {
       "name": "Rico Dowdle",
       "playerId": 555,
-      "crowdValue": 2500.0,
+      "crowdValue": 2497.0,
       "tradesValue": 2367.0,
-      "delta": -133.0,
-      "percentDelta": -5.319999999999999,
+      "delta": -130.0,
+      "percentDelta": -5.206247496996395,
       "direction": "crowd_premium"
     },
     {
@@ -4327,10 +4327,10 @@
     {
       "name": "Colby Parkinson",
       "playerId": 565,
-      "crowdValue": 2501.0,
+      "crowdValue": 2509.0,
       "tradesValue": 2560.0,
-      "delta": 59.0,
-      "percentDelta": 2.3590563774490203,
+      "delta": 51.0,
+      "percentDelta": 2.0326823435631725,
       "direction": "trade_premium"
     },
     {
@@ -4345,10 +4345,10 @@
     {
       "name": "Cole Kmet",
       "playerId": 569,
-      "crowdValue": 2456.0,
+      "crowdValue": 2460.0,
       "tradesValue": 2488.0,
-      "delta": 32.0,
-      "percentDelta": 1.3029315960912053,
+      "delta": 28.0,
+      "percentDelta": 1.1382113821138211,
       "direction": "trade_premium"
     },
     {
@@ -4363,37 +4363,37 @@
     {
       "name": "Jauan Jennings",
       "playerId": 576,
-      "crowdValue": 1114.0,
+      "crowdValue": 1111.0,
       "tradesValue": 2061.0,
-      "delta": 947.0,
-      "percentDelta": 85.00897666068222,
+      "delta": 950.0,
+      "percentDelta": 85.5085508550855,
       "direction": "trade_premium"
     },
     {
       "name": "Jalen Hurts",
       "playerId": 595,
-      "crowdValue": 4538.0,
+      "crowdValue": 4543.0,
       "tradesValue": 4480.0,
-      "delta": -58.0,
-      "percentDelta": -1.27809607756721,
+      "delta": -63.0,
+      "percentDelta": -1.386748844375963,
       "direction": "crowd_premium"
     },
     {
       "name": "Jordan Love",
       "playerId": 596,
-      "crowdValue": 6233.0,
+      "crowdValue": 6238.0,
       "tradesValue": 6144.0,
-      "delta": -89.0,
-      "percentDelta": -1.427883844055832,
+      "delta": -94.0,
+      "percentDelta": -1.5068932350112216,
       "direction": "crowd_premium"
     },
     {
       "name": "Justin Herbert",
       "playerId": 599,
-      "crowdValue": 4976.0,
+      "crowdValue": 4970.0,
       "tradesValue": 4893.0,
-      "delta": -83.0,
-      "percentDelta": -1.6680064308681672,
+      "delta": -77.0,
+      "percentDelta": -1.5492957746478873,
       "direction": "crowd_premium"
     },
     {
@@ -4426,28 +4426,28 @@
     {
       "name": "Olamide Zaccheaus",
       "playerId": 609,
-      "crowdValue": 899.0,
+      "crowdValue": 902.0,
       "tradesValue": 1301.0,
-      "delta": 402.0,
-      "percentDelta": 44.71635150166852,
+      "delta": 399.0,
+      "percentDelta": 44.2350332594235,
       "direction": "trade_premium"
     },
     {
       "name": "Tyler Huntley",
       "playerId": 618,
-      "crowdValue": 1347.0,
+      "crowdValue": 1353.0,
       "tradesValue": 1927.0,
-      "delta": 580.0,
-      "percentDelta": 43.05864884929473,
+      "delta": 574.0,
+      "percentDelta": 42.42424242424242,
       "direction": "trade_premium"
     },
     {
       "name": "Jonathan Taylor",
       "playerId": 634,
-      "crowdValue": 5590.0,
+      "crowdValue": 5585.0,
       "tradesValue": 5507.0,
-      "delta": -83.0,
-      "percentDelta": -1.4847942754919499,
+      "delta": -78.0,
+      "percentDelta": -1.396598030438675,
       "direction": "crowd_premium"
     },
     {
@@ -4462,28 +4462,28 @@
     {
       "name": "D'Andre Swift",
       "playerId": 639,
-      "crowdValue": 4545.0,
+      "crowdValue": 4542.0,
       "tradesValue": 4386.0,
-      "delta": -159.0,
-      "percentDelta": -3.498349834983498,
+      "delta": -156.0,
+      "percentDelta": -3.4346103038309117,
       "direction": "crowd_premium"
     },
     {
       "name": "Geno Smith",
       "playerId": 671,
-      "crowdValue": 2412.0,
+      "crowdValue": 2418.0,
       "tradesValue": 2640.0,
-      "delta": 228.0,
-      "percentDelta": 9.45273631840796,
+      "delta": 222.0,
+      "percentDelta": 9.181141439205955,
       "direction": "trade_premium"
     },
     {
       "name": "Mack Hollins",
       "playerId": 767,
-      "crowdValue": 1497.0,
+      "crowdValue": 1500.0,
       "tradesValue": 1549.0,
-      "delta": 52.0,
-      "percentDelta": 3.473613894455578,
+      "delta": 49.0,
+      "percentDelta": 3.266666666666666,
       "direction": "trade_premium"
     },
     {
@@ -4498,10 +4498,10 @@
     {
       "name": "Kalif Raymond",
       "playerId": 822,
-      "crowdValue": 1353.0,
+      "crowdValue": 1356.0,
       "tradesValue": 1777.0,
-      "delta": 424.0,
-      "percentDelta": 31.337767923133775,
+      "delta": 421.0,
+      "percentDelta": 31.047197640117997,
       "direction": "trade_premium"
     },
     {
@@ -4516,19 +4516,19 @@
     {
       "name": "Daniel Jones",
       "playerId": 87,
-      "crowdValue": 1967.0,
+      "crowdValue": 1955.0,
       "tradesValue": 2351.0,
-      "delta": 384.0,
-      "percentDelta": 19.522114895780376,
+      "delta": 396.0,
+      "percentDelta": 20.255754475703323,
       "direction": "trade_premium"
     },
     {
       "name": "Dawson Knox",
       "playerId": 88,
-      "crowdValue": 2052.0,
+      "crowdValue": 2053.0,
       "tradesValue": 2474.0,
-      "delta": 422.0,
-      "percentDelta": 20.56530214424951,
+      "delta": 421.0,
+      "percentDelta": 20.506575742815393,
       "direction": "trade_premium"
     },
     {
