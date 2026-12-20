@@ -1,21 +1,21 @@
 {
-  "computedAt": "2026-12-20T05:45:01.644604+00:00",
+  "computedAt": "2026-12-20T12:58:02.830533+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.7625,
+      "championshipOdds": 0.755,
       "finalsOdds": 1.0,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.24,
+      "expectedFinish": 1.25,
       "contenderTier": "Favorite"
     },
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
-      "championshipOdds": 0.2375,
-      "finalsOdds": 0.9995,
+      "championshipOdds": 0.245,
+      "finalsOdds": 0.999,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
       "expectedFinish": 1.76,
@@ -25,10 +25,10 @@
       "ownerId": "1012114412049731584",
       "displayName": "Joey",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0005,
-      "semifinalOdds": 0.9615,
+      "finalsOdds": 0.001,
+      "semifinalOdds": 0.976,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.12,
+      "expectedFinish": 3.07,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -36,9 +36,9 @@
       "displayName": "Kich",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0385,
+      "semifinalOdds": 0.024,
       "playoffOdds": 1.0,
-      "expectedFinish": 5.88,
+      "expectedFinish": 5.93,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -46,7 +46,7 @@
       "displayName": "Eric",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.995,
+      "semifinalOdds": 0.9955,
       "playoffOdds": 1.0,
       "expectedFinish": 3.02,
       "contenderTier": "Dangerous Playoff Team"
@@ -56,7 +56,7 @@
       "displayName": "MaKayla",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.005,
+      "semifinalOdds": 0.0045,
       "playoffOdds": 1.0,
       "expectedFinish": 6.98,
       "contenderTier": "Dangerous Playoff Team"
