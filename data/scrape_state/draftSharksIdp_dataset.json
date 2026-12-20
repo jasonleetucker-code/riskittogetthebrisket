@@ -18,14 +18,6 @@
   "players": {
    "changeHistory": [
     {
-     "at": "2026-04-24T14:21:59Z",
-     "broad": true,
-     "rowsAdded": 0,
-     "rowsChanged": 24,
-     "rowsRemoved": 0,
-     "rowsTotal": 389
-    },
-    {
      "at": "2026-04-24T19:42:33Z",
      "broad": false,
      "rowsAdded": 0,
@@ -1936,13 +1928,21 @@
      "rowsChanged": 70,
      "rowsRemoved": 0,
      "rowsTotal": 438
+    },
+    {
+     "at": "2026-12-20T18:56:47Z",
+     "broad": false,
+     "rowsAdded": 0,
+     "rowsChanged": 4,
+     "rowsRemoved": 0,
+     "rowsTotal": 438
     }
    ],
-   "contentSince": "2026-12-20T05:45:06Z",
-   "fingerprint": "c627a0fa49d0d111ddb25438",
+   "contentSince": "2026-12-20T18:56:47Z",
+   "fingerprint": "95a867e1488b188673de49df",
    "firstObservationIsBaseline": true,
    "firstObservedAt": "2026-04-19T19:47:46Z",
-   "lastAnyMeaningfulChangeAt": "2026-12-20T05:45:06Z",
+   "lastAnyMeaningfulChangeAt": "2026-12-20T18:56:47Z",
    "lastBroadDatasetChangeAt": "2026-12-20T05:45:06Z",
    "rowChangedAt": {},
    "rowCount": 438,
@@ -2083,7 +2083,7 @@
     "dani dennis-sutton": "3eaf91b222",
     "danielle hunter": "f726cc0cc5",
     "danny stutsman": "6728420eaf",
-    "dante trader jr.": "6e7c859228",
+    "dante trader jr.": "18adfed33e",
     "darien porter": "d2263f2029",
     "darius robinson": "af07dcb9d2",
     "daron bland": "4e7a7b1fe4",
@@ -2107,7 +2107,7 @@
     "deommodore lenoir": "b066e55b1f",
     "deone walker": "1dc8eefe97",
     "deontae lawson": "4beda4167c",
-    "deonte banks": "a93cdd7237",
+    "deonte banks": "6e7c859228",
     "derek stingley": "49af596edf",
     "derick hall": "8575605f88",
     "derrick barnes": "03c8965742",
@@ -2241,7 +2241,7 @@
     "justin jefferson": "7674d3b13d",
     "justin reid": "2cd155a655",
     "justin strnad": "e4bcac6ccd",
-    "justin walley": "18adfed33e",
+    "justin walley": "b4d204dc5e",
     "k'lavon chaisson": "3ce79f1e34",
     "kaden elliss": "52094555d9",
     "kaleb elarms-orr": "7388e0dd9a",
@@ -2388,7 +2388,7 @@
     "trey amos": "8205da74ba",
     "trey hendrickson": "c4229ea70d",
     "trey moore": "9c8c39600e",
-    "treydan stukes": "c8285f4f38",
+    "treydan stukes": "a93cdd7237",
     "tuli tuipulotu": "735c2937c1",
     "ty okada": "97a118a8a4",
     "tykee smith": "8be5a6e779",
