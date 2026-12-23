@@ -1,0 +1,71 @@
+{
+  "source_key": "draftSharksRosSf",
+  "status": "ok",
+  "error": null,
+  "started_at": "2026-12-23T03:01:48.542836+00:00",
+  "completed_at": "2026-12-23T03:01:48.543733+00:00",
+  "player_count": 220,
+  "diagnostics": {
+    "sourceMode": "ros",
+    "groupsServedByOtherKey": {
+      "IDP": "draftSharksRosIdp"
+    }
+  },
+  "source_id": "draftSharksRosSf",
+  "source_name": "Draft Sharks ROS Superflex",
+  "source_url": "https://www.draftsharks.com/rankings/rest-of-season",
+  "source_type": "ros",
+  "scoring_format": "ppr",
+  "is_superflex": true,
+  "is_2qb": false,
+  "is_te_premium": false,
+  "is_idp": false,
+  "is_ros": true,
+  "is_dynasty": false,
+  "is_projection_source": true,
+  "stale_after_hours": 24,
+  "kept_previous": null,
+  "kept_previous_rows": null,
+  "content_hash": "e40e7ac53abe66040c02da514c6f911e4e032af55a73f3aebc06136a26142ad9",
+  "content_state": "changed",
+  "content_first_observed_at": "2026-10-26T21:17:54.002733+00:00",
+  "last_content_change": "2026-12-23T03:01:48.543733+00:00",
+  "rank_basis": {
+    "basisDeclared": true,
+    "bases": [
+      {
+        "basis": "draftsharks:ros-superflex",
+        "rows": 220,
+        "totalRanked": [
+          250
+        ],
+        "groups": {
+          "KICKER": 27,
+          "OFFENSE": 193
+        }
+      }
+    ],
+    "groupCoverage": {
+      "KICKER": 27,
+      "OFFENSE": 193
+    },
+    "groupBases": {
+      "KICKER": [
+        "draftsharks:ros-superflex"
+      ],
+      "OFFENSE": [
+        "draftsharks:ros-superflex"
+      ]
+    },
+    "mixedRankBasis": false,
+    "groupsSplitAcrossBases": [],
+    "issues": [],
+    "transitionIssues": [],
+    "adapterIssues": [],
+    "baseline": false,
+    "groupsServedByOtherKey": {
+      "IDP": "draftSharksRosIdp"
+    }
+  },
+  "source_mode": "ros"
+}
