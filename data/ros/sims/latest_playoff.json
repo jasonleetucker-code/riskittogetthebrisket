@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-12-24T00:55:49.789270+00:00",
+  "computedAt": "2026-12-24T09:28:49.223240+00:00",
   "playoffOdds": [
     {
       "ownerId": "1002085133723299840",
@@ -9,14 +9,14 @@
         0.9981,
         1.0
       ],
-      "championshipOdds": 0.583,
+      "championshipOdds": 0.6005,
       "championshipOddsCi": [
-        0.5613,
-        0.6044
+        0.5789,
+        0.6218
       ],
-      "finalsOdds": 0.9975,
+      "finalsOdds": 0.998,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.42,
+      "expectedFinish": 1.4,
       "byeOdds": 1.0,
       "topSeedOdds": 1.0,
       "missPlayoffsOdds": 0.0,
@@ -86,9 +86,9 @@
         0.0,
         0.0019
       ],
-      "finalsOdds": 0.0,
-      "semifinalOdds": 0.9595,
-      "expectedFinish": 3.12,
+      "finalsOdds": 0.001,
+      "semifinalOdds": 0.957,
+      "expectedFinish": 3.13,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -159,8 +159,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0405,
-      "expectedFinish": 5.88,
+      "semifinalOdds": 0.043,
+      "expectedFinish": 5.87,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -225,14 +225,14 @@
         0.9981,
         1.0
       ],
-      "championshipOdds": 0.417,
+      "championshipOdds": 0.3995,
       "championshipOddsCi": [
-        0.3956,
-        0.4387
+        0.3782,
+        0.4211
       ],
-      "finalsOdds": 1.0,
+      "finalsOdds": 0.999,
       "semifinalOdds": 1.0,
-      "expectedFinish": 1.58,
+      "expectedFinish": 1.6,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -302,9 +302,9 @@
         0.0,
         0.0019
       ],
-      "finalsOdds": 0.0025,
-      "semifinalOdds": 0.999,
-      "expectedFinish": 3.0,
+      "finalsOdds": 0.002,
+      "semifinalOdds": 0.997,
+      "expectedFinish": 3.01,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
@@ -375,8 +375,8 @@
         0.0019
       ],
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.001,
-      "expectedFinish": 7.0,
+      "semifinalOdds": 0.003,
+      "expectedFinish": 6.99,
       "byeOdds": 0.0,
       "topSeedOdds": 0.0,
       "missPlayoffsOdds": 0.0,
