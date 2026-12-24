@@ -1,7 +1,7 @@
 name,Rank,position,team
 Jahmyr Gibbs,1.63,RB,DET
-Josh Allen,3.13,QB,BUF
 Jaxon Smith-Njigba,3.13,WR,SEA
+Josh Allen,3.13,QB,BUF
 Bijan Robinson,3.75,RB,ATL
 Ja'Marr Chase,5.0,WR,CIN
 Caleb Williams,8.0,QB,CHI
@@ -47,7 +47,7 @@ Nico Collins,49.63,WR,HOU
 Cam Ward,51.0,QB,TEN
 Jonah Coleman,53.0,RB,DEN
 Jared Goff,54.63,QB,DET
-Christian McCaffrey,54.88,RB,SF
+Christian McCaffrey,55.13,RB,SF
 Isaiah Likely,56.25,TE,NYG
 DeVonta Smith,56.38,WR,PHI
 Bucky Irving,56.88,RB,TB
@@ -58,36 +58,36 @@ Harold Fannin,59.63,TE,CLE
 Jordyn Tyson,59.88,WR,NO
 Omarion Hampton,60.0,RB,LAC
 Justin Herbert,60.25,QB,LAC
-Blake Corum,61.25,RB,LAR
-Breece Hall,61.75,RB,NYJ
+Breece Hall,60.88,RB,NYJ
+Blake Corum,61.0,RB,LAR
 KC Concepcion,62.5,WR,CLE
 Rome Odunze,63.38,WR,CHI
-Javonte Williams,64.63,RB,DAL
 Jameson Williams,67.25,WR,DET
-D'Andre Swift,69.5,RB,CHI
+Javonte Williams,68.5,RB,DAL
+D'Andre Swift,69.38,RB,CHI
 Tyler Warren,73.38,TE,IND
 Makai Lemon,76.75,WR,PHI
 Bo Nix,78.13,QB,DEN
 Tyler Shough,78.75,QB,NO
-Kyren Williams,79.38,RB,LAR
+Kyren Williams,79.25,RB,LAR
 Ladd McConkey,79.5,WR,LAC
-Quinshon Judkins,84.88,RB,CLE
+Quinshon Judkins,84.75,RB,CLE
 Sam LaPorta,85.13,TE,DET
 Denzel Boston,86.75,WR,CLE
 Jalen Hurts,87.5,QB,PHI
 Omar Cooper Jr.,88.0,WR,NYJ
 Emeka Egbuka,90.0,WR,TB
 Jalen Coker,90.38,WR,CAR
+Chase Brown,91.25,RB,CIN
 Michael Wilson,91.38,WR,ARI
-Chase Brown,91.38,RB,CIN
 George Kittle,92.13,TE,SF
 Kenyon Sadiq,92.25,TE,NYJ
 Baker Mayfield,94.13,QB,TB
 Jaylen Warren,94.25,RB,PIT
+Jadarian Price,95.13,RB,SEA
 Rashee Rice,95.5,WR,KC
-Jadarian Price,96.88,RB,SEA
+Zach Charbonnet,97.13,RB,SEA
 Josh Downs,97.38,WR,KC
-Zach Charbonnet,97.38,RB,SEA
 DJ Moore,99.38,WR,BUF
 Sam Darnold,101.25,QB,SEA
 Cam Skattebo,102.25,RB,NYG
@@ -104,7 +104,7 @@ A.J. Brown,117.75,WR,NE
 Alec Pierce,118.25,WR,IND
 Antonio Williams,119.13,WR,WAS
 Jordan Addison,121.75,WR,MIN
-Emmett Johnson,122.63,RB,KC
+Emmett Johnson,122.13,RB,KC
 T.J. Hockenson,122.75,TE,MIN
 De'Zhaun Stribling,122.88,WR,SF
 Shedeur Sanders,124.25,QB,CLE
@@ -124,8 +124,8 @@ Kyle Pitts,140.38,TE,ATL
 Travis Etienne,142.63,RB,NO
 Terrance Ferguson,143.5,TE,LAR
 Braelon Allen,143.5,RB,NYJ
-Eli Raridon,145.38,TE,NE
 Ollie Gordon II,145.38,RB,MIA
+Eli Raridon,145.38,TE,NE
 Stefon Diggs,148.38,WR,WAS
 TreVeyon Henderson,148.5,RB,NE
 Kirk Cousins,149.5,QB,MIN
@@ -142,8 +142,8 @@ Chris Bell,162.88,WR,MIA
 Michael Penix,163.0,QB,ATL
 Michael Pittman,164.43,WR,PIT
 Travis Hunter,166.25,WR,JAX
-David Montgomery,167.88,RB,HOU
 Deebo Samuel,167.88,WR,SF
+David Montgomery,167.88,RB,HOU
 Woody Marks,168.5,RB,HOU
 Quentin Johnston,169.57,WR,LAC
 Eli Stowers,169.63,TE,PHI
