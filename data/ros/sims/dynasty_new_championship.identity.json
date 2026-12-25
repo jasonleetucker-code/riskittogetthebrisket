@@ -1,10 +1,10 @@
 {
-  "computedAt": "2026-12-25T07:04:48.313272+00:00",
-  "forecastSha256": "20a8ca19858d85ca9156ade8c8556fa4ec23a8a61b201826c0f3cc4ca58a1526",
+  "computedAt": "2026-12-25T16:05:17.867943+00:00",
+  "forecastSha256": "eea537eb884ac1d6ebd14ae89fa49e7fb6a56d1a4d31eaa561dbe0c88274c4c5",
   "inputs": {
     "contractGeneration": null,
-    "inputsSha256": "6aea8109118f6f3c029d26734af32603e978da64b3a16e5bca9391da7fce91b1",
-    "leagueSnapshotGeneratedAt": "2026-12-25T07:04:48+00:00",
+    "inputsSha256": "79804660dd0076613d7b69d896a174a1c660f1411ce9972cf2a46b47320ebdea",
+    "leagueSnapshotGeneratedAt": "2026-12-25T16:05:17+00:00",
     "leagueSnapshotScope": [
       "season",
       "league_id",
@@ -14,21 +14,21 @@
       "winners_bracket",
       "losers_bracket"
     ],
-    "leagueSnapshotSha256": "ee35c90564fe051dc6b4ef790b62b3af6629551262e53beee30661b440a6ef66",
+    "leagueSnapshotSha256": "93a200fac0a79458d060e32383ccb171b51d1ae6950d5a3b286c018aac7f7e04",
     "pointsModelFallbackSha256": "67ee9153fce3166a2b8568add3a0af51479077d117b210fd90fa1bd03dc98f96",
     "pointsModelFileSha256": null,
     "pointsModelSource": "fallback-constants",
-    "rosAggregateSha256": "d64d062eb5de8a7d44cb3202258062ba16aff2fb8480d937513ade189d74a791",
-    "rosAggregatedAt": "2026-12-25T07:04:40.328294+00:00",
+    "rosAggregateSha256": "99b1e8c0960acbac3ffe93543d5e68ad45e33a329bfb564dc13fa9cb5e06c422",
+    "rosAggregatedAt": "2026-12-25T16:05:10.350368+00:00",
     "teamStrengthFileFresh": true,
-    "teamStrengthFileSha256": "08626affb841d3646108624f852732c7d25b789487306307b45d52e5e05f6e96"
+    "teamStrengthFileSha256": "2c8f1b4a24312e6a9208644df6cf6da4a2ff8e3cdc9110dd8644289cf0f3a17c"
   },
   "kind": "championship",
   "lastScoredWeek": 15,
   "leagueKey": "dynasty_new",
   "model": {
-    "codeSha": "4f876934c51931d644b38a9f1f2422c16c3f0a39",
-    "codeShaCapturedAt": "2026-12-25T07:04:38.016885+00:00",
+    "codeSha": "56e5ea018e4e9c8b3ece66ad4fcf9f5a42ea5028",
+    "codeShaCapturedAt": "2026-12-25T16:05:06.696132+00:00",
     "codeShaSource": "refs/heads/main",
     "simParams": {
       "bestBall": false,
