@@ -1,54 +1,54 @@
 {
-  "computedAt": "2026-12-26T09:12:18.305491+00:00",
+  "computedAt": "2026-12-26T16:44:59.902719+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.8775,
-      "finalsOdds": 0.891,
+      "championshipOdds": 0.8605,
+      "finalsOdds": 0.871,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.23,
+      "expectedFinish": 1.27,
       "contenderTier": "Favorite"
     },
     {
       "ownerId": "861387883699879936",
       "displayName": "Bkesss",
-      "championshipOdds": 0.092,
-      "finalsOdds": 0.109,
+      "championshipOdds": 0.107,
+      "finalsOdds": 0.129,
       "semifinalOdds": 0.995,
       "playoffOdds": 1.0,
-      "expectedFinish": 2.81,
-      "contenderTier": "Dangerous Playoff Team"
+      "expectedFinish": 2.78,
+      "contenderTier": "Serious Contender"
     },
     {
       "ownerId": "360184624380633088",
       "displayName": "DeCline",
       "championshipOdds": 0.0275,
-      "finalsOdds": 0.765,
+      "finalsOdds": 0.7705,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 2.21,
-      "contenderTier": "Dangerous Playoff Team"
-    },
-    {
-      "ownerId": "984270279268446208",
-      "displayName": "Comacho",
-      "championshipOdds": 0.002,
-      "finalsOdds": 0.0855,
-      "semifinalOdds": 0.438,
-      "playoffOdds": 1.0,
-      "expectedFinish": 4.04,
+      "expectedFinish": 2.2,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "640377779837296640",
       "displayName": "Kanyn",
-      "championshipOdds": 0.001,
-      "finalsOdds": 0.1495,
-      "semifinalOdds": 0.562,
+      "championshipOdds": 0.004,
+      "finalsOdds": 0.1505,
+      "semifinalOdds": 0.586,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.73,
+      "expectedFinish": 3.67,
+      "contenderTier": "Dangerous Playoff Team"
+    },
+    {
+      "ownerId": "984270279268446208",
+      "displayName": "Comacho",
+      "championshipOdds": 0.001,
+      "finalsOdds": 0.079,
+      "semifinalOdds": 0.414,
+      "playoffOdds": 1.0,
+      "expectedFinish": 4.09,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
