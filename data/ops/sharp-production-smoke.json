@@ -4,13 +4,13 @@
   "ffpcMarket": {},
   "lastError": null,
   "lastMeasuredOn": null,
-  "lastObservedAt": "2026-12-26T12:49:04.739717+00:00",
-  "lastObservedOn": "2026-12-26",
+  "lastObservedAt": "2026-12-27T12:49:08.018595+00:00",
+  "lastObservedOn": "2026-12-27",
   "lastRun": {
     "attempts": 0,
     "deployConclusion": "failure",
-    "deployHeadSha": "cd02a7a0910a2cf6733c71971287766de79ba524",
-    "deployRunId": "51947660336",
+    "deployHeadSha": "48c52af1189009e2a687a0e3fa91642a924de2e2",
+    "deployRunId": "52108457607",
     "event": "workflow_run"
   },
   "measured": false,
