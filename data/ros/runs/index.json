@@ -1,18 +1,18 @@
 {
-  "rebuiltAt": "2026-12-27T19:15:05.555061+00:00",
+  "rebuiltAt": "2026-12-28T00:23:08.040086+00:00",
   "sources": {
     "fantasyProsRosSf": {
       "status": "ok",
       "player_count": 391,
       "rows_written": 391,
-      "started_at": "2026-12-27T19:15:03.951603+00:00",
-      "completed_at": "2026-12-27T19:15:04.074567+00:00",
+      "started_at": "2026-12-28T00:23:06.040541+00:00",
+      "completed_at": "2026-12-28T00:23:06.154620+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosSf__2026-12-27T19-15-04.074567+00-00.json",
+      "run_path": "runs/fantasyProsRosSf__2026-12-28T00-23-06.154620+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "5ed77c9fe6cfc87066e7dcf13300e670741f182d1eec538ecfa3e5c30f573eab",
-      "content_state": "changed",
+      "content_state": "unchanged",
       "content_first_observed_at": "2026-10-26T21:17:53.892751+00:00",
       "last_content_change": "2026-12-27T19:15:04.074567+00:00",
       "rank_basis": {
@@ -50,16 +50,16 @@
       "status": "ok",
       "player_count": 221,
       "rows_written": 221,
-      "started_at": "2026-12-27T19:15:04.096355+00:00",
-      "completed_at": "2026-12-27T19:15:04.097072+00:00",
+      "started_at": "2026-12-28T00:23:06.187812+00:00",
+      "completed_at": "2026-12-28T00:23:06.188739+00:00",
       "error": null,
-      "run_path": "runs/draftSharksRosSf__2026-12-27T19-15-04.097072+00-00.json",
+      "run_path": "runs/draftSharksRosSf__2026-12-28T00-23-06.188739+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "bd90d9e8a85bffdc29eb5fad0f93b05d681c35d58b84d40e53945ba9ca142ee0",
+      "content_hash": "478ea1d532dca84866a6146810769c4b94ac36146f98743caaf0fabefd19dcd8",
       "content_state": "changed",
       "content_first_observed_at": "2026-10-26T21:17:54.002733+00:00",
-      "last_content_change": "2026-12-27T19:15:04.097072+00:00",
+      "last_content_change": "2026-12-28T00:23:06.188739+00:00",
       "rank_basis": {
         "basisDeclared": true,
         "bases": [
@@ -70,14 +70,14 @@
               250
             ],
             "groups": {
-              "KICKER": 26,
-              "OFFENSE": 195
+              "KICKER": 25,
+              "OFFENSE": 196
             }
           }
         ],
         "groupCoverage": {
-          "KICKER": 26,
-          "OFFENSE": 195
+          "KICKER": 25,
+          "OFFENSE": 196
         },
         "groupBases": {
           "KICKER": [
@@ -103,16 +103,16 @@
       "status": "ok",
       "player_count": 494,
       "rows_written": 494,
-      "started_at": "2026-12-27T19:15:04.409589+00:00",
-      "completed_at": "2026-12-27T19:15:04.416535+00:00",
+      "started_at": "2026-12-28T00:23:06.591362+00:00",
+      "completed_at": "2026-12-28T00:23:06.600433+00:00",
       "error": null,
-      "run_path": "runs/draftSharksRosIdp__2026-12-27T19-15-04.416535+00-00.json",
+      "run_path": "runs/draftSharksRosIdp__2026-12-28T00-23-06.600433+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "a9de72823792239c7af6dfbc152f0ac9b641eb38cff86ec214291f7ec8580c9f",
-      "content_state": "unchanged",
+      "content_hash": "13520fbbdda85aad8e90225022fb30430009a21f1d170a38d8e82169426ff068",
+      "content_state": "changed",
       "content_first_observed_at": "2026-10-27T21:04:59.562675+00:00",
-      "last_content_change": "2026-12-27T06:41:00.976040+00:00",
+      "last_content_change": "2026-12-28T00:23:06.600433+00:00",
       "rank_basis": {
         "basisDeclared": true,
         "bases": [
@@ -153,10 +153,10 @@
       "status": "ok",
       "player_count": 338,
       "rows_written": 338,
-      "started_at": "2026-12-27T19:15:04.467191+00:00",
-      "completed_at": "2026-12-27T19:15:04.468176+00:00",
+      "started_at": "2026-12-28T00:23:06.671063+00:00",
+      "completed_at": "2026-12-28T00:23:06.672313+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosIdp__2026-12-27T19-15-04.468176+00-00.json",
+      "run_path": "runs/fantasyProsRosIdp__2026-12-28T00-23-06.672313+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "b132d12d15ba5f3756947d276599382ffb4257fd12fc648a6663d47236463232",
@@ -198,16 +198,16 @@
       "status": "ok",
       "player_count": 375,
       "rows_written": 375,
-      "started_at": "2026-12-27T19:15:04.485892+00:00",
-      "completed_at": "2026-12-27T19:15:04.767206+00:00",
+      "started_at": "2026-12-28T00:23:06.700133+00:00",
+      "completed_at": "2026-12-28T00:23:06.908459+00:00",
       "error": null,
-      "run_path": "runs/fantasyProsRosOverall__2026-12-27T19-15-04.767206+00-00.json",
+      "run_path": "runs/fantasyProsRosOverall__2026-12-28T00-23-06.908459+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
-      "content_hash": "0bc3170e71d948b20d2e9150dbe7fabffcd9fa6fe1ff70ff7db70246a448aba7",
-      "content_state": "unchanged",
+      "content_hash": "e9b15ac3287dc9214e3b2f221b45006b19981bd585f780c21a6b865f9d157ab4",
+      "content_state": "changed",
       "content_first_observed_at": "2026-10-26T21:17:54.415564+00:00",
-      "last_content_change": "2026-12-27T00:10:08.539463+00:00",
+      "last_content_change": "2026-12-28T00:23:06.908459+00:00",
       "rank_basis": {
         "basisDeclared": false,
         "bases": [
@@ -248,10 +248,10 @@
       "status": "ok",
       "player_count": 161,
       "rows_written": 161,
-      "started_at": "2026-12-27T19:15:05.083454+00:00",
-      "completed_at": "2026-12-27T19:15:05.406045+00:00",
+      "started_at": "2026-12-28T00:23:07.314289+00:00",
+      "completed_at": "2026-12-28T00:23:07.850680+00:00",
       "error": null,
-      "run_path": "runs/ffc2qbAdp__2026-12-27T19-15-05.406045+00-00.json",
+      "run_path": "runs/ffc2qbAdp__2026-12-28T00-23-07.850680+00-00.json",
       "kept_previous": null,
       "kept_previous_rows": null,
       "content_hash": "c225d05679c9a35359ed45801e72facaa6edaae8b43571a02e9136e7b2423687",
