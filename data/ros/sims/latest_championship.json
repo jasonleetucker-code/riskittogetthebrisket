@@ -1,24 +1,24 @@
 {
-  "computedAt": "2026-12-28T07:30:49.050000+00:00",
+  "computedAt": "2026-12-28T19:32:34.519309+00:00",
   "championshipOdds": [
-    {
-      "ownerId": "1002085133723299840",
-      "displayName": "Brent",
-      "championshipOdds": 0.6935,
-      "finalsOdds": 1.0,
-      "semifinalOdds": 1.0,
-      "playoffOdds": 1.0,
-      "expectedFinish": 1.31,
-      "contenderTier": "Favorite"
-    },
     {
       "ownerId": "468418790212759552",
       "displayName": "Jason",
-      "championshipOdds": 0.3065,
+      "championshipOdds": 0.711,
       "finalsOdds": 0.999,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.69,
+      "expectedFinish": 1.29,
+      "contenderTier": "Favorite"
+    },
+    {
+      "ownerId": "1002085133723299840",
+      "displayName": "Brent",
+      "championshipOdds": 0.289,
+      "finalsOdds": 0.999,
+      "semifinalOdds": 1.0,
+      "playoffOdds": 1.0,
+      "expectedFinish": 1.71,
       "contenderTier": "Favorite"
     },
     {
@@ -26,9 +26,9 @@
       "displayName": "Joey",
       "championshipOdds": 0.0,
       "finalsOdds": 0.001,
-      "semifinalOdds": 0.9145,
+      "semifinalOdds": 0.9845,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.26,
+      "expectedFinish": 3.05,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -36,19 +36,19 @@
       "displayName": "Kich",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.0855,
+      "semifinalOdds": 0.0155,
       "playoffOdds": 1.0,
-      "expectedFinish": 5.74,
+      "expectedFinish": 5.95,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "609821340567941120",
       "displayName": "Eric",
       "championshipOdds": 0.0,
-      "finalsOdds": 0.0,
-      "semifinalOdds": 0.947,
+      "finalsOdds": 0.001,
+      "semifinalOdds": 0.984,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.21,
+      "expectedFinish": 3.06,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -56,9 +56,9 @@
       "displayName": "MaKayla",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.053,
+      "semifinalOdds": 0.016,
       "playoffOdds": 1.0,
-      "expectedFinish": 6.79,
+      "expectedFinish": 6.94,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
