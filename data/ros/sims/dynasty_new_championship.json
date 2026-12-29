@@ -1,54 +1,54 @@
 {
-  "computedAt": "2026-12-29T13:10:58.217417+00:00",
+  "computedAt": "2026-12-29T21:40:09.578892+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.8775,
-      "finalsOdds": 0.8985,
+      "championshipOdds": 0.865,
+      "finalsOdds": 0.893,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.22,
+      "expectedFinish": 1.24,
       "contenderTier": "Favorite"
     },
     {
       "ownerId": "861387883699879936",
       "displayName": "Bkesss",
-      "championshipOdds": 0.0705,
-      "finalsOdds": 0.1015,
+      "championshipOdds": 0.077,
+      "finalsOdds": 0.107,
       "semifinalOdds": 0.9895,
       "playoffOdds": 1.0,
-      "expectedFinish": 2.86,
+      "expectedFinish": 2.85,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "360184624380633088",
       "displayName": "DeCline",
-      "championshipOdds": 0.048,
-      "finalsOdds": 0.8115,
+      "championshipOdds": 0.054,
+      "finalsOdds": 0.818,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 2.14,
+      "expectedFinish": 2.13,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "640377779837296640",
       "displayName": "Kanyn",
-      "championshipOdds": 0.003,
-      "finalsOdds": 0.1,
-      "semifinalOdds": 0.5255,
+      "championshipOdds": 0.002,
+      "finalsOdds": 0.097,
+      "semifinalOdds": 0.5055,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.85,
+      "expectedFinish": 3.89,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "984270279268446208",
       "displayName": "Comacho",
-      "championshipOdds": 0.001,
-      "finalsOdds": 0.0885,
-      "semifinalOdds": 0.4745,
+      "championshipOdds": 0.002,
+      "finalsOdds": 0.085,
+      "semifinalOdds": 0.4945,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.96,
+      "expectedFinish": 3.92,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
