@@ -18,14 +18,6 @@
   "players": {
    "changeHistory": [
     {
-     "at": "2026-07-30T14:58:04Z",
-     "broad": true,
-     "rowsAdded": 0,
-     "rowsChanged": 337,
-     "rowsRemoved": 0,
-     "rowsTotal": 540
-    },
-    {
      "at": "2026-07-30T18:06:59Z",
      "broad": true,
      "rowsAdded": 0,
@@ -1936,18 +1928,25 @@
      "rowsChanged": 360,
      "rowsRemoved": 0,
      "rowsTotal": 393
+    },
+    {
+     "at": "2026-12-31T23:59:21Z",
+     "broad": false,
+     "rowsAdded": 0,
+     "rowsChanged": 4,
+     "rowsRemoved": 0,
+     "rowsTotal": 393
     }
    ],
-   "contentSince": "2026-12-31T18:18:01Z",
-   "fingerprint": "9a873aed7a9f0cae01040740",
+   "contentSince": "2026-12-31T23:59:21Z",
+   "fingerprint": "a8150d301378e0b7a6ba97ed",
    "firstObservationIsBaseline": true,
    "firstObservedAt": "2026-04-16T14:34:45Z",
-   "lastAnyMeaningfulChangeAt": "2026-12-31T18:18:01Z",
+   "lastAnyMeaningfulChangeAt": "2026-12-31T23:59:21Z",
    "lastBroadDatasetChangeAt": "2026-12-31T18:18:01Z",
    "rowChangedAt": {},
    "rowCount": 393,
    "rowCountHistory": [
-    528,
     528,
     528,
     528,
@@ -1976,6 +1975,7 @@
     381,
     381,
     381,
+    393,
     393
    ],
    "rowHashes": {
@@ -2042,7 +2042,7 @@
     "christian kirk": "ca31be8237",
     "christian mccaffrey": "aaa2cdf889",
     "christian watson": "a73a04f958",
-    "chuba hubbard": "af20cb60ee",
+    "chuba hubbard": "221fb405c5",
     "cj daniels": "22ee85c8f6",
     "cj donaldson": "b8cbb828dc",
     "colbie young": "509758062c",
@@ -2113,7 +2113,7 @@
     "evan engram": "59930786e9",
     "fernando mendoza": "af7ac69416",
     "foster moreau": "55f61c0d06",
-    "garrett wilson": "221fb405c5",
+    "garrett wilson": "6767139953",
     "geno smith": "71159e8fb2",
     "george holani": "1f67fb22f9",
     "george kittle": "cb08aa41f1",
@@ -2150,7 +2150,7 @@
     "jakobi meyers": "d6cff32e7e",
     "jalen brooks": "5a88515a2b",
     "jalen coker": "f73e841669",
-    "jalen hurts": "6767139953",
+    "jalen hurts": "09a6efaeeb",
     "jalen mcmillan": "62fab4fb00",
     "jalen nailor": "e713a999f9",
     "jalen royals": "063b2a2f6e",
@@ -2232,7 +2232,7 @@
     "lamar jackson": "b2cc37fd75",
     "laquon treadwell": "f8e87da9af",
     "luke musgrave": "77d9ee8e10",
-    "luther burden iii": "09a6efaeeb",
+    "luther burden iii": "af20cb60ee",
     "mac jones": "72d198788a",
     "mack hollins": "f822926b64",
     "makai lemon": "b0d6ff6ea8",
