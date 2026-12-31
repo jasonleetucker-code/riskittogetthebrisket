@@ -1,54 +1,54 @@
 {
-  "computedAt": "2026-12-31T01:24:57.358928+00:00",
+  "computedAt": "2026-12-31T09:57:15.069365+00:00",
   "championshipOdds": [
     {
       "ownerId": "1002085133723299840",
       "displayName": "Brent",
-      "championshipOdds": 0.862,
-      "finalsOdds": 0.8975,
+      "championshipOdds": 0.861,
+      "finalsOdds": 0.892,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 1.24,
+      "expectedFinish": 1.25,
       "contenderTier": "Favorite"
-    },
-    {
-      "ownerId": "861387883699879936",
-      "displayName": "Bkesss",
-      "championshipOdds": 0.0715,
-      "finalsOdds": 0.1025,
-      "semifinalOdds": 0.986,
-      "playoffOdds": 1.0,
-      "expectedFinish": 2.87,
-      "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "360184624380633088",
       "displayName": "DeCline",
-      "championshipOdds": 0.06,
-      "finalsOdds": 0.784,
+      "championshipOdds": 0.0665,
+      "finalsOdds": 0.78,
       "semifinalOdds": 1.0,
       "playoffOdds": 1.0,
-      "expectedFinish": 2.16,
+      "expectedFinish": 2.15,
+      "contenderTier": "Dangerous Playoff Team"
+    },
+    {
+      "ownerId": "861387883699879936",
+      "displayName": "Bkesss",
+      "championshipOdds": 0.0655,
+      "finalsOdds": 0.108,
+      "semifinalOdds": 0.9845,
+      "playoffOdds": 1.0,
+      "expectedFinish": 2.87,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "984270279268446208",
       "displayName": "Comacho",
       "championshipOdds": 0.005,
-      "finalsOdds": 0.1295,
-      "semifinalOdds": 0.5655,
+      "finalsOdds": 0.1385,
+      "semifinalOdds": 0.574,
       "playoffOdds": 1.0,
-      "expectedFinish": 3.73,
+      "expectedFinish": 3.71,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
       "ownerId": "640377779837296640",
       "displayName": "Kanyn",
-      "championshipOdds": 0.0015,
-      "finalsOdds": 0.0865,
-      "semifinalOdds": 0.4345,
+      "championshipOdds": 0.002,
+      "finalsOdds": 0.0815,
+      "semifinalOdds": 0.426,
       "playoffOdds": 1.0,
-      "expectedFinish": 4.04,
+      "expectedFinish": 4.06,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
@@ -56,9 +56,9 @@
       "displayName": "Jhall2002",
       "championshipOdds": 0.0,
       "finalsOdds": 0.0,
-      "semifinalOdds": 0.014,
+      "semifinalOdds": 0.0155,
       "playoffOdds": 1.0,
-      "expectedFinish": 5.96,
+      "expectedFinish": 5.95,
       "contenderTier": "Dangerous Playoff Team"
     },
     {
