@@ -1,10 +1,10 @@
 {
-  "computedAt": "2027-01-01T17:01:39.262766+00:00",
-  "forecastSha256": "e06e4f1b66642ccf430464ac8af08e488401c649e18e6cc2c7939b7921eec62b",
+  "computedAt": "2027-01-02T00:18:30.162545+00:00",
+  "forecastSha256": "29e121961ede3e696ba4c01b99c1ed2f34614fdea492c87f9e42df563af0c0ef",
   "inputs": {
     "contractGeneration": null,
-    "inputsSha256": "6b5ab7ba6cc442c788d8c538db5ef805e325f41ba56eaae6e70a3d7f6358af8f",
-    "leagueSnapshotGeneratedAt": "2027-01-01T17:01:37+00:00",
+    "inputsSha256": "95cfe9ba746bf40f11273ccf26d09cfba341ea0811350e66bd5bde7864f2ec03",
+    "leagueSnapshotGeneratedAt": "2027-01-02T00:18:28+00:00",
     "leagueSnapshotScope": [
       "season",
       "league_id",
@@ -18,17 +18,17 @@
     "pointsModelFallbackSha256": "67ee9153fce3166a2b8568add3a0af51479077d117b210fd90fa1bd03dc98f96",
     "pointsModelFileSha256": null,
     "pointsModelSource": "fallback-constants",
-    "rosAggregateSha256": "92d968d4567af27e14052f61bbd7906bd947c1c41d56d84d67f068c976dc4afb",
-    "rosAggregatedAt": "2027-01-01T17:01:32.431225+00:00",
+    "rosAggregateSha256": "a8a6563c7b6ea13f3213eb33135c7769133fdea0c9bd8dceb86a16c79b411157",
+    "rosAggregatedAt": "2027-01-02T00:18:20.524631+00:00",
     "teamStrengthFileFresh": true,
-    "teamStrengthFileSha256": "b409ce3f57b4c02f22235b35d96b19745f0a385477b782ce164c80fe02f54d55"
+    "teamStrengthFileSha256": "a368a46abf129c4bebe91727e573d32d270bc129332690ac0130965f0da17ce8"
   },
   "kind": "championship",
   "lastScoredWeek": 16,
   "leagueKey": "dynasty_main",
   "model": {
-    "codeSha": "85ee21edd0ddac0cf88419d1c98b4d45a7b6afb4",
-    "codeShaCapturedAt": "2027-01-01T17:01:29.672640+00:00",
+    "codeSha": "047614e7d1f1a48de04f9a1f466d345ec379edab",
+    "codeShaCapturedAt": "2027-01-02T00:18:17.614691+00:00",
     "codeShaSource": "refs/heads/main",
     "simParams": {
       "bestBall": true,
